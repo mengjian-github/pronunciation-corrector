@@ -242,7 +242,7 @@
     {
       "id": "start",
       "title": "Take the test now",
-      "body": "Eight items, five minutes, nothing uploaded.",
+      "body": "Eight items, nothing uploaded.",
       "items": [
         {
           "title": "Start here",
@@ -289,7 +289,7 @@
     },
     {
       "question": "How long does the pronunciation test take?",
-      "answer": "About five minutes for all eight items, including a second take at the end. You can pause between items; each recording stays within the browser session and is discarded when you start a new take."
+      "answer": "A full pass over all eight items, including a second take at the end, fits in one sitting. You can pause between items; each recording stays within the browser session and is discarded when you start a new take."
     },
     {
       "question": "Does it work on a phone?",

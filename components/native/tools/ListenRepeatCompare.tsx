@@ -371,6 +371,7 @@ export default function ListenRepeatCompare({ strings: t }: { strings: UiStrings
             <option value="Could you send me the agenda?">Could you send me the agenda?</option>
           </select>
         </div>
+        {mode === "custom" ? (
         <div className="pc-field pc-field-grow">
           <label htmlFor="customtext">{t.customTextLabel}</label>
           <input
@@ -387,6 +388,7 @@ export default function ListenRepeatCompare({ strings: t }: { strings: UiStrings
             }}
           />
         </div>
+        ) : null}
       </div>
 
       <p className="pc-target-line">
@@ -455,13 +457,18 @@ export default function ListenRepeatCompare({ strings: t }: { strings: UiStrings
         >
           {canCheck ? t.primaryCheckLabel : t.primaryMissingLabel}
         </button>
-        <button type="button" className="pc-secondary" onClick={modelPlaying ? stopModel : playModel} aria-pressed={modelPlaying}>
-          {modelPlaying ? t.pauseModelLabel : t.compareModel}
-        </button>
-        <a className="pc-quiet pc-quiet-link" href="/pronunciation-test/">
-          {t.testHeadingLabel}
-        </a>
       </div>
+      <details className="pc-more">
+        <summary>{t.moreOptionsLabel}</summary>
+        <div className="pc-more-inner">
+          <button type="button" className="pc-secondary" onClick={modelPlaying ? stopModel : playModel} aria-pressed={modelPlaying}>
+            {modelPlaying ? t.pauseModelLabel : t.compareModel}
+          </button>
+          <a className="pc-quiet pc-quiet-link" href="/pronunciation-test/">
+            {t.testHeadingLabel}
+          </a>
+        </div>
+      </details>
 
       {working ? (
         <p className="pc-status" role="status">

@@ -197,7 +197,25 @@
   gap: 12px;
   align-items: center;
 }
-.pc-secondary { cursor: pointer; }
+.pc-secondary {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 8px 18px;
+  border: 1px solid #7B89A8;
+  border-radius: 8px;
+  background: #FFFFFF;
+  color: #1844C7;
+  font-size: 15px;
+  font-weight: 600;
+}
+.pc-secondary:hover { border-color: #1844C7; }
+.pc-more { margin-top: 6px; }
+.pc-more summary { cursor: pointer; font-weight: 600; color: #1844C7; }
+.pc-more-inner { display: none; }
+.pc-more[open] .pc-more-inner { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; padding-top: 10px; }
 .pc-secondary[aria-pressed="true"] {
   background: #1844C7;
   border-color: #1844C7;

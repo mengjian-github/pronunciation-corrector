@@ -118,6 +118,7 @@ const primary: Record<string, string> = {
   weakWordsLabel: "Sounds to listen to again",
   phonemeMapCaption: "Schematic vowel mouth positions (IPA vowel quadrilateral). Diagram, not a face picture.",
   testHeadingLabel: "Eight-item pronunciation test",
+  moreOptionsLabel: "More options",
   testInstructions: "Hear the model for each item, record or upload your own reading, then check the item. Item notes stay separate from any answer key.",
   testModelItem: "Hear model",
   testRecordItem: "Record",
