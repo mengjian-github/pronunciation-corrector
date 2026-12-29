@@ -13,6 +13,9 @@
 // scripts the allowlist cannot foresee, and a blocked script is a broken tool
 // or lost revenue that nothing on the page reports.
 import { handleSiteApi } from "./backend/site-api.mjs";
+import { handleShipsiteAuth } from "./lib/shipsite-auth.mjs";
+import { handleShipsiteRelay } from "./lib/shipsite-relay.mjs";
+import { fulfillStripeEvent } from "./backend/fulfillment.mjs";
 // The enforce allowlist comes from dist/__shipsite/csp.json (written by the
 // postbuild generate-csp-manifest.mjs): per-route sha256 hashes for inline
 // scripts plus the sanctioned external script hosts, with 'wasm-unsafe-eval'
@@ -203,6 +206,16 @@ export default {
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
+    // Platform auth bridge and Stripe relay own their routes when the
+    // owner's bridge secrets are bound; otherwise they return null and the
+    // site's own handlers below answer (unbound sign-in, direct webhook).
+    const authResponse = await handleShipsiteAuth(request, env, { projectId: env.SHIPSITE_PROJECT_ID });
+    if (authResponse) return authResponse;
+    const relayResponse = await handleShipsiteRelay(request, env, {
+      projectId: env.SHIPSITE_PROJECT_ID,
+      fulfill: (event, e) => fulfillStripeEvent(event, e),
+    });
+    if (relayResponse) return relayResponse;
     // Site backend routes (/api/…) are handled first; only page and asset
     // requests fall through to the static assets.
     if (new URL(request.url).pathname.startsWith("/api/")) {

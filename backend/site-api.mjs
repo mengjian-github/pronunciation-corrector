@@ -1,4 +1,5 @@
 // Site backend routes handled by worker.mjs before static asset serving.
+import { fulfillStripeEvent } from "./fulfillment.mjs";
 
 const json = (data, status = 200) =>
   new Response(JSON.stringify(data), {
@@ -76,8 +77,123 @@ export async function handleSiteApi(request, env) {
   }
 
   if (path.startsWith("/api/")) {
+    // --- Platform session fallbacks (used when the auth bridge is unbound;
+    // the module's shipsite_sessions table stays authoritative if bound) ---
+    const wantsHtml = (request.headers.get("accept") || "").includes("text/html");
+    const COOKIES = "shipsite_session, shipsite_session_hint; Path=/; Max-Age=0; HttpOnly; SameSite=Lax; Secure";
+
+    if (path === "/api/auth/me" && request.method === "GET") {
+      if (!env.DB) return json({ signedIn: false }, 401);
+      const cookies = Object.fromEntries(
+        (request.headers.get("cookie") || "").split(";").map((c) => {
+          const i = c.indexOf("=");
+          return i < 0 ? ["", ""] : [c.slice(0, i).trim(), c.slice(i + 1).trim()];
+        }).filter(([k]) => k)
+      );
+      const token = cookies.shipsite_session || "";
+      if (!token) return json({ signedIn: false }, 401);
+      const tokenHash = Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(token))))
+        .map((b) => b.toString(16).padStart(2, "0")).join("");
+      try {
+        const rows = await env.DB.prepare(
+          "SELECT user_sub, user_email FROM shipsite_sessions WHERE token_hash = ? AND expires_at > ?"
+        ).bind(tokenHash, new Date().toISOString()).all();
+        const row = rows.results?.[0];
+        if (!row) return json({ signedIn: false }, 401);
+        const email = String(row.user_email || "");
+        return json({
+          signedIn: true,
+          user: { email, name: email.split("@")[0], picture: "" },
+          plan: "free",
+          subscription: false,
+        });
+      } catch {
+        return json({ signedIn: false }, 401);
+      }
+    }
+
+    if (path === "/api/auth/logout") {
+      if (!["GET", "POST"].includes(request.method)) return json({ ok: false, error: "method_not_allowed" }, 405);
+      if (env.DB) {
+        const cookies = Object.fromEntries(
+          (request.headers.get("cookie") || "").split(";").map((c) => {
+            const i = c.indexOf("=");
+            return i < 0 ? ["", ""] : [c.slice(0, i).trim(), c.slice(i + 1).trim()];
+          }).filter(([k]) => k)
+        );
+        const token = cookies.shipsite_session || "";
+        if (token) {
+          const tokenHash = Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(token))))
+            .map((b) => b.toString(16).padStart(2, "0")).join("");
+          try {
+            await env.DB.prepare("DELETE FROM shipsite_sessions WHERE token_hash = ?").bind(tokenHash).run();
+          } catch {
+            // Logout never fails the request.
+          }
+        }
+      }
+      const clear = [
+        "Set-Cookie: shipsite_session=; Path=/; Max-Age=0; HttpOnly; SameSite=Lax; Secure",
+        "Set-Cookie: shipsite_session_hint=; Path=/; Max-Age=0; SameSite=Lax; Secure",
+      ];
+      if (wantsHtml) {
+        return new Response(null, { status: 303, headers: { Location: "/", "Set-Cookie": clear } });
+      }
+      return new Response(JSON.stringify({ ok: true, signedOut: true }), {
+        status: 200,
+        headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store", "Set-Cookie": clear },
+      });
+    }
+
+    if (path === "/api/auth/config" && request.method === "GET") {
+      // No direct Google client configured on this site; sign-in turns on
+      // when the platform binds the bridge pair.
+      return json({ available: false, reason: "signin_unavailable" }, 409);
+    }
+
+    if (path === "/api/auth/google/start" || path === "/api/auth/google/callback") {
+      // Never fall back on a broker error and never open a direct OAuth
+      // flow here: no session is created, the visitor is told sign-in is
+      // unavailable on this site.
+      if (wantsHtml) {
+        return new Response(null, { status: 303, headers: { Location: "/?signin=unavailable" } });
+      }
+      return json({ ok: false, error: "signin_unavailable" }, 409);
+    }
+
+    // --- Payments ---
     if (path === "/api/pay/status") {
       return json({ keysBound: false, mode: "setup", plans: [], publicSalesAllowed: false, requiresBilling: false });
+    }
+    if (path === "/api/pay/plan") {
+      // Sales are paused on this site: no plans, no checkout.
+      return json({ ok: true, plans: [], publicSalesAllowed: false, requiresBilling: false });
+    }
+    if (path === "/api/pay/webhook" && request.method === "POST") {
+      if (!env.DB) return json({ received: false, error: "database_unavailable" }, 503);
+      const secret = env.STRIPE_WEBHOOK_SECRET || "";
+      const sigHeader = request.headers.get("stripe-signature") || "";
+      const parts = Object.fromEntries(
+        sigHeader.split(",").map((p) => {
+          const i = p.indexOf("=");
+          return i < 0 ? ["", ""] : [p.slice(0, i).trim(), p.slice(i + 1).trim()];
+        }).filter(([k]) => k)
+      );
+      const raw = await request.text();
+      if (!secret || !parts.v1 || !parts.t) {
+        return json({ received: false, error: "invalid_signature" }, 400);
+      }
+      const expected = Array.from(
+        new Uint8Array(await crypto.subtle.importKey("raw", new TextEncoder().encode(secret), { name: "HMAC", hash: "SHA-256" }, false, ["sign"])
+          .then((key) => crypto.subtle.sign("HMAC", key, new TextEncoder().encode(`${parts.t}.${raw}`))))
+      ).map((b) => b.toString(16).padStart(2, "0")).join("");
+      if (parts.v1 !== expected) {
+        return json({ received: false, error: "invalid_signature" }, 400);
+      }
+      let event;
+      try { event = JSON.parse(raw); } catch { return json({ received: false, error: "invalid_payload" }, 400); }
+      await fulfillStripeEvent(event, env);
+      return json({ received: true });
     }
     return json({ ok: false, error: "not_found" }, 404);
   }
