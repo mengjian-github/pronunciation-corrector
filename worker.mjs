@@ -12,6 +12,7 @@
 // Enforcing by default is not safe yet: the sites' ad and analytics tags load
 // scripts the allowlist cannot foresee, and a blocked script is a broken tool
 // or lost revenue that nothing on the page reports.
+import { handleSiteApi } from "./backend/site-api.mjs";
 // The enforce allowlist comes from dist/__shipsite/csp.json (written by the
 // postbuild generate-csp-manifest.mjs): per-route sha256 hashes for inline
 // scripts plus the sanctioned external script hosts, with 'wasm-unsafe-eval'
@@ -202,6 +203,12 @@ export default {
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
+    // Site backend routes (/api/…) are handled first; only page and asset
+    // requests fall through to the static assets.
+    if (new URL(request.url).pathname.startsWith("/api/")) {
+      const api = await handleSiteApi(request, env);
+      if (api) return api;
+    }
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);

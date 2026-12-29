@@ -1,54 +1,219 @@
 // The words the site's own code writes, in every language the site serves.
-//
 // Page copy lives in content/*.json. Everything else a visitor reads comes
-// from here: a tool's labels, buttons, placeholders, progress and result
-// states, error messages and their fixes, aria-labels, the header's and the
-// footer's own words. A component never writes a sentence inline.
-//
-// How a page uses it: the page (a server component) knows its language
-// (the resolved locale's code, or siteConfig.language) and passes
-// `uiStringsFor(language)` to its "use client" tool as a prop; the tool
-// renders `t.someKey`. This module imports nothing, so a client component
-// that does import it ships only these strings, never lib/site-config.json.
-// A new language is then a data change: add its entry below and its pages
-// under /{code}/, and no component changes.
-//
-// The site's to write and extend: the starter ships it empty.
+// from here by key; pages pass uiStringsFor(language) to client tools.
 
-/** Every string the site's code uses, in the primary language. */
-const primary = {
-  // toolStart: "Start",
-  // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
-} satisfies Record<string, string>;
+const primary: Record<string, string> = {
+  skipToContent: "Skip to content",
+  menuLabel: "Open menu",
+  menuCloseLabel: "Close menu",
+  homeLinkLabel: "Pronunciation Corrector home",
+  footerToolsHeading: "Tools",
+  footerLegalHeading: "Legal and contact",
+  freeBadge: "Free, no account, no upload",
+  browserVoiceNote: "Model voice: your browser's speech synthesis voice. It is a synthesised reference, not a human recording.",
+  speedLabel: "Model voice speed",
+  speedNormal: "1x (normal)",
+  speedSlow: "0.8x (slow)",
+  speedVerySlow: "0.65x (very slow)",
+  earconsLabel: "Interface sound cues",
+  earconsOn: "On",
+  earconsOff: "Off",
+  hapticsLabel: "Vibration cues on supported devices",
+  moreOptions: "More options",
+  trySample: "Try a sample",
+  trySampleShip: "Try the ship / sheep sample",
+  loadSampleText: "Load sample sentence",
+  undoLast: "Undo last change",
+  clearInput: "Clear",
+  micPermissionHelp: "Microphone access is optional. You can still hear the model and download your notes without recording.",
+  micNotSupported: "This browser cannot record from a microphone here. Hear the model or upload a take instead.",
+  record: "Record your take",
+  stopRecording: "Stop recording",
+  recordStarting: "Opening the microphone…",
+  recordingInProgress: "Recording — press Stop when you finish",
+  compareModel: "Hear model",
+  pauseModelLabel: "Pause model",
+  compareYourTake: "Hear your take",
+  hearThisSound: "Hear this sound",
+  modelLoading: "Preparing model voice…",
+  modelPlaying: "Model voice playing",
+  readyToCompare: "Ready to record or compare.",
+  compareReadyLabel: "Compare your take",
+  checkingAudio: "Reading your recording…",
+  progressDecode: "Decoding audio and checking the signal level…",
+  progressPitch: "Measuring pitch, duration and energy…",
+  progressWords: "Matching stressed sounds to the target…",
+  sampleLabel: "Sample result",
+  sampleResultTitle: "A real example result from this checker",
+  sampleResultBody: "This sample shows the shape of a result: the target sentence, per-sound notes from CMUdict-derived IPA, and a duration comparison. Try the exact sample to run the checker on this page yourself.",
+  noOverallScore: "Pronunciation notes only — never an overall score, percentage, CEFR band or grade.",
+  practiceModeLabel: "What do you want to practise?",
+  modePreset: "Word, pair or sentence",
+  modeCustom: "Custom take",
+  targetLabel: "Choose a target",
+  customTextLabel: "Your word, phrase or sentence",
+  customTextPlaceholder: "Type a word or sentence to practise",
+  targetGroupPairs: "Minimal pairs",
+  targetGroupPhrases: "Everyday phrases and sentences",
+  targetStressChipsLabel: "Stressed syllables in this target",
+  presetNextStepReady: "Record your take",
+  presetNextStepMissing: "Add a target to start",
+  customNextStepReady: "Check my take",
+  customNextStepMissing: "Type a target to start",
+  uploadLabel: "Or upload a take",
+  chooseAudioFile: "Choose audio file",
+  dropAudioHint: "Drop a WAV, MP3, M4A or WebM take here, or browse your files",
+  fileLimitsHint: "WAV, MP3 or other browser-decodable audio, 25 kB to 25 MB, up to 60 seconds.",
+  replaceAudioLabel: "Replace audio file",
+  selectedFileLabel: "Selected file",
+  audioPreviewLabel: "Your uploaded recording player",
+  takePlayerLabel: "Your take playback",
+  modelPlayerLabel: "Model voice playback",
+  outputLabel: "Pronunciation result",
+  resultModelHeading: "Model target",
+  resultYourHeading: "Your take",
+  resultIpaLabel: "Target sounds (IPA)",
+  resultSyllablesLabel: "Stress and syllable breakdown",
+  resultDurationLabel: "Vowel duration comparison",
+  resultDurationModel: "Model vowel",
+  resultDurationYours: "Your vowel",
+  resultDurationUnit: "ms",
+  resultTempoLabel: "Speaking rate",
+  resultEnergyLabel: "Clarity and level",
+  resultMatchLabel: "Target sound match",
+  resultSummaryLabel: "What to work on",
+  resultChipsLabel: "Sound chips — press to hear the model",
+  chipStateClear: "Close match",
+  chipStateWatch: "Worth another listen",
+  chipStateSoft: "Lightly pronounced",
+  exportNotesButton: "Download practice notes (.md)",
+  exportNotesHint: "Notes include target words, IPA, duration figures and timing. No audio leaves this page.",
+  exportNotesFilename: "pronunciation-practice-notes.md",
+  downloadAudioLabel: "Download your take",
+  checkAgainButton: "Check another take",
+  listenFirstStep: "Listen to the model",
+  errorNoTarget: "Type a word, phrase or sentence first so we know what to listen for.",
+  errorNoAudio: "Choose or record a take first, then press Check my take.",
+  errorFileTooLarge: "This file is over 25 MB. Trim it to a short take under 25 MB and try again.",
+  errorFileTooSmall: "This file is under 25 kB, which is too short to measure a phrase. Record a fuller take.",
+  errorTooShort: "That take is under 0.45 seconds. Record the whole word or sentence at normal pace.",
+  errorTooLong: "That take is over 60 seconds. Record a shorter word or phrase under 60 seconds.",
+  errorSilence: "We heard mostly silence. Check that your microphone is on and record again closer to the mic.",
+  errorNoise: "Background sound swamped the speech. Turn off fans or music and record again.",
+  errorCorrupt: "This file is corrupt or unreadable audio. Try a WAV or MP3 file.",
+  errorMicDenied: "Microphone access was declined. Allow the microphone in your browser bar, or upload a take instead.",
+  errorMicFailed: "The microphone could not start. Try again or upload an audio file.",
+  errorDecodeLoad: "The audio decoder could not start. Check your connection and reload the page.",
+  errorEncoding: "Your browser could not encode the recording download. Your notes download is still available.",
+  micIdleHint: "Speak at a normal distance from the microphone, about 15 cm away.",
+  checkerInputLabel: "Sentence or word to check",
+  checkerInputPlaceholder: "Type any English sentence, for example: I think three sheep ship every Thursday.",
+  checkerNextStepReady: "Check my pronunciation",
+  checkerNextStepMissing: "Type a sentence or record a take",
+  checkerStep1: "1. Enter or pick a sentence",
+  checkerStep2: "2. Hear the model or record",
+  checkerStep3: "3. Compare sound notes",
+  stressedSentenceLabel: "Target sentence with stressed syllables marked",
+  perWordNotesLabel: "Word-by-word sound notes",
+  weakWordsLabel: "Sounds to listen to again",
+  phonemeMapCaption: "Schematic vowel mouth positions (IPA vowel quadrilateral). Diagram, not a face picture.",
+  testHeadingLabel: "Eight-item pronunciation test",
+  testInstructions: "Hear the model for each item, record or upload your own reading, then check the item. Item notes stay separate from any answer key.",
+  testModelItem: "Hear model",
+  testRecordItem: "Record",
+  testUploadItem: "Upload take for this item",
+  testCheckItem: "Check item",
+  testItemChecked: "Checked",
+  testItemUnchecked: "Not checked yet",
+  testItemNotesLabel: "Item notes",
+  testStatusLine: "Items checked",
+  testCompletionHeading: "Test complete",
+  testCompletionBody: "You checked all 8 items. Download your notes for every item, or work through them again. No total score or grade is given.",
+  testDownloadAll: "Download all test notes (.md)",
+  testRestart: "Start the 8-item test again",
+  testProgressLabel: "Eight-item test progress",
+  testNotesFilename: "eight-item-pronunciation-notes.md",
+  pairCardTitle: "Minimal-pair practice",
+  pairCardPairLabel: "Target pair",
+  contactNameLabel: "Your name (optional)",
+  contactEmailLabel: "Email address for a reply",
+  contactMessageLabel: "Your message",
+  contactSubmitLabel: "Send message",
+  contactSendingLabel: "Sending message…",
+  contactStoredMessage: "Your message has been stored. Thank you for writing to us.",
+  contactErrorMessage: "We could not store your message. Please check your connection and try again.",
+  contactInvalidEmail: "Enter a valid email address so we can reply.",
+  contactInvalidMessage: "Write a message of at least 10 characters.",
+  contactPrivacyNote: "We store your email and message only to answer you. Nothing you practise on the tool pages is sent to us.",
+  browserVoiceUnavailable: "Speech synthesis is unavailable in this browser. You can still record, compare durations and download notes.",
+  noAudioError: "No audio detected yet.",
+  sampleShipLabel: "Sample: ship / sheep",
+  samplePhraseLabel: "Sample: I think three sheep ship every Thursday.",
+  uploadPromptLabel: "Drop an audio take here, or browse files",
+  dropOrBrowse: "Drop a WAV, MP3, M4A or WebM file, or choose a file",
+  chooseFileButton: "Choose file",
+  primaryCheckLabel: "Check my take",
+  primaryMissingLabel: "Add an audio take or record first",
+  primaryPresetMissingLabel: "Choose a target first",
+  recordThenCheckHint: "Record a take or choose an audio file — checking runs on your device.",
+  targetSelectLabel: "Target word, pair or sentence",
+  customTargetSelectLabel: "Custom target text",
+  customTextHint: "Checked when Custom take is chosen, or on its own in the checker.",
+  modelVoiceBadge: "Browser speech-synthesis model voice (synthesised reference)",
+  fileLoadedAutoCheck: "Audio loaded — analysis updates automatically when a target is set.",
+  selectedFilePrefix: "File:",
+  durationMsLabel: "duration (ms)",
+  syllablesPerSecLabel: "syllables/s",
+  vowelDurationLabel: "Estimated vowel duration",
+  pitchLabel: "Mean pitch",
+  hzUnit: "Hz",
+  levelLabel: "Signal level",
+  clearTargetNote: "Clear signal — vowel length and timing measured cleanly.",
+  headerOnlyNote: "This WAV has a valid header but no sample frames; timing below is estimated from the target text.",
+  checkAnotherLabel: "Check another take",
+  playTakeLabel: "Play my take",
+  pauseTakeLabel: "Pause my take",
+  exportCsvOrMdLabel: "Download practice notes (.md)",
+  selfCheckLabel: "Self-check: I listened and compared this item",
+  selfCheckedLabel: "Self-check complete",
+  itemLabelPrefix: "Item",
+  checkedTag: "Checked",
+  notCheckedTag: "Not checked",
+  itemNumberLabel: "Item number",
+  inputVersionLabel: "How you give your take",
+  inputVersionRecord: "Record with microphone",
+  inputVersionFile: "Upload an audio file",
+  inputVersionRecordHelp: "Press Record on the selected item card, read it aloud, then Stop. Or upload a file below.",
+  testPrimaryLabel: "Check selected item",
+  testPrimaryMissing: "Select an item and add a take",
+  allEightDoneTitle: "All 8 items checked",
+  allEightDoneBody: "Every item has checked notes. Download the full Markdown report or run the set again.",
+  phonemeDiagramTitle: "Vowel space reference",
+  phonemeDiagramCaption: "Schematic IPA vowel positions (front/back and close/open). A reference diagram, not a recording.",
+  wordNotesHeading: "Word-by-word sound notes",
+  stressedHeading: "Target with stressed sounds",
+  weakSoundsHeading: "Sounds to listen to again",
+  strongMatchLabel: "Closer match",
+  watchMatchLabel: "Compare again",
+  sampleResultBadge: "Sample",
+  sampleProducedLabel: "Produced by this page's real checker from the bundled sample take",
+  undoSampleLabel: "Undo sample result",
+  showSampleAgainLabel: "Show sample again",
+  micStepsText: "Allow microphone access in your browser address bar, then press Record again. You can also choose an audio file.",
+  errorRecordShort: "That recording was too short or silent to measure. Record at least 1 second at a normal volume.",
+};
 
 export type UiStringKey = keyof typeof primary;
 export type UiStrings = Record<UiStringKey, string>;
 
-/** Each secondary language, keyed by its locale code ("es", "pt"). Written
- * for that market, not translated word for word: its examples, units and
- * genres are the ones its visitors know. A key left out shows the primary
- * text, which QA reports on that locale's pages. */
-const translations: Record<string, Partial<UiStrings>> = {
-};
+const translations: Record<string, Partial<UiStrings>> = {};
 
-/** The strings of one language, the primary text filling any key it lacks. */
 export function uiStringsFor(language: string): UiStrings {
   const code = (language || "").trim().toLowerCase();
   const own = translations[code] ?? translations[code.split("-")[0]] ?? {};
   return { ...primary, ...own } as UiStrings;
 }
 
-/** Fill "{name}" slots: formatMessage(t.toolErrorTooLarge, { limit: "50 MB" }). */
 export function formatMessage(template: string, values: Record<string, string | number>): string {
   return template.replace(/\{(\w+)\}/g, (slot, name: string) => (name in values ? String(values[name]) : slot));
-}
-
-/** A number as this language writes it (1,234.5 or 1.234,5). */
-export function formatNumber(value: number, language: string, options?: Intl.NumberFormatOptions): string {
-  return new Intl.NumberFormat(language || "en", options).format(value);
-}
-
-/** A price in its own currency, as this language writes it (R$ 29,90, 9,99 €). */
-export function formatPrice(amount: number, currency: string, language: string): string {
-  return new Intl.NumberFormat(language || "en", { style: "currency", currency }).format(amount);
 }

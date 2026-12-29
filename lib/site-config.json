@@ -6,910 +6,339 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "Pronunciation Corrector — Free Listen, Repeat, Compare Drill",
-    "description": "A free pronunciation corrector that runs in your browser: play a reference clip, record yourself, and compare waveforms, vowel length, pauses and stress. Nothing is uploaded.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "Home",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "023adbad72d49274cda69c044fd338f9bfe96b97c9ff16bb5e17cd98beda7e3f",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:9d5734001d2ac07b8c874b5a5297f5b935c484d714b8820e17a22b74c880311e",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-29"
-  },
-  {
-    "path": "/pronunciation-checker/",
-    "contentKey": "pronunciation_checker",
-    "title": "Pronunciation Checker — Check Any Sentence Free, No Upload",
-    "description": "A free pronunciation checker that runs in your browser. Type any sentence, read it aloud or import a file, and see waveforms, pauses, stress peaks and vowel length side by side.",
-    "index": true,
-    "canonical": "/pronunciation-checker/",
-    "navLabel": "Checker",
-    "role": "tool",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/pronunciation-checker/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "34ae9668ba256b7cd4666c9e511e3193bbd591cab2341abeaf7da197d74fcc61",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:aa74e0df9100052907c423513a9cbfe5bf8d32678b2608f899cdc395081702d7",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-29"
-  },
-  {
-    "path": "/pronunciation-test/",
-    "contentKey": "pronunciation_test",
-    "title": "Pronunciation Corrector — Free 8-Item Pronunciation Test",
-    "description": "Take a free 8-item pronunciation test in your browser. Record minimal pairs and work sentences, see waveforms, timings and stress peaks per item, no upload and no score.",
-    "index": true,
-    "canonical": "/pronunciation-test/",
-    "navLabel": "Test",
-    "role": "tool",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/pronunciation-test/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "3c3e281a9e5afc16799cd639895e7668e2da02cf6c8bce207e09bff721b7fa4d",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:5501e2dc46b9caf5bc6e4e213141b22991c55b2b0c27eaceac520dce05589841",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-29"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Pronunciation Corrector Contact — Send a Message",
-    "description": "Contact Pronunciation Corrector about a measurement that looks wrong, a microphone or file problem, privacy requests, accessibility or feature ideas.",
-    "index": true,
-    "canonical": "/contact/",
-    "navLabel": "Pronunciation Corrector Contact — Send a Message",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "2cdecc79f404f7e340e7d76f2a1dba28d2c707ac019fd41cf74e2da3f167a871",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:be1985e3ffb86cd93dcb5a33d2a45a4a64c494d1a04d67ac79506a4fb06adf54",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-29"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "Pronunciation Corrector Privacy Policy",
-    "description": "How Pronunciation Corrector handles microphone audio, imported WAV or MP3 files, local browser processing, exported notes and messages sent through the contact form.",
-    "index": true,
-    "canonical": "/privacy/",
-    "navLabel": "Pronunciation Corrector Privacy Policy",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "e44592ee821c8ee8bcf2bcf1f374960ca3fadccb523d43b5a32074be9557c463",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:69eefa889d638b6d19b3c937a6eb5a4a55e3b76a2c577591ebe99f14158ac81b",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-29"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "Pronunciation Corrector Terms of Use",
-    "description": "Terms for using Pronunciation Corrector's free browser-based listening, recording, comparison and eight-item self-check practice tools.",
-    "index": true,
-    "canonical": "/terms/",
-    "navLabel": "Pronunciation Corrector Terms of Use",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "dee7e49cc6344cf18f4a9db8734efd5d6124ee063267ecb28584d79fe6ca2a43",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:329b8aa7ee97ecd1e0d397a42fa3fc248e825a7a96827b577121f9860afff360",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-29"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "Pronunciation Corrector Cookie Policy",
-    "description": "Which cookies Pronunciation Corrector uses, why delivery security cookies may appear, and how browser settings control cookies without blocking local audio practice.",
-    "index": true,
-    "canonical": "/cookies/",
-    "navLabel": "Pronunciation Corrector Cookie Policy",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/cookies/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "1bfd2ad30914a4813cd721bd8b5e067ef0f4be9508a00efa1368c97fa32442dc",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:5c3a6dda1ceecc9c416a7d6c010171861505f48287a77a4137c5853ae927052a",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-29"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Pronunciation Corrector — Free Listen, Repeat, Compare Drill",
+      "description": "A free pronunciation corrector that runs in your browser: play a reference clip, record yourself, and compare waveforms, vowel length, pauses and stress. Nothing is uploaded.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Home",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "023adbad72d49274cda69c044fd338f9bfe96b97c9ff16bb5e17cd98beda7e3f",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:9d5734001d2ac07b8c874b5a5297f5b935c484d714b8820e17a22b74c880311e",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/pronunciation-checker/",
+      "contentKey": "pronunciation_checker",
+      "title": "Pronunciation Checker — Check Any Sentence Free, No Upload",
+      "description": "A free pronunciation checker that runs in your browser. Type any sentence, read it aloud or import a file, and see waveforms, pauses, stress peaks and vowel length side by side.",
+      "index": true,
+      "canonical": "/pronunciation-checker/",
+      "navLabel": "Checker",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pronunciation-checker/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "34ae9668ba256b7cd4666c9e511e3193bbd591cab2341abeaf7da197d74fcc61",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:aa74e0df9100052907c423513a9cbfe5bf8d32678b2608f899cdc395081702d7",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/pronunciation-test/",
+      "contentKey": "pronunciation_test",
+      "title": "Pronunciation Corrector — Free 8-Item Pronunciation Test",
+      "description": "Take a free 8-item pronunciation test in your browser. Record minimal pairs and work sentences, see waveforms, timings and stress peaks per item, no upload and no score.",
+      "index": true,
+      "canonical": "/pronunciation-test/",
+      "navLabel": "Test",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pronunciation-test/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "3c3e281a9e5afc16799cd639895e7668e2da02cf6c8bce207e09bff721b7fa4d",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:5501e2dc46b9caf5bc6e4e213141b22991c55b2b0c27eaceac520dce05589841",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Pronunciation Corrector Contact — Send a Message",
+      "description": "Contact Pronunciation Corrector about a measurement that looks wrong, a microphone or file problem, privacy requests, accessibility or feature ideas.",
+      "index": true,
+      "canonical": "/contact/",
+      "navLabel": "Pronunciation Corrector Contact — Send a Message",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "2cdecc79f404f7e340e7d76f2a1dba28d2c707ac019fd41cf74e2da3f167a871",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:be1985e3ffb86cd93dcb5a33d2a45a4a64c494d1a04d67ac79506a4fb06adf54",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Pronunciation Corrector Privacy Policy",
+      "description": "How Pronunciation Corrector handles microphone audio, imported WAV or MP3 files, local browser processing, exported notes and messages sent through the contact form.",
+      "index": true,
+      "canonical": "/privacy/",
+      "navLabel": "Pronunciation Corrector Privacy Policy",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "e44592ee821c8ee8bcf2bcf1f374960ca3fadccb523d43b5a32074be9557c463",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:69eefa889d638b6d19b3c937a6eb5a4a55e3b76a2c577591ebe99f14158ac81b",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Pronunciation Corrector Terms of Use",
+      "description": "Terms for using Pronunciation Corrector's free browser-based listening, recording, comparison and eight-item self-check practice tools.",
+      "index": true,
+      "canonical": "/terms/",
+      "navLabel": "Pronunciation Corrector Terms of Use",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "dee7e49cc6344cf18f4a9db8734efd5d6124ee063267ecb28584d79fe6ca2a43",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:329b8aa7ee97ecd1e0d397a42fa3fc248e825a7a96827b577121f9860afff360",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Pronunciation Corrector Cookie Policy",
+      "description": "Which cookies Pronunciation Corrector uses, why delivery security cookies may appear, and how browser settings control cookies without blocking local audio practice.",
+      "index": true,
+      "canonical": "/cookies/",
+      "navLabel": "Pronunciation Corrector Cookie Policy",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "1bfd2ad30914a4813cd721bd8b5e067ef0f4be9508a00efa1368c97fa32442dc",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:5c3a6dda1ceecc9c416a7d6c010171861505f48287a77a4137c5853ae927052a",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    }
+  ],
   "nav": [
-  {
-    "label": "Home",
-    "href": "/"
-  }
-],
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Pronunciation Checker",
+      "href": "/pronunciation-checker/"
+    },
+    {
+      "label": "Pronunciation Test",
+      "href": "/pronunciation-test/"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact/"
+    }
+  ],
   "navGroups": [
-  {
-    "label": "Guides",
-    "items": [
-      {
-        "label": "Checker",
-        "href": "/pronunciation-checker/"
-      },
-      {
-        "label": "Test",
-        "href": "/pronunciation-test/"
-      }
-    ]
-  }
-],
+    {
+      "label": "Guides",
+      "items": [
+        {
+          "label": "Checker",
+          "href": "/pronunciation-checker/"
+        },
+        {
+          "label": "Test",
+          "href": "/pronunciation-test/"
+        }
+      ]
+    }
+  ],
   "navMore": [],
   "design": {
-  "background": "#f5f3ec",
-  "surface": "#ffffff",
-  "text": "#172033",
-  "accent": "#1844c7",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "layoutArchetype": "Tool stage on a committed cobalt field (one compact H1 line,",
-  "navigationModel": "Conventional single-row header: square cobalt caliper mark a",
-  "heroComposition": "Tool pages: full-bleed cobalt #1844C7 stage from under the h",
-  "radiusFamily": "Bench and Closing bands 12px, inner waveform lanes, tonal ba",
-  "buttonGeometry": "One filled primary action: solid cobalt #1844C7, white 600 I",
-  "surfaceTreatment": "Flat tonal steps only: cobalt stage #1844C7 and off-white pa",
-  "backgroundTexture": "None. Pure flat colour fields. The only repeated graphic is",
-  "dataDisplay": "Every measured number uses Inter tabular-nums with its unit",
-  "iconLanguage": "20px grid, 2px rounded-stroke functional icons in ink or cob",
-  "sectionSequence": [
-    "cobalt-tool-stage-h1-bench-live-status",
-    "opening-short-answer-with-brand-line",
-    "how-it-works-numbered-steps",
-    "what-the-readings-measure-unframed-rows",
-    "worked-ship-sheep-or-bit-beat-example-with-code-drawn-figure",
-    "practice-library-or-test-format-table",
-    "take-two-and-self-check-habits",
-    "export-and-ear-training-routine-prose",
-    "symptom-and-fix-troubleshooting",
-    "who-it-is-for-and-honest-limits-on-one-tonal-band",
-    "one-closing-actions-band-back-to-tool",
-    "footer-with-full-sitemap-groups"
-  ],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-    "Result arrival: waveforms reveal left-to-right over 280–320m",
-    "Playing state: a 2px playhead sweeps across the playing lane",
-    "Recording feedback: recording timer ticks via text and live"
-  ],
-  "typeScale": 1.25,
-  "headingWeight": 600,
-  "headingCase": "none",
-  "contentMeasure": 72,
-  "maxWidth": 1200,
-  "colors": {
     "background": "#f5f3ec",
     "surface": "#ffffff",
     "text": "#172033",
     "accent": "#1844c7",
-    "secondary": "#a85e00",
-    "gradient": {
-      "angle": 195,
-      "from": "#dadee8",
-      "to": "#b3bfe1"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "Tool stage on a committed cobalt field (one compact H1 line,",
+    "navigationModel": "Conventional single-row header: square cobalt caliper mark a",
+    "heroComposition": "Tool pages: full-bleed cobalt #1844C7 stage from under the h",
+    "radiusFamily": "Bench and Closing bands 12px, inner waveform lanes, tonal ba",
+    "buttonGeometry": "One filled primary action: solid cobalt #1844C7, white 600 I",
+    "surfaceTreatment": "Flat tonal steps only: cobalt stage #1844C7 and off-white pa",
+    "backgroundTexture": "None. Pure flat colour fields. The only repeated graphic is",
+    "dataDisplay": "Every measured number uses Inter tabular-nums with its unit",
+    "iconLanguage": "20px grid, 2px rounded-stroke functional icons in ink or cob",
+    "sectionSequence": [
+      "cobalt-tool-stage-h1-bench-live-status",
+      "opening-short-answer-with-brand-line",
+      "how-it-works-numbered-steps",
+      "what-the-readings-measure-unframed-rows",
+      "worked-ship-sheep-or-bit-beat-example-with-code-drawn-figure",
+      "practice-library-or-test-format-table",
+      "take-two-and-self-check-habits",
+      "export-and-ear-training-routine-prose",
+      "symptom-and-fix-troubleshooting",
+      "who-it-is-for-and-honest-limits-on-one-tonal-band",
+      "one-closing-actions-band-back-to-tool",
+      "footer-with-full-sitemap-groups"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "Result arrival: waveforms reveal left-to-right over 280–320m",
+      "Playing state: a 2px playhead sweeps across the playing lane",
+      "Recording feedback: recording timer ticks via text and live"
+    ],
+    "typeScale": 1.25,
+    "headingWeight": 600,
+    "headingCase": "none",
+    "contentMeasure": 72,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#f5f3ec",
+      "surface": "#ffffff",
+      "text": "#172033",
+      "accent": "#1844c7",
+      "secondary": "#a85e00",
+      "gradient": {
+        "angle": 195,
+        "from": "#dadee8",
+        "to": "#b3bfe1"
+      },
+      "font": "'Inter', system-ui, -apple-system, sans-serif",
+      "headingFont": "'Instrument Sans', system-ui, -apple-system, sans-serif"
     },
-    "font": "'Inter', system-ui, -apple-system, sans-serif",
-    "headingFont": "'Instrument Sans', system-ui, -apple-system, sans-serif"
-  },
-  "variantDefaults": {
-    "hero": "Tool pages: one compact Instrument Sans 600 H1 line in white",
-    "tool": "One bounded white #FFFFFF bench (2px #9FB1E4 border, 12px ra",
-    "cards": "Unframed rows: Instrument Sans 600 20px heading above one or",
-    "table": "Real table with full-width caption, Instrument Sans 600 head",
-    "steps": "Plain Arabic numerals at body text size in cobalt #1844C7 (f",
-    "faq": "Single-column native details/summary disclosures, question 1",
-    "actions": "Actions and secondary button placement: group buttons in one",
-    "statusStrip": "One flush role=status live strip along the workbench's botto",
-    "prose": "17px Inter, line-height 1.65–1.7, measure 68–80ch, paragraph",
-    "media": "Original code-matched illustration placed below the tool in",
-    "input": "Text and number inputs (.ss-field): white #FFFFFF fill, 2px",
-    "select": "Select dropdown (same family as text inputs): white #FFFFFF"
-  },
-  "aestheticDirection": "caliper workbook",
-  "customDialect": {
-    "space": {
-      "related": 0.95,
-      "group": 1.15,
-      "section": 1.2
+    "variantDefaults": {
+      "hero": "Tool pages: one compact Instrument Sans 600 H1 line in white",
+      "tool": "One bounded white #FFFFFF bench (2px #9FB1E4 border, 12px ra",
+      "cards": "Unframed rows: Instrument Sans 600 20px heading above one or",
+      "table": "Real table with full-width caption, Instrument Sans 600 head",
+      "steps": "Plain Arabic numerals at body text size in cobalt #1844C7 (f",
+      "faq": "Single-column native details/summary disclosures, question 1",
+      "actions": "Actions and secondary button placement: group buttons in one",
+      "statusStrip": "One flush role=status live strip along the workbench's botto",
+      "prose": "17px Inter, line-height 1.65–1.7, measure 68–80ch, paragraph",
+      "media": "Original code-matched illustration placed below the tool in",
+      "input": "Text and number inputs (.ss-field): white #FFFFFF fill, 2px",
+      "select": "Select dropdown (same family as text inputs): white #FFFFFF"
     },
-    "headingTracking": "-0.02em",
-    "displayFloorBoost": 1.05,
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 0.8,
-      "distance": 0.4,
-      "ease": "cubic-bezier(0.2, 0, 0, 1)"
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "Hear the gap in milliseconds, not a score.",
-    "lede": "Play a model, record locally and compare vowel length, pauses and stress peaks in milliseconds. Free and anonymous, with no audio uploads and no overall score."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav",
-        "variant": "Conventional header: cobalt caliper logo and Pronunciation C"
+    "aestheticDirection": "caliper workbook",
+    "customDialect": {
+      "space": {
+        "related": 0.95,
+        "group": 1.15,
+        "section": 1.2
       },
-      {
-        "type": "group",
-        "variant": "Committed cobalt stage field #1844C7 running unbroken from t",
-        "children": [
-          {
-            "type": "hero",
-            "variant": "One compact white Instrument Sans 600 H1 reading Pronunciati",
-            "emphasis": "lead"
-          },
-          {
-            "type": "tool",
-            "variant": "Single bounded off-white bench #FFFFFF (12px radius, 2px #9F",
-            "capability": "listen-repeat-compare",
-            "motion": "Waveforms draw left-to-right in 320ms on result arrival; sel"
-          },
-          {
-            "type": "statusStrip",
-            "variant": "One live role=status line flush with the bench's bottom insi"
-          }
-        ]
-      },
-      {
-        "type": "prose",
-        "variant": "Opening short answer directly beneath the cobalt stage on th"
-      },
-      {
-        "type": "steps",
-        "variant": "Five listen-repeat-compare steps with plain body-size numera",
-        "source": "how-it-works"
-      },
-      {
-        "type": "cards",
-        "variant": "Unframed definition rows in two columns on desktop (one on p",
-        "source": "what-we-measure"
-      },
-      {
-        "type": "table",
-        "variant": "Starter library table with full caption, 2px cobalt header r",
-        "source": "practice-library",
-        "mobilePresentation": "cards"
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 6,
-            "children": [
-              {
-                "type": "prose",
-                "variant": "Plain reading column with 1.65 line height and paragraph spa",
-                "source": "second-take"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 6,
-            "children": [
-              {
-                "type": "prose",
-                "variant": "Plain reading column set on the same off-white ground so the",
-                "source": "self-check"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "prose",
-        "variant": "Export explanation set on one flat #E8EDF8 tonal band (12px",
-        "source": "export-notes"
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 6,
-            "children": [
-              {
-                "type": "prose",
-                "variant": "Unframed listening-guidance prose, headings and lists spaced",
-                "source": "ear-training"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 6,
-            "children": [
-              {
-                "type": "prose",
-                "variant": "Ten-minute routine prose and list items, full frozen text, g",
-                "source": "routine"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "cards",
-        "variant": "Symptom-and-fix unframed rows: each frozen h3 names the prob",
-        "source": "troubleshooting"
-      },
-      {
-        "type": "prose",
-        "variant": "Audience paragraphs and list items at a comfortable 72ch mea",
-        "source": "who-it-is-for"
-      },
-      {
-        "type": "cards",
-        "variant": "Honest-boundary rows set together on one #E8EDF8 tonal step",
-        "source": "limitations"
-      },
-      {
-        "type": "actions",
-        "variant": "The page's single Closing band on solid cobalt #1844C7 (12px",
-        "source": "start"
-      },
-      {
-        "type": "footer",
-        "variant": "Off-white and pale-cobalt footer on one shared content edge:"
+      "headingTracking": "-0.02em",
+      "displayFloorBoost": 1.05,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.8,
+        "distance": 0.4,
+        "ease": "cubic-bezier(0.2, 0, 0, 1)"
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/pronunciation-checker/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav",
-          "variant": "Same site header; Checker link marked current via aria-curre"
-        },
-        {
-          "type": "group",
-          "variant": "Cobalt stage field #1844C7 from header foot to bench base",
-          "children": [
-            {
-              "type": "hero",
-              "variant": "One compact white H1 'Pronunciation Checker' in Instrument S",
-              "emphasis": "lead"
-            },
-            {
-              "type": "tool",
-              "variant": "Same site workbench family preset for custom sentences and i",
-              "collapse": "stack",
-              "capability": "custom-take-checker",
-              "motion": "Waveform traces draw in 300ms on result arrival; none under"
-            },
-            {
-              "type": "statusStrip",
-              "variant": "Flush role=status strip at bench base reporting target chara"
-            }
-          ]
-        },
-        {
-          "type": "prose",
-          "variant": "Opening short answer under the tool on off-white ground (68–"
-        },
-        {
-          "type": "steps",
-          "variant": "Numbered beats with plain cobalt numerals and full frozen su",
-          "source": "how-it-works"
-        },
-        {
-          "type": "cards",
-          "variant": "Unframed rows on a flat #E8EDF8 tonal band explaining custom",
-          "source": "custom-sentences-and-import"
-        },
-        {
-          "type": "table",
-          "variant": "Two-column measurement/meaning table with caption, 2px cobal",
-          "source": "reading-your-result",
-          "mobilePresentation": "cards"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 6,
-              "children": [
-                {
-                  "type": "cards",
-                  "variant": "ship/sheep, bit/beat and mouth-position rows with large legi",
-                  "source": "vowel-pairs-worked-example"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 6,
-              "children": [
-                {
-                  "type": "prose",
-                  "variant": "IPA and stress-mark guide set as comfortable reading prose a",
-                  "source": "ipa-and-stress-marks"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "prose",
-          "variant": "Full frozen self-check and take-two explanation, 72ch measur",
-          "source": "self-check-and-second-take"
-        },
-        {
-          "type": "cards",
-          "variant": "Symptom-and-fix unframed rows in two columns on desktop, one",
-          "source": "troubleshooting"
-        },
-        {
-          "type": "cards",
-          "variant": "Honest limits set on one #E8EDF8 tonal step band, unframed r",
-          "source": "limitations"
-        },
-        {
-          "type": "prose",
-          "variant": "Plain audience prose at comfortable measure with all frozen",
-          "source": "who-this-is-for"
-        },
-        {
-          "type": "prose",
-          "variant": "Frozen start section rendered in place in copy order with it",
-          "source": "start"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 6,
-              "children": [
-                {
-                  "type": "prose",
-                  "variant": "Word-stress section with its frozen table (styled with heade",
-                  "source": "word-stress"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 6,
-              "children": [
-                {
-                  "type": "prose",
-                  "variant": "Pause-placement guide in unframed prose and lists on the sha",
-                  "source": "pause-placement"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "cards",
-          "variant": "Five work-phrase rows with the quoted phrase in Instrument S",
-          "source": "work-phrases"
-        },
-        {
-          "type": "prose",
-          "variant": "Practice-notes prose and self-check list items with inline l",
-          "source": "practice-notes"
-        },
-        {
-          "type": "cards",
-          "variant": "Additional vowel-pair rows with large IPA in Inter at a legi",
-          "source": "vowel-pairs-more"
-        },
-        {
-          "type": "actions",
-          "variant": "Page Closing band on solid cobalt #1844C7 with one underline",
-          "motion": "none"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Hear the gap in milliseconds, not a score.",
+      "lede": "Play a model, record locally and compare vowel length, pauses and stress peaks in milliseconds. Free and anonymous, with no audio uploads and no overall score."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "/pronunciation-test/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav",
-          "variant": "Same site header with Test marked aria-current=page."
-        },
-        {
-          "type": "group",
-          "variant": "Cobalt stage field #1844C7 from header foot to bench base",
-          "children": [
-            {
-              "type": "hero",
-              "variant": "Compact white H1 'Pronunciation Test: Free 8-Item Speaking S",
-              "emphasis": "lead"
-            },
-            {
-              "type": "tool",
-              "variant": "Same site workbench preset as a numbered test worksheet: wra",
-              "capability": "eight-item-test",
-              "motion": "Item card switches with a short 160ms opacity transition; in"
-            },
-            {
-              "type": "statusStrip",
-              "variant": "Flush role=status strip reporting 'Item 1 of 8 · ready to re"
-            }
-          ]
-        },
-        {
-          "type": "prose",
-          "variant": "Opening short answer beneath the workbench on off-white grou"
-        },
-        {
-          "type": "table",
-          "variant": "Frozen report-contents table styled with 2px cobalt header r",
-          "source": "test-format",
-          "mobilePresentation": "cards"
-        },
-        {
-          "type": "steps",
-          "variant": "Six frozen steps as plain cobalt numerals at body size, head",
-          "source": "how-to-take-it"
-        },
-        {
-          "type": "cards",
-          "variant": "Bit-or-beat worked example Input / Output / Verification ite",
-          "source": "worked-example"
-        },
-        {
-          "type": "prose",
-          "variant": "Why there is no 0–100 score set on a flat #E8EDF8 tonal band",
-          "source": "scoring-and-limits"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 6,
-              "children": [
-                {
-                  "type": "prose",
-                  "variant": "Pre-test checklist prose and items at comfortable measure, c",
-                  "source": "before-you-start"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 6,
-              "children": [
-                {
-                  "type": "cards",
-                  "variant": "Troubleshooting items as unframed symptom-and-fix rows, full",
-                  "source": "troubleshooting"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "prose",
-          "variant": "Good-fit and poor-fit items set as two clearly titled unfram",
-          "source": "who-it-suits"
-        },
-        {
-          "type": "prose",
-          "variant": "After-the-test paragraphs with the frozen '/' listen-repeat-",
-          "source": "after-the-test"
-        },
-        {
-          "type": "prose",
-          "variant": "Frozen start section set in its copy-order position with its",
-          "source": "start"
-        },
-        {
-          "type": "prose",
-          "variant": "Second-take guidance as four unframed titled paragraphs in t",
-          "source": "second-take"
-        },
-        {
-          "type": "actions",
-          "variant": "Single page Closing band on cobalt #1844C7 carrying one unde",
-          "motion": "none"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "Short cobalt title band with white H1 'Contact Pronunciation"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "variant": "Contact form card placed where the eye lands: a real form da",
-              "span": 7,
-              "children": [
-                {
-                  "type": "actions",
-                  "variant": "The form's own submit button and adjacent live role=status d"
-                }
-              ]
-            },
-            {
-              "type": "aside",
-              "span": 5,
-              "children": [
-                {
-                  "type": "prose",
-                  "variant": "What to include for a wrong measurement, set beside the form",
-                  "source": "wrong-result"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "prose",
-          "variant": "Unframed prose and titled list items on shared left edge, fu",
-          "source": "technical-and-ideas"
-        },
-        {
-          "type": "prose",
-          "variant": "Unframed prose and list items with privacy-policy and checke",
-          "source": "privacy-and-access"
-        },
-        {
-          "type": "cards",
-          "variant": "Scope boundary set on one flat #E8EDF8 tonal band, unframed,",
-          "source": "cannot-help"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "Compact cobalt title band with white H1 from frozen copy and"
-        },
-        {
-          "type": "prose",
-          "variant": "Readable legal prose at 72ch measure, 1.7 line height, gener",
-          "source": "audio-processing"
-        },
-        {
-          "type": "prose",
-          "variant": "Plain prose in frozen order on the off-white ground.",
-          "source": "local-analysis"
-        },
-        {
-          "type": "prose",
-          "variant": "Plain prose in frozen order.",
-          "source": "exports-and-storage"
-        },
-        {
-          "type": "prose",
-          "variant": "Plain prose in frozen order with contact link intact.",
-          "source": "contact-data"
-        },
-        {
-          "type": "prose",
-          "variant": "Plain prose in frozen order, sections separated by tonal spa",
-          "source": "service-and-changes"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "Compact cobalt title band with white H1 from frozen copy and"
-        },
-        {
-          "type": "prose",
-          "variant": "Readable legal prose at 72ch measure and 1.7 line height, fu",
-          "source": "educational-purpose"
-        },
-        {
-          "type": "prose",
-          "variant": "Plain prose in frozen order with list spacing.",
-          "source": "visitor-responsibility"
-        },
-        {
-          "type": "prose",
-          "variant": "Plain prose in frozen order, attribution and licence links i",
-          "source": "intellectual-property"
-        },
-        {
-          "type": "prose",
-          "variant": "Plain prose in frozen order.",
-          "source": "availability-liability"
-        },
-        {
-          "type": "prose",
-          "variant": "Plain prose in frozen order on the site's off-white ground a",
-          "source": "independence-changes"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/cookies/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "Compact cobalt title band with white H1 from frozen copy and"
-        },
-        {
-          "type": "prose",
-          "variant": "Readable prose at 72ch measure and 1.7 line height, full fro",
-          "source": "what-cookies-are"
-        },
-        {
-          "type": "prose",
-          "variant": "Plain prose and lists in frozen order.",
-          "source": "cookies-we-use"
-        },
-        {
-          "type": "prose",
-          "variant": "Plain prose explaining local browser audio memory in frozen",
-          "source": "local-not-cookies"
-        },
-        {
-          "type": "prose",
-          "variant": "Plain prose and browser-setting guidance in frozen order.",
-          "source": "managing-cookies"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/": {
+  "composition": {
     "root": {
       "type": "shell",
       "children": [
@@ -1043,851 +472,1454 @@
         }
       ]
     }
-  }
-},
+  },
+  "routeCompositions": {
+    "/pronunciation-checker/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav",
+            "variant": "Same site header; Checker link marked current via aria-curre"
+          },
+          {
+            "type": "group",
+            "variant": "Cobalt stage field #1844C7 from header foot to bench base",
+            "children": [
+              {
+                "type": "hero",
+                "variant": "One compact white H1 'Pronunciation Checker' in Instrument S",
+                "emphasis": "lead"
+              },
+              {
+                "type": "tool",
+                "variant": "Same site workbench family preset for custom sentences and i",
+                "collapse": "stack",
+                "capability": "custom-take-checker",
+                "motion": "Waveform traces draw in 300ms on result arrival; none under"
+              },
+              {
+                "type": "statusStrip",
+                "variant": "Flush role=status strip at bench base reporting target chara"
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "variant": "Opening short answer under the tool on off-white ground (68–"
+          },
+          {
+            "type": "steps",
+            "variant": "Numbered beats with plain cobalt numerals and full frozen su",
+            "source": "how-it-works"
+          },
+          {
+            "type": "cards",
+            "variant": "Unframed rows on a flat #E8EDF8 tonal band explaining custom",
+            "source": "custom-sentences-and-import"
+          },
+          {
+            "type": "table",
+            "variant": "Two-column measurement/meaning table with caption, 2px cobal",
+            "source": "reading-your-result",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "ship/sheep, bit/beat and mouth-position rows with large legi",
+                    "source": "vowel-pairs-worked-example"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "IPA and stress-mark guide set as comfortable reading prose a",
+                    "source": "ipa-and-stress-marks"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "variant": "Full frozen self-check and take-two explanation, 72ch measur",
+            "source": "self-check-and-second-take"
+          },
+          {
+            "type": "cards",
+            "variant": "Symptom-and-fix unframed rows in two columns on desktop, one",
+            "source": "troubleshooting"
+          },
+          {
+            "type": "cards",
+            "variant": "Honest limits set on one #E8EDF8 tonal step band, unframed r",
+            "source": "limitations"
+          },
+          {
+            "type": "prose",
+            "variant": "Plain audience prose at comfortable measure with all frozen",
+            "source": "who-this-is-for"
+          },
+          {
+            "type": "prose",
+            "variant": "Frozen start section rendered in place in copy order with it",
+            "source": "start"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "Word-stress section with its frozen table (styled with heade",
+                    "source": "word-stress"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "Pause-placement guide in unframed prose and lists on the sha",
+                    "source": "pause-placement"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "variant": "Five work-phrase rows with the quoted phrase in Instrument S",
+            "source": "work-phrases"
+          },
+          {
+            "type": "prose",
+            "variant": "Practice-notes prose and self-check list items with inline l",
+            "source": "practice-notes"
+          },
+          {
+            "type": "cards",
+            "variant": "Additional vowel-pair rows with large IPA in Inter at a legi",
+            "source": "vowel-pairs-more"
+          },
+          {
+            "type": "actions",
+            "variant": "Page Closing band on solid cobalt #1844C7 with one underline",
+            "motion": "none"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/pronunciation-test/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav",
+            "variant": "Same site header with Test marked aria-current=page."
+          },
+          {
+            "type": "group",
+            "variant": "Cobalt stage field #1844C7 from header foot to bench base",
+            "children": [
+              {
+                "type": "hero",
+                "variant": "Compact white H1 'Pronunciation Test: Free 8-Item Speaking S",
+                "emphasis": "lead"
+              },
+              {
+                "type": "tool",
+                "variant": "Same site workbench preset as a numbered test worksheet: wra",
+                "capability": "eight-item-test",
+                "motion": "Item card switches with a short 160ms opacity transition; in"
+              },
+              {
+                "type": "statusStrip",
+                "variant": "Flush role=status strip reporting 'Item 1 of 8 · ready to re"
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "variant": "Opening short answer beneath the workbench on off-white grou"
+          },
+          {
+            "type": "table",
+            "variant": "Frozen report-contents table styled with 2px cobalt header r",
+            "source": "test-format",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "steps",
+            "variant": "Six frozen steps as plain cobalt numerals at body size, head",
+            "source": "how-to-take-it"
+          },
+          {
+            "type": "cards",
+            "variant": "Bit-or-beat worked example Input / Output / Verification ite",
+            "source": "worked-example"
+          },
+          {
+            "type": "prose",
+            "variant": "Why there is no 0–100 score set on a flat #E8EDF8 tonal band",
+            "source": "scoring-and-limits"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "Pre-test checklist prose and items at comfortable measure, c",
+                    "source": "before-you-start"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "Troubleshooting items as unframed symptom-and-fix rows, full",
+                    "source": "troubleshooting"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "variant": "Good-fit and poor-fit items set as two clearly titled unfram",
+            "source": "who-it-suits"
+          },
+          {
+            "type": "prose",
+            "variant": "After-the-test paragraphs with the frozen '/' listen-repeat-",
+            "source": "after-the-test"
+          },
+          {
+            "type": "prose",
+            "variant": "Frozen start section set in its copy-order position with its",
+            "source": "start"
+          },
+          {
+            "type": "prose",
+            "variant": "Second-take guidance as four unframed titled paragraphs in t",
+            "source": "second-take"
+          },
+          {
+            "type": "actions",
+            "variant": "Single page Closing band on cobalt #1844C7 carrying one unde",
+            "motion": "none"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "Short cobalt title band with white H1 'Contact Pronunciation"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "variant": "Contact form card placed where the eye lands: a real form da",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "actions",
+                    "variant": "The form's own submit button and adjacent live role=status d"
+                  }
+                ]
+              },
+              {
+                "type": "aside",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "What to include for a wrong measurement, set beside the form",
+                    "source": "wrong-result"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "variant": "Unframed prose and titled list items on shared left edge, fu",
+            "source": "technical-and-ideas"
+          },
+          {
+            "type": "prose",
+            "variant": "Unframed prose and list items with privacy-policy and checke",
+            "source": "privacy-and-access"
+          },
+          {
+            "type": "cards",
+            "variant": "Scope boundary set on one flat #E8EDF8 tonal band, unframed,",
+            "source": "cannot-help"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "Compact cobalt title band with white H1 from frozen copy and"
+          },
+          {
+            "type": "prose",
+            "variant": "Readable legal prose at 72ch measure, 1.7 line height, gener",
+            "source": "audio-processing"
+          },
+          {
+            "type": "prose",
+            "variant": "Plain prose in frozen order on the off-white ground.",
+            "source": "local-analysis"
+          },
+          {
+            "type": "prose",
+            "variant": "Plain prose in frozen order.",
+            "source": "exports-and-storage"
+          },
+          {
+            "type": "prose",
+            "variant": "Plain prose in frozen order with contact link intact.",
+            "source": "contact-data"
+          },
+          {
+            "type": "prose",
+            "variant": "Plain prose in frozen order, sections separated by tonal spa",
+            "source": "service-and-changes"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "Compact cobalt title band with white H1 from frozen copy and"
+          },
+          {
+            "type": "prose",
+            "variant": "Readable legal prose at 72ch measure and 1.7 line height, fu",
+            "source": "educational-purpose"
+          },
+          {
+            "type": "prose",
+            "variant": "Plain prose in frozen order with list spacing.",
+            "source": "visitor-responsibility"
+          },
+          {
+            "type": "prose",
+            "variant": "Plain prose in frozen order, attribution and licence links i",
+            "source": "intellectual-property"
+          },
+          {
+            "type": "prose",
+            "variant": "Plain prose in frozen order.",
+            "source": "availability-liability"
+          },
+          {
+            "type": "prose",
+            "variant": "Plain prose in frozen order on the site's off-white ground a",
+            "source": "independence-changes"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "Compact cobalt title band with white H1 from frozen copy and"
+          },
+          {
+            "type": "prose",
+            "variant": "Readable prose at 72ch measure and 1.7 line height, full fro",
+            "source": "what-cookies-are"
+          },
+          {
+            "type": "prose",
+            "variant": "Plain prose and lists in frozen order.",
+            "source": "cookies-we-use"
+          },
+          {
+            "type": "prose",
+            "variant": "Plain prose explaining local browser audio memory in frozen",
+            "source": "local-not-cookies"
+          },
+          {
+            "type": "prose",
+            "variant": "Plain prose and browser-setting guidance in frozen order.",
+            "source": "managing-cookies"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav",
+            "variant": "Conventional header: cobalt caliper logo and Pronunciation C"
+          },
+          {
+            "type": "group",
+            "variant": "Committed cobalt stage field #1844C7 running unbroken from t",
+            "children": [
+              {
+                "type": "hero",
+                "variant": "One compact white Instrument Sans 600 H1 reading Pronunciati",
+                "emphasis": "lead"
+              },
+              {
+                "type": "tool",
+                "variant": "Single bounded off-white bench #FFFFFF (12px radius, 2px #9F",
+                "capability": "listen-repeat-compare",
+                "motion": "Waveforms draw left-to-right in 320ms on result arrival; sel"
+              },
+              {
+                "type": "statusStrip",
+                "variant": "One live role=status line flush with the bench's bottom insi"
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "variant": "Opening short answer directly beneath the cobalt stage on th"
+          },
+          {
+            "type": "steps",
+            "variant": "Five listen-repeat-compare steps with plain body-size numera",
+            "source": "how-it-works"
+          },
+          {
+            "type": "cards",
+            "variant": "Unframed definition rows in two columns on desktop (one on p",
+            "source": "what-we-measure"
+          },
+          {
+            "type": "table",
+            "variant": "Starter library table with full caption, 2px cobalt header r",
+            "source": "practice-library",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "Plain reading column with 1.65 line height and paragraph spa",
+                    "source": "second-take"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "Plain reading column set on the same off-white ground so the",
+                    "source": "self-check"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "variant": "Export explanation set on one flat #E8EDF8 tonal band (12px",
+            "source": "export-notes"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "Unframed listening-guidance prose, headings and lists spaced",
+                    "source": "ear-training"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "Ten-minute routine prose and list items, full frozen text, g",
+                    "source": "routine"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "variant": "Symptom-and-fix unframed rows: each frozen h3 names the prob",
+            "source": "troubleshooting"
+          },
+          {
+            "type": "prose",
+            "variant": "Audience paragraphs and list items at a comfortable 72ch mea",
+            "source": "who-it-is-for"
+          },
+          {
+            "type": "cards",
+            "variant": "Honest-boundary rows set together on one #E8EDF8 tonal step",
+            "source": "limitations"
+          },
+          {
+            "type": "actions",
+            "variant": "The page's single Closing band on solid cobalt #1844C7 (12px",
+            "source": "start"
+          },
+          {
+            "type": "footer",
+            "variant": "Off-white and pale-cobalt footer on one shared content edge:"
+          }
+        ]
+      }
+    }
+  },
   "capabilities": [],
   "toolSpecs": [
-  {
-    "id": "listen-repeat-compare",
-    "title": "Listen, repeat, compare drill",
-    "jtbd": "For a chosen word, minimal pair or sentence, play a reference clip, record speech locally, and return side-by-side waveforms, vowel-window ms difference, pauses and stress peaks with single-sound retry and notes export.",
-    "inputs": [
-      {
-        "id": "practicemode",
-        "kind": "select",
-        "label": "Drill mode",
-        "required": true,
-        "options": [
-          {
-            "value": "preset",
-            "label": "Word, pair or sentence"
-          },
-          {
-            "value": "custom",
-            "label": "Custom take"
-          }
-        ]
-      },
-      {
-        "id": "target",
-        "kind": "select",
-        "label": "Word, minimal pair or sentence",
-        "options": [
-          {
-            "value": "ship/sheep",
-            "label": "ship / sheep"
-          },
-          {
-            "value": "bit/beat",
-            "label": "bit / beat"
-          },
-          {
-            "value": "live/leave",
-            "label": "live / leave"
-          },
-          {
-            "value": "full/fool",
-            "label": "full / fool"
-          },
-          {
-            "value": "Could you confirm the schedule?",
-            "label": "Could you confirm the schedule?"
-          },
-          {
-            "value": "Could you send me the agenda?",
-            "label": "Could you send me the agenda?"
-          }
-        ]
-      },
-      {
-        "id": "customtext",
-        "kind": "text",
-        "label": "Custom word, pair or sentence",
-        "placeholder": "Type a word, pair or sentence to practise",
-        "typical": {
+    {
+      "id": "listen-repeat-compare",
+      "title": "Listen, repeat, compare drill",
+      "jtbd": "For a chosen word, minimal pair or sentence, play a reference clip, record speech locally, and return side-by-side waveforms, vowel-window ms difference, pauses and stress peaks with single-sound retry and notes export.",
+      "inputs": [
+        {
+          "id": "practicemode",
+          "kind": "select",
+          "label": "Drill mode",
+          "required": true,
+          "options": [
+            {
+              "value": "preset",
+              "label": "Word, pair or sentence"
+            },
+            {
+              "value": "custom",
+              "label": "Custom take"
+            }
+          ]
+        },
+        {
+          "id": "target",
+          "kind": "select",
+          "label": "Word, minimal pair or sentence",
+          "options": [
+            {
+              "value": "ship/sheep",
+              "label": "ship / sheep"
+            },
+            {
+              "value": "bit/beat",
+              "label": "bit / beat"
+            },
+            {
+              "value": "live/leave",
+              "label": "live / leave"
+            },
+            {
+              "value": "full/fool",
+              "label": "full / fool"
+            },
+            {
+              "value": "Could you confirm the schedule?",
+              "label": "Could you confirm the schedule?"
+            },
+            {
+              "value": "Could you send me the agenda?",
+              "label": "Could you send me the agenda?"
+            }
+          ]
+        },
+        {
+          "id": "customtext",
           "kind": "text",
-          "profile": "an English word, minimal pair or work phrase up to 20 words and 200 characters",
-          "content": "Could you send me the agenda?"
+          "label": "Custom word, pair or sentence",
+          "placeholder": "Type a word, pair or sentence to practise",
+          "typical": {
+            "kind": "text",
+            "profile": "an English word, minimal pair or work phrase up to 20 words and 200 characters",
+            "content": "Could you send me the agenda?"
+          }
+        },
+        {
+          "id": "audiofile",
+          "kind": "file",
+          "label": "Import a WAV or MP3 take",
+          "required": true,
+          "typical": {
+            "kind": "speech",
+            "profile": "a 1–8 second English speech take in WAV or MP3 format, under 25 MB and under 60 seconds"
+          }
         }
+      ],
+      "output": {
+        "label": "Reference-and-attempt comparison and Markdown practice note",
+        "description": "The drill renders the mode buttons (Word, pair or sentence, Custom take) and an 8-item test link to /pronunciation-test/. Reference audio plays bundled licensed human clips where available and otherwi"
       },
-      {
-        "id": "audiofile",
-        "kind": "file",
-        "label": "Import a WAV or MP3 take",
-        "required": true,
-        "typical": {
-          "kind": "speech",
-          "profile": "a 1–8 second English speech take in WAV or MP3 format, under 25 MB and under 60 seconds"
+      "acceptance": [
+        {
+          "id": "pair-import-report",
+          "given": {
+            "practicemode": "preset",
+            "target": "ship/sheep"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "ship"
+            },
+            {
+              "kind": "contains",
+              "value": "ms"
+            },
+            {
+              "kind": "non-empty"
+            }
+          ],
+          "files": {
+            "audiofile": {
+              "name": "shipsite-test-music.wav",
+              "mimeType": "audio/wav",
+              "base64": "UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="
+            }
+          },
+          "expectedState": "success"
+        },
+        {
+          "id": "custom-sentence-report",
+          "given": {
+            "practicemode": "custom",
+            "customtext": "Could you send me the agenda?"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "agenda"
+            },
+            {
+              "kind": "contains",
+              "value": "ms"
+            }
+          ],
+          "files": {
+            "audiofile": {
+              "name": "shipsite-test-music.wav",
+              "mimeType": "audio/wav",
+              "base64": "UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="
+            }
+          },
+          "expectedState": "success"
+        },
+        {
+          "id": "corrupt-file-refused",
+          "given": {
+            "practicemode": "preset",
+            "target": "ship/sheep",
+            "customtext": ""
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "corrupt or unreadable"
+            }
+          ],
+          "files": {
+            "audiofile": {
+              "name": "broken.wav",
+              "mimeType": "audio/wav",
+              "base64": "AAAAAA=="
+            }
+          },
+          "expectedState": "error"
+        },
+        {
+          "id": "sound-select-and-notes-download",
+          "given": {
+            "practicemode": "preset",
+            "target": "ship/sheep"
+          },
+          "expect": [],
+          "actions": [
+            {
+              "do": "upload",
+              "target": "#audioFile",
+              "fixture": "music-wav"
+            },
+            {
+              "do": "wait",
+              "ms": 2500
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "ms"
+            },
+            {
+              "do": "click",
+              "target": "[data-sound-chip]",
+              "nth": 1
+            },
+            {
+              "do": "assert-attr",
+              "target": "[data-sound-chip]",
+              "attr": "aria-pressed",
+              "equals": "true",
+              "nth": 1
+            },
+            {
+              "do": "download",
+              "target": "[data-export-notes]",
+              "type": "md"
+            }
+          ]
         }
-      }
-    ],
-    "output": {
-      "label": "Reference-and-attempt comparison and Markdown practice note",
-      "description": "The drill renders the mode buttons (Word, pair or sentence, Custom take) and an 8-item test link to /pronunciation-test/. Reference audio plays bundled licensed human clips where available and otherwi"
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "All decoding, RMS envelope, pause, NSDF pitch and vowel-window analysis run locally in the visitor's browser on AudioBuffer PCM; microphone audio and imported files are never uploaded. Bundled referen"
     },
-    "acceptance": [
-      {
-        "id": "pair-import-report",
-        "given": {
-          "practicemode": "preset",
-          "target": "ship/sheep"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "ship"
-          },
-          {
-            "kind": "contains",
-            "value": "ms"
-          },
-          {
-            "kind": "non-empty"
-          }
-        ],
-        "files": {
-          "audiofile": {
-            "name": "shipsite-test-music.wav",
-            "mimeType": "audio/wav",
-            "base64": "UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="
-          }
-        },
-        "expectedState": "success"
-      },
-      {
-        "id": "custom-sentence-report",
-        "given": {
-          "practicemode": "custom",
-          "customtext": "Could you send me the agenda?"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "agenda"
-          },
-          {
-            "kind": "contains",
-            "value": "ms"
-          }
-        ],
-        "files": {
-          "audiofile": {
-            "name": "shipsite-test-music.wav",
-            "mimeType": "audio/wav",
-            "base64": "UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="
-          }
-        },
-        "expectedState": "success"
-      },
-      {
-        "id": "corrupt-file-refused",
-        "given": {
-          "practicemode": "preset",
-          "target": "ship/sheep",
-          "customtext": ""
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "corrupt or unreadable"
-          }
-        ],
-        "files": {
-          "audiofile": {
-            "name": "broken.wav",
-            "mimeType": "audio/wav",
-            "base64": "AAAAAA=="
-          }
-        },
-        "expectedState": "error"
-      },
-      {
-        "id": "sound-select-and-notes-download",
-        "given": {
-          "practicemode": "preset",
-          "target": "ship/sheep"
-        },
-        "expect": [],
-        "actions": [
-          {
-            "do": "upload",
-            "target": "#audioFile",
-            "fixture": "music-wav"
-          },
-          {
-            "do": "wait",
-            "ms": 2500
-          },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "ms"
-          },
-          {
-            "do": "click",
-            "target": "[data-sound-chip]",
-            "nth": 1
-          },
-          {
-            "do": "assert-attr",
-            "target": "[data-sound-chip]",
-            "attr": "aria-pressed",
-            "equals": "true",
-            "nth": 1
-          },
-          {
-            "do": "download",
-            "target": "[data-export-notes]",
-            "type": "md"
-          }
-        ]
-      }
-    ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "All decoding, RMS envelope, pause, NSDF pitch and vowel-window analysis run locally in the visitor's browser on AudioBuffer PCM; microphone audio and imported files are never uploaded. Bundled referen"
-  },
-  {
-    "id": "custom-take-checker",
-    "title": "Custom sentence and file pronunciation checker",
-    "jtbd": "Given custom text and a local microphone take or imported WAV/MP3 file, reject silent, noisy, corrupt or under-0.45-second clips with reasons and return waveforms, segment durations, pause positions, pitch peaks and self-check prompts.",
-    "inputs": [
-      {
-        "id": "sentence",
-        "kind": "text",
-        "label": "Sentence to check (up to 200 characters)",
-        "placeholder": "Paste or type the English sentence you need to say",
-        "required": true,
-        "typical": {
+    {
+      "id": "custom-take-checker",
+      "title": "Custom sentence and file pronunciation checker",
+      "jtbd": "Given custom text and a local microphone take or imported WAV/MP3 file, reject silent, noisy, corrupt or under-0.45-second clips with reasons and return waveforms, segment durations, pause positions, pitch peaks and self-check prompts.",
+      "inputs": [
+        {
+          "id": "sentence",
           "kind": "text",
-          "profile": "one English sentence of up to 200 characters and 20 words",
-          "content": "Could you send me the agenda?"
+          "label": "Sentence to check (up to 200 characters)",
+          "placeholder": "Paste or type the English sentence you need to say",
+          "required": true,
+          "typical": {
+            "kind": "text",
+            "profile": "one English sentence of up to 200 characters and 20 words",
+            "content": "Could you send me the agenda?"
+          }
+        },
+        {
+          "id": "audiofile",
+          "kind": "file",
+          "label": "Import WAV or MP3 recording",
+          "required": true,
+          "typical": {
+            "kind": "speech",
+            "profile": "a recorded English sentence in WAV or MP3 format, under 25 MB and under 60 seconds"
+          }
         }
+      ],
+      "output": {
+        "label": "Sentence waveform, timing, pause, pitch-peak and self-check report",
+        "description": "Rendered embedded on /pronunciation-checker/ with sentence field #sentence (max 200 characters, words beyond 20 flagged in a hint without blocking waveform comparison) and visible file input #audioFil"
       },
-      {
-        "id": "audiofile",
-        "kind": "file",
-        "label": "Import WAV or MP3 recording",
-        "required": true,
-        "typical": {
-          "kind": "speech",
-          "profile": "a recorded English sentence in WAV or MP3 format, under 25 MB and under 60 seconds"
+      "acceptance": [
+        {
+          "id": "imported-sentence-analysis",
+          "given": {
+            "sentence": "Could you send me the agenda?"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "agenda"
+            },
+            {
+              "kind": "contains",
+              "value": "ms"
+            },
+            {
+              "kind": "contains",
+              "value": "Self-check"
+            }
+          ],
+          "files": {
+            "audiofile": {
+              "name": "shipsite-test-music.wav",
+              "mimeType": "audio/wav",
+              "base64": "UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="
+            }
+          },
+          "expectedState": "success"
+        },
+        {
+          "id": "corrupt-mp3-or-wav-refused",
+          "given": {
+            "sentence": "Let me share my screen."
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "corrupt or unreadable"
+            }
+          ],
+          "files": {
+            "audiofile": {
+              "name": "broken.wav",
+              "mimeType": "audio/wav",
+              "base64": "AAAAAA=="
+            }
+          },
+          "expectedState": "error"
+        },
+        {
+          "id": "second-check-and-markdown-export",
+          "given": {
+            "sentence": "Could you confirm the schedule?"
+          },
+          "expect": [],
+          "actions": [
+            {
+              "do": "upload",
+              "target": "#audioFile",
+              "fixture": "music-wav"
+            },
+            {
+              "do": "wait",
+              "ms": 2500
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "ms"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "Self-check"
+            },
+            {
+              "do": "download",
+              "target": "[data-export-notes]",
+              "type": "md"
+            }
+          ]
         }
-      }
-    ],
-    "output": {
-      "label": "Sentence waveform, timing, pause, pitch-peak and self-check report",
-      "description": "Rendered embedded on /pronunciation-checker/ with sentence field #sentence (max 200 characters, words beyond 20 flagged in a hint without blocking waveform comparison) and visible file input #audioFil"
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Custom sentences, microphone takes and imported WAV/MP3 files are decoded and measured entirely on the visitor's device in browser memory. Nothing is uploaded to cloud recognition, no transcripts or v"
     },
-    "acceptance": [
-      {
-        "id": "imported-sentence-analysis",
-        "given": {
-          "sentence": "Could you send me the agenda?"
+    {
+      "id": "eight-item-test",
+      "title": "8-item pronunciation self-check test",
+      "jtbd": "Given an 8-item test of minimal pairs and work sentences, record each item locally and output a per-item report of target-window ms, pauses and stress peaks with self-check boxes and Markdown export, with no overall score.",
+      "inputs": [
+        {
+          "id": "itemnumber",
+          "kind": "select",
+          "label": "Test item (1–8)",
+          "required": true,
+          "options": [
+            {
+              "value": "1",
+              "label": "1 — ship / sheep"
+            },
+            {
+              "value": "2",
+              "label": "2 — bit / beat"
+            },
+            {
+              "value": "3",
+              "label": "3 — pen / pan"
+            },
+            {
+              "value": "4",
+              "label": "4 — pull / pool"
+            },
+            {
+              "value": "5",
+              "label": "5 — Could you send me the agenda?"
+            },
+            {
+              "value": "6",
+              "label": "6 — Let me confirm the deadline."
+            },
+            {
+              "value": "7",
+              "label": "7 — Could you speak a little slower?"
+            },
+            {
+              "value": "8",
+              "label": "8 — I'll check and get back to you."
+            }
+          ]
         },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "agenda"
-          },
-          {
-            "kind": "contains",
-            "value": "ms"
-          },
-          {
-            "kind": "contains",
-            "value": "Self-check"
+        {
+          "id": "audiofile",
+          "kind": "file",
+          "label": "Import a take for this item (WAV or MP3)",
+          "required": true,
+          "typical": {
+            "kind": "speech",
+            "profile": "a 1–8 second recording of the selected pair or sentence in WAV or MP3"
           }
-        ],
-        "files": {
-          "audiofile": {
-            "name": "shipsite-test-music.wav",
-            "mimeType": "audio/wav",
-            "base64": "UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="
-          }
-        },
-        "expectedState": "success"
+        }
+      ],
+      "output": {
+        "label": "Per-item measurement table, self-check ticks and combined Markdown report",
+        "description": "Renders on /pronunciation-test/ as a numbered worksheet with eight buttons [data-test-item] (showing items 1–8, active item carries aria-pressed='true'), progress text such as '1 / 8', current item ca"
       },
-      {
-        "id": "corrupt-mp3-or-wav-refused",
-        "given": {
-          "sentence": "Let me share my screen."
+      "acceptance": [
+        {
+          "id": "pair-item-one-report",
+          "given": {
+            "itemnumber": "1"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "ship"
+            },
+            {
+              "kind": "contains",
+              "value": "ms"
+            }
+          ],
+          "files": {
+            "audiofile": {
+              "name": "shipsite-test-music.wav",
+              "mimeType": "audio/wav",
+              "base64": "UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="
+            }
+          },
+          "expectedState": "success"
         },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "corrupt or unreadable"
-          }
-        ],
-        "files": {
-          "audiofile": {
-            "name": "broken.wav",
-            "mimeType": "audio/wav",
-            "base64": "AAAAAA=="
-          }
+        {
+          "id": "work-sentence-item-five-report",
+          "given": {
+            "itemnumber": "5"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "agenda"
+            },
+            {
+              "kind": "contains",
+              "value": "ms"
+            }
+          ],
+          "files": {
+            "audiofile": {
+              "name": "shipsite-test-music.wav",
+              "mimeType": "audio/wav",
+              "base64": "UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="
+            }
+          },
+          "expectedState": "success"
         },
-        "expectedState": "error"
-      },
-      {
-        "id": "second-check-and-markdown-export",
-        "given": {
-          "sentence": "Could you confirm the schedule?"
+        {
+          "id": "corrupt-item-take-refused",
+          "given": {
+            "itemnumber": "2"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "corrupt or unreadable"
+            }
+          ],
+          "files": {
+            "audiofile": {
+              "name": "corrupt.wav",
+              "mimeType": "audio/wav",
+              "base64": "AAAAAA=="
+            }
+          },
+          "expectedState": "error"
         },
-        "expect": [],
-        "actions": [
-          {
-            "do": "upload",
-            "target": "#audioFile",
-            "fixture": "music-wav"
+        {
+          "id": "record-item-self-check-and-expor",
+          "given": {
+            "itemnumber": "1"
           },
-          {
-            "do": "wait",
-            "ms": 2500
-          },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "ms"
-          },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "Self-check"
-          },
-          {
-            "do": "download",
-            "target": "[data-export-notes]",
-            "type": "md"
-          }
-        ]
-      }
+          "expect": [],
+          "actions": [
+            {
+              "do": "upload",
+              "target": "#audioFile",
+              "fixture": "music-wav"
+            },
+            {
+              "do": "wait",
+              "ms": 2500
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "ms"
+            },
+            {
+              "do": "click",
+              "target": "[data-self-check]",
+              "nth": 0
+            },
+            {
+              "do": "click",
+              "target": "[data-test-item]",
+              "nth": 1
+            },
+            {
+              "do": "assert-attr",
+              "target": "[data-test-item]",
+              "attr": "aria-pressed",
+              "equals": "true",
+              "nth": 1
+            },
+            {
+              "do": "click",
+              "target": "[data-test-item]",
+              "nth": 0
+            },
+            {
+              "do": "download",
+              "target": "[data-export-notes]",
+              "type": "md"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Eight-item takes and self-check ticks are held only in volatile browser memory on the device, never uploaded or saved to an account, and vanish on reload unless exported by the visitor to a local Mark"
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "For a chosen word, minimal pair or sentence, play a reference clip, record speech locally, and return side-by-side waveforms, vowel-window ms difference, pauses and stress peaks with single-sound retry and notes export.",
+      "Given custom text and a local microphone take or imported WAV/MP3 file, reject silent, noisy, corrupt or under-0.45-second clips with reasons and return waveforms, segment durations, pause positions, pitch peaks and self-check prompts.",
+      "Given an 8-item test of minimal pairs and work sentences, record each item locally and output a per-item report of target-window ms, pauses and stress peaks with self-check boxes and Markdown export, with no overall score."
     ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "Custom sentences, microphone takes and imported WAV/MP3 files are decoded and measured entirely on the visitor's device in browser memory. Nothing is uploaded to cloud recognition, no transcripts or v"
+    "requiresAuth": false,
+    "requiresBilling": false
   },
-  {
-    "id": "eight-item-test",
-    "title": "8-item pronunciation self-check test",
-    "jtbd": "Given an 8-item test of minimal pairs and work sentences, record each item locally and output a per-item report of target-window ms, pauses and stress peaks with self-check boxes and Markdown export, with no overall score.",
-    "inputs": [
-      {
-        "id": "itemnumber",
-        "kind": "select",
-        "label": "Test item (1–8)",
-        "required": true,
-        "options": [
-          {
-            "value": "1",
-            "label": "1 — ship / sheep"
-          },
-          {
-            "value": "2",
-            "label": "2 — bit / beat"
-          },
-          {
-            "value": "3",
-            "label": "3 — pen / pan"
-          },
-          {
-            "value": "4",
-            "label": "4 — pull / pool"
-          },
-          {
-            "value": "5",
-            "label": "5 — Could you send me the agenda?"
-          },
-          {
-            "value": "6",
-            "label": "6 — Let me confirm the deadline."
-          },
-          {
-            "value": "7",
-            "label": "7 — Could you speak a little slower?"
-          },
-          {
-            "value": "8",
-            "label": "8 — I'll check and get back to you."
-          }
-        ]
-      },
-      {
-        "id": "audiofile",
-        "kind": "file",
-        "label": "Import a take for this item (WAV or MP3)",
-        "required": true,
-        "typical": {
-          "kind": "speech",
-          "profile": "a 1–8 second recording of the selected pair or sentence in WAV or MP3"
-        }
-      }
-    ],
-    "output": {
-      "label": "Per-item measurement table, self-check ticks and combined Markdown report",
-      "description": "Renders on /pronunciation-test/ as a numbered worksheet with eight buttons [data-test-item] (showing items 1–8, active item carries aria-pressed='true'), progress text such as '1 / 8', current item ca"
-    },
-    "acceptance": [
-      {
-        "id": "pair-item-one-report",
-        "given": {
-          "itemnumber": "1"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "ship"
-          },
-          {
-            "kind": "contains",
-            "value": "ms"
-          }
-        ],
-        "files": {
-          "audiofile": {
-            "name": "shipsite-test-music.wav",
-            "mimeType": "audio/wav",
-            "base64": "UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="
-          }
-        },
-        "expectedState": "success"
-      },
-      {
-        "id": "work-sentence-item-five-report",
-        "given": {
-          "itemnumber": "5"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "agenda"
-          },
-          {
-            "kind": "contains",
-            "value": "ms"
-          }
-        ],
-        "files": {
-          "audiofile": {
-            "name": "shipsite-test-music.wav",
-            "mimeType": "audio/wav",
-            "base64": "UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="
-          }
-        },
-        "expectedState": "success"
-      },
-      {
-        "id": "corrupt-item-take-refused",
-        "given": {
-          "itemnumber": "2"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "corrupt or unreadable"
-          }
-        ],
-        "files": {
-          "audiofile": {
-            "name": "corrupt.wav",
-            "mimeType": "audio/wav",
-            "base64": "AAAAAA=="
-          }
-        },
-        "expectedState": "error"
-      },
-      {
-        "id": "record-item-self-check-and-expor",
-        "given": {
-          "itemnumber": "1"
-        },
-        "expect": [],
-        "actions": [
-          {
-            "do": "upload",
-            "target": "#audioFile",
-            "fixture": "music-wav"
-          },
-          {
-            "do": "wait",
-            "ms": 2500
-          },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "ms"
-          },
-          {
-            "do": "click",
-            "target": "[data-self-check]",
-            "nth": 0
-          },
-          {
-            "do": "click",
-            "target": "[data-test-item]",
-            "nth": 1
-          },
-          {
-            "do": "assert-attr",
-            "target": "[data-test-item]",
-            "attr": "aria-pressed",
-            "equals": "true",
-            "nth": 1
-          },
-          {
-            "do": "click",
-            "target": "[data-test-item]",
-            "nth": 0
-          },
-          {
-            "do": "download",
-            "target": "[data-export-notes]",
-            "type": "md"
-          }
-        ]
-      }
-    ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "Eight-item takes and self-check ticks are held only in volatile browser memory on the device, never uploaded or saved to an account, and vanish on reload unless exported by the visitor to a local Mark"
-  }
-],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["For a chosen word, minimal pair or sentence, play a reference clip, record speech locally, and return side-by-side waveforms, vowel-window ms difference, pauses and stress peaks with single-sound retry and notes export.","Given custom text and a local microphone take or imported WAV/MP3 file, reject silent, noisy, corrupt or under-0.45-second clips with reasons and return waveforms, segment durations, pause positions, pitch peaks and self-check prompts.","Given an 8-item test of minimal pairs and work sentences, record each item locally and output a per-item report of target-window ms, pauses and stress peaks with self-check boxes and Markdown export, with no overall score."],"requiresAuth":false,"requiresBilling":false},
   "publicSalesAllowed": false,
   "freeFirstLaunch": null,
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "885a3537fd27fb8810781bdeda2cb8b76ef56a9f88b5483b8e418b195258058b",
   "assetPlan": [
-  {
-    "path": "/images/entities/ship-sheep.svg",
-    "subject": "ship / sheep",
-    "purpose": "",
-    "alt": "ship / sheep",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "ship / sheep",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/bit-beat.svg",
-    "subject": "bit / beat",
-    "purpose": "",
-    "alt": "bit / beat",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "bit / beat",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/colleague.svg",
-    "subject": "colleague",
-    "purpose": "",
-    "alt": "colleague",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "colleague",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/could-you-confirm-the-schedule.svg",
-    "subject": "\"Could you confirm the schedule?\"",
-    "purpose": "",
-    "alt": "\"Could you confirm the schedule?\"",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "\"Could you confirm the schedule?\"",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/vowel-window-difference-ms.svg",
-    "subject": "Vowel-window difference (ms)",
-    "purpose": "",
-    "alt": "Vowel-window difference (ms)",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Vowel-window difference (ms)",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/pause-positions-ms.svg",
-    "subject": "Pause positions (ms)",
-    "purpose": "",
-    "alt": "Pause positions (ms)",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Pause positions (ms)",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/stress-peaks.svg",
-    "subject": "Stress peaks",
-    "purpose": "",
-    "alt": "Stress peaks",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Stress peaks",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/segment-durations.svg",
-    "subject": "Segment durations",
-    "purpose": "",
-    "alt": "Segment durations",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Segment durations",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/record-noun-verb.svg",
-    "subject": "record (noun / verb)",
-    "purpose": "",
-    "alt": "record (noun / verb)",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "record (noun / verb)",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/photography.svg",
-    "subject": "photography",
-    "purpose": "",
-    "alt": "photography",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "photography",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/develop.svg",
-    "subject": "develop",
-    "purpose": "",
-    "alt": "develop",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "develop",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/comfortable.svg",
-    "subject": "comfortable",
-    "purpose": "",
-    "alt": "comfortable",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "comfortable",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/marketing.svg",
-    "subject": "marketing",
-    "purpose": "",
-    "alt": "marketing",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "marketing",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/test-minimal-pairs.svg",
-    "subject": "Minimal pairs",
-    "purpose": "",
-    "alt": "Minimal pairs",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "test-minimal-pairs",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/test-work-sentences.svg",
-    "subject": "Work sentences",
-    "purpose": "",
-    "alt": "Work sentences",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "test-work-sentences",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/entities/ship-sheep.svg",
+      "subject": "ship / sheep",
+      "purpose": "",
+      "alt": "ship / sheep",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "ship / sheep",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/bit-beat.svg",
+      "subject": "bit / beat",
+      "purpose": "",
+      "alt": "bit / beat",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "bit / beat",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/colleague.svg",
+      "subject": "colleague",
+      "purpose": "",
+      "alt": "colleague",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "colleague",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/could-you-confirm-the-schedule.svg",
+      "subject": "\"Could you confirm the schedule?\"",
+      "purpose": "",
+      "alt": "\"Could you confirm the schedule?\"",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "\"Could you confirm the schedule?\"",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/vowel-window-difference-ms.svg",
+      "subject": "Vowel-window difference (ms)",
+      "purpose": "",
+      "alt": "Vowel-window difference (ms)",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Vowel-window difference (ms)",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/pause-positions-ms.svg",
+      "subject": "Pause positions (ms)",
+      "purpose": "",
+      "alt": "Pause positions (ms)",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Pause positions (ms)",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/stress-peaks.svg",
+      "subject": "Stress peaks",
+      "purpose": "",
+      "alt": "Stress peaks",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Stress peaks",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/segment-durations.svg",
+      "subject": "Segment durations",
+      "purpose": "",
+      "alt": "Segment durations",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Segment durations",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/record-noun-verb.svg",
+      "subject": "record (noun / verb)",
+      "purpose": "",
+      "alt": "record (noun / verb)",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "record (noun / verb)",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/photography.svg",
+      "subject": "photography",
+      "purpose": "",
+      "alt": "photography",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "photography",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/develop.svg",
+      "subject": "develop",
+      "purpose": "",
+      "alt": "develop",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "develop",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/comfortable.svg",
+      "subject": "comfortable",
+      "purpose": "",
+      "alt": "comfortable",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "comfortable",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/marketing.svg",
+      "subject": "marketing",
+      "purpose": "",
+      "alt": "marketing",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "marketing",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/test-minimal-pairs.svg",
+      "subject": "Minimal pairs",
+      "purpose": "",
+      "alt": "Minimal pairs",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "test-minimal-pairs",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/test-work-sentences.svg",
+      "subject": "Work sentences",
+      "purpose": "",
+      "alt": "Work sentences",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "test-work-sentences",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": ":root { --background: #F5F3EC; --surface: #FFFFFF; --text: #172033; --accent: #1844C7; --on-accent: #FFFFFF; --secondary: #A85E00; --surface-alt: #E8EDF8; --line: #7B89A8; --radius: 10px; --font-sans: 'Inter', system-ui, -apple-system, sans-serif; --font-display: 'Instrument Sans', system-ui, -apple-system, sans-serif; }\nhtml { background-color: #F5F3EC; color: #172033; }\nbody { background-color: #F5F3EC; color: #172033; font-family: 'Inter', system-ui, -apple-system, sans-serif; line-height: 1.65; }\nh1, h2, h3, .ss-h { font-family: 'Instrument Sans', system-ui, -apple-system, sans-serif; letter-spacing: -0.02em; }\na { color: #1844C7; text-decoration: underline; text-underline-offset: 3px; }\n:focus-visible { outline: 3px solid #1844C7; outline-offset: 3px; }\n.ss-header { background-color: #F5F3EC; }\n.ss-header a { text-decoration: none; }\n.pc-mark { display: inline-flex; align-items: center; }\n.ss-hero { background-color: #1844C7; color: #FFFFFF; }\n.ss-hero-head h1, .ss-hero-intro p, .ss-hero-intro strong { color: #FFFFFF; }\n.ss-hero-intro a { color: #FFFFFF; }\n.ss-hero-intro :focus-visible, .ss-hero :focus-visible { outline-color: #FFFFFF; }\n.pc-bench { background-color: #FFFFFF; color: #172033; border: 2px solid #9FB1E4; border-radius: 12px; }\n.pc-bench :focus-visible { outline-color: #1844C7; }\n.ss-tool { background-color: #FFFFFF; color: #172033; border: 2px solid #9FB1E4; border-radius: 12px; }\nbutton.ss-primary, .ss-primary, .pc-primary { background-color: #1844C7; color: #FFFFFF; border: 2px solid #1844C7; border-radius: 6px; font-family: 'Inter', system-ui, sans-serif; font-weight: 600; font-size: 16px; cursor: pointer; transition: background-color 140ms ease, transform 140ms ease; }\nbutton.ss-primary:hover, .ss-primary:hover, .pc-primary:hover { background-color: #0F31A0; border-color: #0F31A0; color: #FFFFFF; }\nbutton.ss-primary:active, .ss-primary:active, .pc-primary:active { background-color: #0A2478; border-color: #0A2478; transform: translateY(1px); }\nbutton.ss-primary:focus-visible, .ss-primary:focus-visible { outline: 3px solid #1844C7; outline-offset: 3px; }\n.ss-hero button.ss-primary:focus-visible { outline-color: #FFFFFF; }\nbutton.ss-primary:disabled, button.ss-primary[aria-disabled=\"true\"], .ss-primary[aria-disabled=\"true\"] { background-color: #D8E2F8; border-color: #B4C4EE; color: #233E8C; cursor: not-allowed; transform: none; }\nbutton.ss-secondary, .ss-secondary, a.ss-secondary { background-color: #FFFFFF; color: #172033; border: 2px solid #7B89A8; border-radius: 6px; font-family: 'Inter', system-ui, sans-serif; font-weight: 600; font-size: 16px; cursor: pointer; text-decoration: none; transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease; }\nbutton.ss-secondary:hover, .ss-secondary:hover, a.ss-secondary:hover { background-color: #E8EDF8; border-color: #1844C7; color: #1844C7; }\nbutton.ss-secondary:active, .ss-secondary:active { background-color: #D4DFF7; border-color: #0F31A0; color: #0F31A0; }\nbutton.ss-secondary:focus-visible, .ss-secondary:focus-visible { outline: 3px solid #1844C7; outline-offset: 3px; }\nbutton.ss-secondary:disabled, .ss-secondary:disabled, .ss-secondary[aria-disabled=\"true\"] { background-color: #F2F4F8; color: #5B657D; border-color: #B9C1D4; cursor: not-allowed; }\n.pc-quiet { background-color: transparent; border: 0; color: #1844C7; text-decoration: underline; text-underline-offset: 3px; font-family: 'Inter', system-ui, sans-serif; font-size: 15px; font-weight: 500; cursor: pointer; min-height: 44px; }\n.pc-quiet:hover { color: #0F31A0; background-color: #E8EDF8; }\n.pc-quiet:focus-visible { outline: 3px solid #1844C7; outline-offset: 2px; }\n.pc-quiet:active { color: #0A2478; }\ninput[type=\"text\"], input[type=\"email\"], input[type=\"search\"], textarea, select, .ss-input { background-color: #FFFFFF; color: #172033; border: 2px solid #7B89A8; border-radius: 6px; font-family: 'Inter', system-ui, sans-serif; font-size: 16px; min-height: 48px; }\nselect { appearance: none; padding-right: 40px; background-image: none; }\ninput[type=\"text\"]:hover, input[type=\"email\"]:hover, textarea:hover, select:hover { border-color: #1844C7; }\ninput[type=\"text\"]:focus-visible, input[type=\"email\"]:focus-visible, textarea:focus-visible, select:focus-visible { border-color: #1844C7; outline: 3px solid #1844C7; outline-offset: 2px; }\ninput:disabled, select:disabled, textarea:disabled { background-color: #F2F4F8; color: #5B657D; border-color: #B9C1D4; }\n.ss-drop, .pc-drop { background-color: #F8FAFF; border: 2px dashed #7B89A8; border-radius: 8px; color: #172033; }\n.ss-drop:hover, .ss-drop.is-dragover, .ss-drop.drag-over, .pc-drop:hover { background-color: #E8EDF8; border: 2px solid #1844C7; }\n.ss-drop:focus-visible { outline: 3px solid #1844C7; outline-offset: 3px; }\ninput[type=\"file\"] { background-color: #F8FAFF; border: 2px dashed #7B89A8; border-radius: 8px; padding: 10px; font-size: 14px; color: #172033; }\ninput[type=\"file\"]::file-selector-button { background-color: #E8EDF8; color: #1844C7; border: 2px solid #1844C7; border-radius: 6px; font-family: 'Inter', system-ui, sans-serif; font-weight: 600; font-size: 15px; min-height: 44px; padding: 8px 16px; cursor: pointer; }\ninput[type=\"file\"]::file-selector-button:hover { background-color: #1844C7; color: #FFFFFF; }\ninput[type=\"checkbox\"] { accent-color: #1844C7; width: 22px; height: 22px; }\ninput[type=\"range\"] { -webkit-appearance: none; appearance: none; background: transparent; height: 44px; accent-color: #1844C7; cursor: pointer; }\ninput[type=\"range\"]::-webkit-slider-runnable-track { height: 6px; border-radius: 6px; background-color: #C7D3F2; }\ninput[type=\"range\"]::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 24px; height: 24px; margin-top: -9px; border-radius: 50%; background-color: #1844C7; border: 2px solid #FFFFFF; outline: 2px solid #1844C7; }\ninput[type=\"range\"]::-moz-range-track { height: 6px; border-radius: 6px; background-color: #C7D3F2; }\ninput[type=\"range\"]::-moz-range-progress { height: 6px; background-color: #1844C7; }\ninput[type=\"range\"]::-moz-range-thumb { width: 24px; height: 24px; border-radius: 50%; background-color: #1844C7; border: 2px solid #FFFFFF; }\ninput[type=\"range\"]:hover::-webkit-slider-thumb { background-color: #0F31A0; }\ninput[type=\"range\"]:active::-webkit-slider-thumb { background-color: #0A2478; }\ninput[type=\"range\"]:focus-visible { outline: 3px solid #1844C7; outline-offset: 2px; }\ninput[type=\"range\"]:disabled::-webkit-slider-thumb { background-color: #94A3C4; outline-color: #B9C1D4; }\ninput[type=\"range\"]:disabled::-webkit-slider-runnable-track { background-color: #E2E8F0; }\n.pc-mode-btn { background-color: transparent; color: #172033; border: 2px solid transparent; border-radius: 4px; font-family: 'Inter', system-ui, sans-serif; font-weight: 600; font-size: 15px; cursor: pointer; }\n.pc-mode-btn:hover { background-color: #E8EDF8; }\n.pc-mode-btn[aria-pressed=\"true\"] { background-color: #E8EDF8; color: #1844C7; border-color: #1844C7; }\n.pc-mode-btn:active { background-color: #D4DFF7; }\n.pc-mode-btn:focus-visible { outline: 3px solid #1844C7; outline-offset: 2px; }\n.pc-sound-chip { background-color: #FFFFFF; color: #172033; border: 2px solid #7B89A8; border-radius: 6px; font-family: 'Inter', system-ui, sans-serif; font-size: 18px; font-weight: 600; cursor: pointer; min-height: 44px; padding: 6px 14px; }\n.pc-sound-chip:hover { border-color: #1844C7; background-color: #F4F6FC; }\n.pc-sound-chip:active { background-color: #D4DFF7; }\n.pc-sound-chip[aria-pressed=\"true\"] { background-color: #E8EDF8; border-color: #1844C7; color: #1844C7; text-decoration: underline; text-decoration-color: #A85E00; text-decoration-thickness: 3px; text-underline-offset: 4px; }\n.pc-sound-chip:focus-visible { outline: 3px solid #1844C7; outline-offset: 2px; }\ndetails.ss-tool-more { background-color: #F4F6FC; border-radius: 8px; color: #172033; }\ndetails.ss-tool-more summary { cursor: pointer; font-family: 'Inter', system-ui, sans-serif; font-weight: 600; color: #172033; min-height: 44px; }\ndetails.ss-tool-more summary:hover { color: #1844C7; background-color: #E8EDF8; }\n.pc-status { background-color: #E8EDF8; color: #172033; border-radius: 0 0 10px 10px; font-size: 15px; font-variant-numeric: tabular-nums; }\n.pc-alert, [role=\"alert\"] { background-color: #FCECEE; color: #6E111C; border-left: 4px solid #A11D2A; border-radius: 6px; }\n.pc-num { font-variant-numeric: tabular-nums; font-family: 'Instrument Sans', system-ui, sans-serif; color: #1844C7; }\n.pc-caliper line, .pc-caliper path { stroke: #A85E00; stroke-width: 3; }\n.pc-band { background-color: #E8EDF8; border-radius: 12px; }\n.pc-closing { background-color: #1844C7; color: #FFFFFF; border-radius: 12px; }\n.pc-closing h2, .pc-closing p { color: #FFFFFF; }\n.pc-closing a { color: #FFFFFF; font-weight: 600; }\n.pc-closing a:focus-visible { outline-color: #FFFFFF; }\ntable { border-collapse: collapse; }\ncaption { text-align: left; font-family: 'Instrument Sans', system-ui, sans-serif; font-weight: 600; color: #172033; }\nthead th { border-bottom: 2px solid #1844C7; font-family: 'Instrument Sans', system-ui, sans-serif; font-weight: 600; color: #172033; }\ntbody tr:nth-child(even) { background-color: #E8EDF8; }\nform[data-shipsite-contact] { background-color: #FFFFFF; border-radius: 12px; }\nform[data-shipsite-contact] button[type=\"submit\"] { background-color: #1844C7; color: #FFFFFF; border: 2px solid #1844C7; border-radius: 6px; min-height: 50px; font-weight: 600; }\nform[data-shipsite-contact] button[type=\"submit\"]:hover { background-color: #0F31A0; }\n@keyframes pc-reveal { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }\n.pc-result { animation: pc-reveal 320ms cubic-bezier(0.2, 0, 0, 1) both; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }",
-  "qualityData": {"cloudUploads":false,"retentionDays":0,"donation":false},
+  "qualityData": {
+    "cloudUploads": false,
+    "retentionDays": 0,
+    "donation": false
+  },
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "listen-repeat-compare",
-    "custom-take-checker",
-    "eight-item-test"
+    "executableCapabilityIds": [
+      "listen-repeat-compare",
+      "custom-take-checker",
+      "eight-item-test"
+    ],
+    "authE2E": true,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;700&display=swap"
   ],
-  "authE2E": true,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;700&display=swap"],
   "ogImage": null,
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Practice",
-    "links": [
-      {
-        "label": "Pronunciation Corrector",
-        "href": "/"
-      },
-      {
-        "label": "Pronunciation Checker",
-        "href": "/pronunciation-checker/"
-      },
-      {
-        "label": "Pronunciation Test",
-        "href": "/pronunciation-test/"
-      }
-    ]
-  },
-  {
-    "title": "Support",
-    "links": [
-      {
-        "label": "Contact",
-        "href": "/contact/"
-      }
-    ]
-  },
-  {
-    "title": "Legal",
-    "links": [
-      {
-        "label": "Privacy Policy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms of Use",
-        "href": "/terms/"
-      },
-      {
-        "label": "Cookie Policy",
-        "href": "/cookies/"
-      }
-    ]
-  }
-],
+    {
+      "title": "Practice",
+      "links": [
+        {
+          "label": "Pronunciation Corrector",
+          "href": "/"
+        },
+        {
+          "label": "Pronunciation Checker",
+          "href": "/pronunciation-checker/"
+        },
+        {
+          "label": "Pronunciation Test",
+          "href": "/pronunciation-test/"
+        }
+      ]
+    },
+    {
+      "title": "Support",
+      "links": [
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Legal",
+      "links": [
+        {
+          "label": "Privacy Policy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms of Use",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookie Policy",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
   "footerNote": "Pronunciation Corrector is an independent educational practice tool, not affiliated with any language school, clinic or exam board. Its readings are local acoustic self-check measurements for your own ear to judge, not clinical advice or a certification score."
 }

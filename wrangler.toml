@@ -18,6 +18,12 @@ enabled = true
 [version_metadata]
 binding = "CF_VERSION_METADATA"
 
+[[d1_databases]]
+binding = "DB"
+database_name = "pronunciation-corrector-preview"
+database_id = "82d05a32-171f-4ccf-9c6e-09d837e0c9e2"
+migrations_dir = "migrations"
+
 [vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-6e735491-040-pronunciation-c.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
@@ -38,6 +44,12 @@ enabled = true
 [env.preview.version_metadata]
 binding = "CF_VERSION_METADATA"
 
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "pronunciation-corrector-preview"
+database_id = "82d05a32-171f-4ccf-9c6e-09d837e0c9e2"
+migrations_dir = "migrations"
+
 [env.preview.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-6e735491-040-pronunciation-c.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "preview"
@@ -57,6 +69,12 @@ enabled = true
 
 [env.production.version_metadata]
 binding = "CF_VERSION_METADATA"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "pronunciation-corrector-prod"
+database_id = "5597d7ca-3b88-4449-9a0b-957b9719f57e"
+migrations_dir = "migrations"
 
 [env.production.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-6e735491-040-pronunciation-c.shipsite-preview.dev"

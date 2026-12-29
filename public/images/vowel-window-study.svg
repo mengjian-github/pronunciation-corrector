@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" role="img" aria-labelledby="t d">
+  <title id="t">Ship vowel window measured at 160 ms against a 180 ms reference</title>
+  <desc id="d">Waveform envelope for ship between caliper brackets on the vowel window. The measured 160 ms vowel runs from 110 ms to 270 ms; the reference runs 180 ms from 110 ms to 290 ms, leaving a 20 ms difference shown by the amber bracket.</desc>
+  <rect width="1200" height="640" fill="#f5f3ec"/>
+  <text x="72" y="76" font-family="Inter, system-ui, sans-serif" font-size="26" font-weight="600" fill="#172033">ship — /ɪ/ vowel window</text>
+  <text x="1128" y="76" text-anchor="end" font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="600" fill="#1844c7">Measured 160 ms</text>
+  <line x1="120" y1="320" x2="1080" y2="320" stroke="#94a3c4" stroke-width="2"/>
+  <g fill="#1844c7">
+    <rect x="130" y="292" width="12" height="56"/>
+    <rect x="148" y="278" width="12" height="84"/>
+    <rect x="166" y="262" width="12" height="116"/>
+    <rect x="184" y="282" width="12" height="76"/>
+    <rect x="202" y="266" width="12" height="108"/>
+    <rect x="220" y="246" width="12" height="148"/>
+    <rect x="238" y="224" width="12" height="192"/>
+    <rect x="256" y="236" width="12" height="168"/>
+    <rect x="274" y="258" width="12" height="124"/>
+    <rect x="292" y="272" width="12" height="96"/>
+    <rect x="310" y="284" width="12" height="72"/>
+    <rect x="328" y="270" width="12" height="100"/>
+    <rect x="346" y="252" width="12" height="136"/>
+    <rect x="364" y="266" width="12" height="108"/>
+    <rect x="382" y="282" width="12" height="76"/>
+    <rect x="400" y="294" width="12" height="52"/>
+    <rect x="418" y="306" width="12" height="28"/>
+    <rect x="436" y="312" width="12" height="16"/>
+    <rect x="480" y="312" width="12" height="16"/>
+    <rect x="498" y="296" width="12" height="48"/>
+    <rect x="516" y="278" width="12" height="84"/>
+    <rect x="534" y="262" width="12" height="116"/>
+    <rect x="552" y="276" width="12" height="88"/>
+    <rect x="570" y="288" width="12" height="64"/>
+    <rect x="588" y="302" width="12" height="36"/>
+    <rect x="606" y="310" width="12" height="20"/>
+  </g>
+  <path d="M288 180 V150 H432 V180" fill="none" stroke="#1844c7" stroke-width="4"/>
+  <path d="M432 218 V196 H648 V218" fill="none" stroke="#a85e00" stroke-width="4"/>
+  <text x="360" y="136" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="600" fill="#1844c7">Reference 180 ms (110–290 ms)</text>
+  <text x="540" y="256" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="600" fill="#a85e00">+20 ms</text>
+  <text x="72" y="420" font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="600" fill="#172033">Your vowel window: 160 ms</text>
+  <text x="72" y="458" font-family="Inter, system-ui, sans-serif" font-size="20" fill="#4a5368">Reference window: 180 ms from 110 ms to 290 ms</text>
+  <text x="72" y="494" font-family="Inter, system-ui, sans-serif" font-size="20" fill="#4a5368">Difference: −20 ms (shorter than reference) · dashed amber marks the gap</text>
+  <line x1="288" y1="470" x2="288" y2="500" stroke="#1844c7" stroke-width="3"/>
+  <text x="288" y="528" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="18" fill="#4a5368">110 ms</text>
+  <text x="648" y="528" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="18" fill="#4a5368">290 ms</text>
+</svg>

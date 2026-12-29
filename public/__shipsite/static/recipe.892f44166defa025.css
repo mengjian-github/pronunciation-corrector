@@ -1,0 +1,86 @@
+:root { --background: #F5F3EC; --surface: #FFFFFF; --text: #172033; --accent: #1844C7; --on-accent: #FFFFFF; --secondary: #A85E00; --surface-alt: #E8EDF8; --line: #7B89A8; --radius: 10px; --font-sans: 'Inter', system-ui, -apple-system, sans-serif; --font-display: 'Instrument Sans', system-ui, -apple-system, sans-serif; }
+html { background-color: #F5F3EC; color: #172033; }
+body { background-color: #F5F3EC; color: #172033; font-family: 'Inter', system-ui, -apple-system, sans-serif; line-height: 1.65; }
+h1, h2, h3, .ss-h { font-family: 'Instrument Sans', system-ui, -apple-system, sans-serif; letter-spacing: -0.02em; }
+a { color: #1844C7; text-decoration: underline; text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid #1844C7; outline-offset: 3px; }
+.ss-header { background-color: #F5F3EC; }
+.ss-header a { text-decoration: none; }
+.pc-mark { display: inline-flex; align-items: center; }
+.ss-hero { background-color: #1844C7; color: #FFFFFF; }
+.ss-hero-head h1, .ss-hero-intro p, .ss-hero-intro strong { color: #FFFFFF; }
+.ss-hero-intro a { color: #FFFFFF; }
+.ss-hero-intro :focus-visible, .ss-hero :focus-visible { outline-color: #FFFFFF; }
+.pc-bench { background-color: #FFFFFF; color: #172033; border: 2px solid #9FB1E4; border-radius: 12px; }
+.pc-bench :focus-visible { outline-color: #1844C7; }
+.ss-tool { background-color: #FFFFFF; color: #172033; border: 2px solid #9FB1E4; border-radius: 12px; }
+button.ss-primary, .ss-primary, .pc-primary { background-color: #1844C7; color: #FFFFFF; border: 2px solid #1844C7; border-radius: 6px; font-family: 'Inter', system-ui, sans-serif; font-weight: 600; font-size: 16px; cursor: pointer; transition: background-color 140ms ease, transform 140ms ease; }
+button.ss-primary:hover, .ss-primary:hover, .pc-primary:hover { background-color: #0F31A0; border-color: #0F31A0; color: #FFFFFF; }
+button.ss-primary:active, .ss-primary:active, .pc-primary:active { background-color: #0A2478; border-color: #0A2478; transform: translateY(1px); }
+button.ss-primary:focus-visible, .ss-primary:focus-visible { outline: 3px solid #1844C7; outline-offset: 3px; }
+.ss-hero button.ss-primary:focus-visible { outline-color: #FFFFFF; }
+button.ss-primary:disabled, button.ss-primary[aria-disabled="true"], .ss-primary[aria-disabled="true"] { background-color: #D8E2F8; border-color: #B4C4EE; color: #233E8C; cursor: not-allowed; transform: none; }
+button.ss-secondary, .ss-secondary, a.ss-secondary { background-color: #FFFFFF; color: #172033; border: 2px solid #7B89A8; border-radius: 6px; font-family: 'Inter', system-ui, sans-serif; font-weight: 600; font-size: 16px; cursor: pointer; text-decoration: none; transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease; }
+button.ss-secondary:hover, .ss-secondary:hover, a.ss-secondary:hover { background-color: #E8EDF8; border-color: #1844C7; color: #1844C7; }
+button.ss-secondary:active, .ss-secondary:active { background-color: #D4DFF7; border-color: #0F31A0; color: #0F31A0; }
+button.ss-secondary:focus-visible, .ss-secondary:focus-visible { outline: 3px solid #1844C7; outline-offset: 3px; }
+button.ss-secondary:disabled, .ss-secondary:disabled, .ss-secondary[aria-disabled="true"] { background-color: #F2F4F8; color: #5B657D; border-color: #B9C1D4; cursor: not-allowed; }
+.pc-quiet { background-color: transparent; border: 0; color: #1844C7; text-decoration: underline; text-underline-offset: 3px; font-family: 'Inter', system-ui, sans-serif; font-size: 15px; font-weight: 500; cursor: pointer; min-height: 44px; }
+.pc-quiet:hover { color: #0F31A0; background-color: #E8EDF8; }
+.pc-quiet:focus-visible { outline: 3px solid #1844C7; outline-offset: 2px; }
+.pc-quiet:active { color: #0A2478; }
+input[type="text"], input[type="email"], input[type="search"], textarea, select, .ss-input { background-color: #FFFFFF; color: #172033; border: 2px solid #7B89A8; border-radius: 6px; font-family: 'Inter', system-ui, sans-serif; font-size: 16px; min-height: 48px; }
+select { appearance: none; padding-right: 40px; background-image: none; }
+input[type="text"]:hover, input[type="email"]:hover, textarea:hover, select:hover { border-color: #1844C7; }
+input[type="text"]:focus-visible, input[type="email"]:focus-visible, textarea:focus-visible, select:focus-visible { border-color: #1844C7; outline: 3px solid #1844C7; outline-offset: 2px; }
+input:disabled, select:disabled, textarea:disabled { background-color: #F2F4F8; color: #5B657D; border-color: #B9C1D4; }
+.ss-drop, .pc-drop { background-color: #F8FAFF; border: 2px dashed #7B89A8; border-radius: 8px; color: #172033; }
+.ss-drop:hover, .ss-drop.is-dragover, .ss-drop.drag-over, .pc-drop:hover { background-color: #E8EDF8; border: 2px solid #1844C7; }
+.ss-drop:focus-visible { outline: 3px solid #1844C7; outline-offset: 3px; }
+input[type="file"] { background-color: #F8FAFF; border: 2px dashed #7B89A8; border-radius: 8px; padding: 10px; font-size: 14px; color: #172033; }
+input[type="file"]::file-selector-button { background-color: #E8EDF8; color: #1844C7; border: 2px solid #1844C7; border-radius: 6px; font-family: 'Inter', system-ui, sans-serif; font-weight: 600; font-size: 15px; min-height: 44px; padding: 8px 16px; cursor: pointer; }
+input[type="file"]::file-selector-button:hover { background-color: #1844C7; color: #FFFFFF; }
+input[type="checkbox"] { accent-color: #1844C7; width: 22px; height: 22px; }
+input[type="range"] { -webkit-appearance: none; appearance: none; background: transparent; height: 44px; accent-color: #1844C7; cursor: pointer; }
+input[type="range"]::-webkit-slider-runnable-track { height: 6px; border-radius: 6px; background-color: #C7D3F2; }
+input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 24px; height: 24px; margin-top: -9px; border-radius: 50%; background-color: #1844C7; border: 2px solid #FFFFFF; outline: 2px solid #1844C7; }
+input[type="range"]::-moz-range-track { height: 6px; border-radius: 6px; background-color: #C7D3F2; }
+input[type="range"]::-moz-range-progress { height: 6px; background-color: #1844C7; }
+input[type="range"]::-moz-range-thumb { width: 24px; height: 24px; border-radius: 50%; background-color: #1844C7; border: 2px solid #FFFFFF; }
+input[type="range"]:hover::-webkit-slider-thumb { background-color: #0F31A0; }
+input[type="range"]:active::-webkit-slider-thumb { background-color: #0A2478; }
+input[type="range"]:focus-visible { outline: 3px solid #1844C7; outline-offset: 2px; }
+input[type="range"]:disabled::-webkit-slider-thumb { background-color: #94A3C4; outline-color: #B9C1D4; }
+input[type="range"]:disabled::-webkit-slider-runnable-track { background-color: #E2E8F0; }
+.pc-mode-btn { background-color: transparent; color: #172033; border: 2px solid transparent; border-radius: 4px; font-family: 'Inter', system-ui, sans-serif; font-weight: 600; font-size: 15px; cursor: pointer; }
+.pc-mode-btn:hover { background-color: #E8EDF8; }
+.pc-mode-btn[aria-pressed="true"] { background-color: #E8EDF8; color: #1844C7; border-color: #1844C7; }
+.pc-mode-btn:active { background-color: #D4DFF7; }
+.pc-mode-btn:focus-visible { outline: 3px solid #1844C7; outline-offset: 2px; }
+.pc-sound-chip { background-color: #FFFFFF; color: #172033; border: 2px solid #7B89A8; border-radius: 6px; font-family: 'Inter', system-ui, sans-serif; font-size: 18px; font-weight: 600; cursor: pointer; min-height: 44px; padding: 6px 14px; }
+.pc-sound-chip:hover { border-color: #1844C7; background-color: #F4F6FC; }
+.pc-sound-chip:active { background-color: #D4DFF7; }
+.pc-sound-chip[aria-pressed="true"] { background-color: #E8EDF8; border-color: #1844C7; color: #1844C7; text-decoration: underline; text-decoration-color: #A85E00; text-decoration-thickness: 3px; text-underline-offset: 4px; }
+.pc-sound-chip:focus-visible { outline: 3px solid #1844C7; outline-offset: 2px; }
+details.ss-tool-more { background-color: #F4F6FC; border-radius: 8px; color: #172033; }
+details.ss-tool-more summary { cursor: pointer; font-family: 'Inter', system-ui, sans-serif; font-weight: 600; color: #172033; min-height: 44px; }
+details.ss-tool-more summary:hover { color: #1844C7; background-color: #E8EDF8; }
+.pc-status { background-color: #E8EDF8; color: #172033; border-radius: 0 0 10px 10px; font-size: 15px; font-variant-numeric: tabular-nums; }
+.pc-alert, [role="alert"] { background-color: #FCECEE; color: #6E111C; border-left: 4px solid #A11D2A; border-radius: 6px; }
+.pc-num { font-variant-numeric: tabular-nums; font-family: 'Instrument Sans', system-ui, sans-serif; color: #1844C7; }
+.pc-caliper line, .pc-caliper path { stroke: #A85E00; stroke-width: 3; }
+.pc-band { background-color: #E8EDF8; border-radius: 12px; }
+.pc-closing { background-color: #1844C7; color: #FFFFFF; border-radius: 12px; }
+.pc-closing h2, .pc-closing p { color: #FFFFFF; }
+.pc-closing a { color: #FFFFFF; font-weight: 600; }
+.pc-closing a:focus-visible { outline-color: #FFFFFF; }
+table { border-collapse: collapse; }
+caption { text-align: left; font-family: 'Instrument Sans', system-ui, sans-serif; font-weight: 600; color: #172033; }
+thead th { border-bottom: 2px solid #1844C7; font-family: 'Instrument Sans', system-ui, sans-serif; font-weight: 600; color: #172033; }
+tbody tr:nth-child(even) { background-color: #E8EDF8; }
+form[data-shipsite-contact] { background-color: #FFFFFF; border-radius: 12px; }
+form[data-shipsite-contact] button[type="submit"] { background-color: #1844C7; color: #FFFFFF; border: 2px solid #1844C7; border-radius: 6px; min-height: 50px; font-weight: 600; }
+form[data-shipsite-contact] button[type="submit"]:hover { background-color: #0F31A0; }
+@keyframes pc-reveal { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+.pc-result { animation: pc-reveal 320ms cubic-bezier(0.2, 0, 0, 1) both; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
