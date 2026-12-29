@@ -117,6 +117,7 @@ export default function ListenRepeatCompare({ strings: t }: { strings: UiStrings
   const [working, setWorking] = useState(false);
   const [errorLine, setErrorLine] = useState("");
   const [statusLine, setStatusLine] = useState("");
+  const [trimNote, setTrimNote] = useState("");
   const [isSample, setIsSample] = useState(false);
   const [selfCheck, setSelfCheck] = useState(false);
   const [modelPlaying, setModelPlaying] = useState(false);
@@ -212,7 +213,25 @@ export default function ListenRepeatCompare({ strings: t }: { strings: UiStrings
       setStatusLine(t.checkingAudio);
       setWorking(true);
       try {
-        const decoded = await decodeAudioFile(file);
+        const full = await decodeAudioFile(file);
+        // A take longer than 60 s is still usable: analyse its first 60 s and
+        // say so, instead of refusing the file (timing notes stay accurate).
+        let decoded = full;
+        if (full.duration > 60 && full.sampleRate > 0) {
+          const maxSamples = Math.floor(60 * full.sampleRate);
+          if (full.samples.length > maxSamples) {
+            decoded = {
+              samples: full.samples.subarray(0, maxSamples),
+              sampleRate: full.sampleRate,
+              duration: 60,
+            };
+          }
+          setTrimNote(
+            formatMessage(t.longTakeNote, { seconds: Math.round(full.duration).toString() }),
+          );
+        } else {
+          setTrimNote("");
+        }
         setClip(decoded);
         setTakeBlob(file.size > 0 ? file : null);
         setWorking(false);
@@ -424,11 +443,6 @@ export default function ListenRepeatCompare({ strings: t }: { strings: UiStrings
               {t.undoSampleLabel}
             </button>
           ) : null}
-          {hasTake ? (
-            <button type="button" className="pc-quiet" onClick={() => void playModel()}>
-              {t.compareModel}
-            </button>
-          ) : null}
         </div>
       </div>
 
@@ -457,6 +471,11 @@ export default function ListenRepeatCompare({ strings: t }: { strings: UiStrings
       {errorLine ? (
         <p className="pc-alert" role="alert">
           {errorLine}
+        </p>
+      ) : null}
+      {trimNote && !errorLine ? (
+        <p className="pc-status" role="status">
+          {trimNote}
         </p>
       ) : null}
       {statusLine && !errorLine && !working ? (

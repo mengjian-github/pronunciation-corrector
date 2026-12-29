@@ -161,6 +161,7 @@ const primary: Record<string, string> = {
   customTextHint: "Checked when Custom take is chosen, or on its own in the checker.",
   modelVoiceBadge: "Browser speech-synthesis model voice (synthesised reference)",
   fileLoadedAutoCheck: "Audio loaded — analysis updates automatically when a target is set.",
+  longTakeNote: "This take runs {seconds} seconds — analysing the first 60 seconds so timing notes stay accurate.",
   selectedFilePrefix: "File:",
   durationMsLabel: "duration (ms)",
   syllablesPerSecLabel: "syllables/s",

@@ -46,6 +46,7 @@ type SectionLike = {
   id?: string;
   title?: string;
   body?: string;
+  image?: { src: string; alt: string; caption?: string };
   items?: ListSpec;
   steps?: ListSpec;
   table?: TableSpec;
@@ -74,6 +75,13 @@ export function SectionContent({ section }: { section: SectionLike }) {
             </li>
           ))}
         </ul>
+      ) : null}
+      {section.image ? (
+        <figure className="pc-figure">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={section.image.src} alt={section.image.alt} loading="lazy" />
+          {section.image.caption ? <figcaption>{section.image.caption}</figcaption> : null}
+        </figure>
       ) : null}
       {section.table ? (
         <div className="ss-scroll pc-table-wrap">

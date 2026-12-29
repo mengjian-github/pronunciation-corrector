@@ -1575,7 +1575,6 @@
     "requiresBilling": false
   },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": null,
   "runtimePrivacy": {
     "analytics": "aggregate",
     "requiresConsent": false
@@ -1921,5 +1920,12 @@
       ]
     }
   ],
-  "footerNote": "Pronunciation Corrector is an independent educational practice tool, not affiliated with any language school, clinic or exam board. Its readings are local acoustic self-check measurements for your own ear to judge, not clinical advice or a certification score."
+  "footerNote": "Pronunciation Corrector is an independent educational practice tool, not affiliated with any language school, clinic or exam board. Its readings are local acoustic self-check measurements for your own ear to judge, not clinical advice or a certification score.",
+  "analyticsTags": {
+    "ga4": "G-Q5VT9SJ76V",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "pronunciationcorrector.com"
+    }
+  }
 }

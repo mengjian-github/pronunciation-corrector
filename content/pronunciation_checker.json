@@ -133,10 +133,15 @@
       "id": "vowel-pairs-worked-example",
       "title": "Worked example: ship or sheep",
       "body": "Controlled vowel pairs are where millisecond numbers earn their keep, because the two words differ mainly in vowel length.",
+      "image": {
+        "src": "/images/vowel-window-study.png",
+        "alt": "Waveform comparison of ship and sheep showing the vowel window: ship's vowel lasts about 80 ms while sheep's lasts about 160 ms",
+        "caption": "The vowel window: the same word shape, but sheep holds its vowel twice as long."
+      },
       "items": [
         {
           "title": "ship /ʃɪp/ vs sheep /ʃiːp/",
-          "body": "In IPA, ship has the short vowel /ɪ/ and sheep the long vowel /iː/. Say sheep with a ship-length vowel and a listener hears ship. The vowel-window figure shows the gap in ms, so you can see whether your long vowel is actually long."
+          "body": "In [IPA](https://en.wikipedia.org/wiki/IPA_vowel_chart_with_audio), ship has the short vowel /ɪ/ and sheep the long vowel /iː/ — the vowel chart places them at opposite ends of the tense–lax scale. Say sheep with a ship-length vowel and a listener hears ship. The vowel-window figure below shows the gap in ms, so you can see whether your long vowel is actually long."
         },
         {
           "title": "bit /bɪt/ vs beat /biːt/",

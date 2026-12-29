@@ -197,6 +197,12 @@
   gap: 12px;
   align-items: center;
 }
+.pc-secondary { cursor: pointer; }
+.pc-secondary[aria-pressed="true"] {
+  background: #1844C7;
+  border-color: #1844C7;
+  color: #FFFFFF;
+}
 .pc-primary-lg { min-height: 52px; padding: 12px 28px; font-size: 17px; }
 .pc-primary-idle { opacity: 0.85; }
 .pc-quiet-link { display: inline-flex; align-items: center; padding: 10px 4px; }
@@ -244,6 +250,7 @@
 }
 .pc-unit { font-size: 13px; font-weight: 500; color: #4A5568; margin-left: 3px; }
 .pc-figure { margin: 0; display: grid; gap: 8px; }
+.pc-figure img { width: 100%; height: auto; border-radius: 8px; border: 1px solid #E2E8F0; }
 .pc-figure figcaption { font-size: 13px; color: #4A5568; }
 .pc-bars { display: grid; gap: 8px; }
 .pc-bar-row {
