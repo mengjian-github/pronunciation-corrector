@@ -1,0 +1,20 @@
+{
+  "available": [
+    "/images/entities/ship-sheep.svg",
+    "/images/entities/bit-beat.svg",
+    "/images/entities/colleague.svg",
+    "/images/entities/could-you-confirm-the-schedule.svg",
+    "/images/entities/vowel-window-difference-ms.svg",
+    "/images/entities/pause-positions-ms.svg",
+    "/images/entities/stress-peaks.svg",
+    "/images/entities/segment-durations.svg",
+    "/images/entities/record-noun-verb.svg",
+    "/images/entities/photography.svg",
+    "/images/entities/develop.svg",
+    "/images/entities/comfortable.svg",
+    "/images/entities/marketing.svg",
+    "/images/entities/test-minimal-pairs.svg",
+    "/images/entities/test-work-sentences.svg"
+  ],
+  "missing": []
+}

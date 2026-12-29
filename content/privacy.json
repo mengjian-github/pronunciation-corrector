@@ -1,0 +1,102 @@
+{
+  "title": "Pronunciation Corrector Privacy Policy",
+  "description": "How Pronunciation Corrector handles microphone audio, imported WAV or MP3 files, local browser processing, exported notes and messages sent through the contact form.",
+  "h1": "Privacy policy",
+  "heroText": "Pronunciation Corrector analyses speech in your browser. Recordings and imported audio are not uploaded for cloud recognition, saved on our servers, used for replay analytics or turned into voiceprints. This policy explains what stays on your device, what you choose to export and what happens when you contact us.",
+  "ctas": [
+    {
+      "label": "Contact the owner",
+      "href": "/contact/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "audio-processing",
+      "title": "Audio on your device",
+      "body": "Microphone recording starts only after your explicit action and browser permission. You can record a custom phrase or choose a local practice item, then stop, play back, retry or delete the take.",
+      "items": [
+        {
+          "title": "Live memory",
+          "body": "Recorded audio and imported WAV or MP3 files are held temporarily in browser memory so the page can compare takes, draw the waveform and calculate segment timings."
+        },
+        {
+          "title": "Cleanup controls",
+          "body": "Deleting a take clears its browser-held audio. Starting a new recording or input discards stale results; stopping recording releases microphone tracks, and temporary file references are revoked when no longer needed."
+        },
+        {
+          "title": "Rejected clips",
+          "body": "Silent, noisy, corrupt or too-short files are refused with a reason. That check happens locally and does not create a server copy of the rejected material."
+        }
+      ]
+    },
+    {
+      "id": "local-analysis",
+      "title": "What analysis produces",
+      "body": "The page measures acoustic features such as vowel windows, pause positions and pitch or stress peaks. These are practice observations, not an identity profile or a claim of exact phoneme accuracy.",
+      "items": [
+        {
+          "title": "No account trail",
+          "body": "The free tool requires no sign-in. It does not build a listening history, a cross-session voice profile or an advertising profile from your speech."
+        },
+        {
+          "title": "Reference playback",
+          "body": "Model playback uses bundled licensed human reference clips or an English voice provided locally by your device. Playing a model does not transmit your microphone audio."
+        }
+      ]
+    },
+    {
+      "id": "exports-and-storage",
+      "title": "Notes you export",
+      "body": "Practice notes leave the page only when you choose the export action. Your browser downloads the Markdown file to a location you control.",
+      "items": [
+        {
+          "title": "Your downloaded copy",
+          "body": "An exported file can contain the phrases you practised and the measurements you chose to save. Anyone with access to that file can read it, so store or share it deliberately."
+        },
+        {
+          "title": "No cloud notebook",
+          "body": "The site does not maintain an online notebook of exported notes. Deleting a download from your device is managed through your own file system."
+        }
+      ]
+    },
+    {
+      "id": "contact-data",
+      "title": "Messages you send us",
+      "body": "The contact form collects the details you enter, such as your name, reply address and message, plus anything you voluntarily include. Our backend keeps those messages so the site owner can read and respond to them.",
+      "items": [
+        {
+          "title": "How form data is used",
+          "body": "We use message contents to investigate reported faults, answer privacy requests and consider feedback. Do not paste sensitive personal information or audio links you do not want reviewed."
+        },
+        {
+          "title": "Access and deletion",
+          "body": "Send a deletion request through the [contact form](/contact/) with enough information to identify your message. We delete it from the message store unless retention is required by law."
+        }
+      ]
+    },
+    {
+      "id": "service-and-changes",
+      "title": "Delivery, children and changes",
+      "body": "Like most websites, delivery infrastructure may process standard technical request information such as IP address, browser type and requested page for security and reliable delivery. Cookie details are in the [cookie policy](/cookies/).",
+      "items": [
+        {
+          "title": "Children's privacy",
+          "body": "The tool is intended for general English learners and does not knowingly collect personal information from children through accounts, because accounts are not part of the service."
+        },
+        {
+          "title": "Policy updates",
+          "body": "Material changes to this policy will be posted on this page with an updated revision date. Continued use after an update means the revised notice applies from its posting date."
+        },
+        {
+          "title": "Questions",
+          "body": "For privacy questions not answered here, write through the contact page or review your rights under the laws that apply where you live. Further site rules appear in the [terms of use](/terms/)."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}

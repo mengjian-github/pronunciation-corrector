@@ -1,0 +1,102 @@
+{
+  "title": "Pronunciation Corrector Terms of Use",
+  "description": "Terms for using Pronunciation Corrector's free browser-based listening, recording, comparison and eight-item self-check practice tools.",
+  "h1": "Terms of use",
+  "heroText": "These terms govern your use of Pronunciation Corrector. By using the site you agree to them. The tools are provided free of charge for English pronunciation practice, and no account or subscription is required to use the core exercises.",
+  "ctas": [
+    {
+      "label": "Open the practice tool",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "educational-purpose",
+      "title": "Practice, not certification",
+      "body": "The service offers listening models, local recording, side-by-side comparisons and self-check prompts for words, minimal pairs, sentences and work phrases.",
+      "items": [
+        {
+          "title": "Acoustic observations",
+          "body": "Results report measurements such as durations, pause positions and pitch or stress peaks. They are learning aids, not official proficiency grades or medical assessments."
+        },
+        {
+          "title": "No overall score",
+          "body": "The eight-item exercise gives an item-by-item report without a total score. Do not treat rhythm, loudness or waveform height alone as proof of correct sounds."
+        },
+        {
+          "title": "Human judgement",
+          "body": "Use the reference clip, IPA stress marks, mouth-position guidance and self-check boxes alongside the measurements; an accent different from the model is not itself an error."
+        }
+      ]
+    },
+    {
+      "id": "visitor-responsibility",
+      "title": "Your use of the tools",
+      "body": "You are responsible for the text you choose to practise and any audio files you import. Use material you have the right to process on your device.",
+      "items": [
+        {
+          "title": "Microphone permission",
+          "body": "Browser permission is needed for live recording. Refusing permission does not stop you from reading the guidance or importing a supported audio file."
+        },
+        {
+          "title": "Supported inputs",
+          "body": "Imported audio must be a valid WAV or MP3 file. Files that are corrupt, excessively noisy, silent or under 0.45 seconds may be rejected before analysis."
+        },
+        {
+          "title": "Lawful conduct",
+          "body": "Do not misuse the site to infringe rights, distribute unlawful material, probe or disrupt the service, bypass technical limits or misrepresent results as accredited certification."
+        }
+      ]
+    },
+    {
+      "id": "intellectual-property",
+      "title": "Site content and licences",
+      "body": "The site's original text, layout and software are protected by applicable intellectual-property laws. Bundled reference audio is used under its applicable licence.",
+      "items": [
+        {
+          "title": "Personal practice use",
+          "body": "You may use the exercises and export your own practice notes for personal study. This permission does not transfer ownership of the site or grant rights to redistribute bundled clips commercially."
+        },
+        {
+          "title": "Feedback",
+          "body": "If you send an idea or suggestion, we may use it to improve the site without owing compensation, provided your message does not infringe someone else's rights."
+        }
+      ]
+    },
+    {
+      "id": "availability-liability",
+      "title": "Availability and liability",
+      "body": "The tools run in your browser and depend on your device, browser audio support and microphone hardware. We work to keep them reliable but do not warrant uninterrupted or error-free operation.",
+      "items": [
+        {
+          "title": "Practical care",
+          "body": "Check exported notes and keep your own copies of anything important. We are not responsible for lost browser data, unsaved exports or microphone permissions changed in browser settings."
+        },
+        {
+          "title": "Legal limits",
+          "body": "To the extent permitted by applicable law, the site and its owner are not liable for indirect or consequential losses arising from use of, or inability to use, the service. Nothing here excludes rights that cannot lawfully be excluded."
+        }
+      ]
+    },
+    {
+      "id": "independence-changes",
+      "title": "Independence and changes",
+      "body": "Pronunciation Corrector is an independent site run by its owner and is not affiliated with or endorsed by language-testing organisations or other pronunciation services.",
+      "items": [
+        {
+          "title": "Privacy and terms updates",
+          "body": "We may revise these terms by publishing the updated text on this page. Use of the service after publication is subject to the revised terms. How personal information is handled is described separately in the [privacy policy](/privacy/)."
+        },
+        {
+          "title": "Questions about terms",
+          "body": "For clarification about these rules, write through the [contact page](/contact/). You can also try the [free speaking self-check](/pronunciation-test/) before relying on its measurements for study decisions."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "title": "Pronunciation Corrector Contact — Send a Message",
+  "description": "Contact Pronunciation Corrector about a measurement that looks wrong, a microphone or file problem, privacy requests, accessibility or feature ideas.",
+  "h1": "Contact Pronunciation Corrector",
+  "heroText": "Use the message form on this page to reach the owner of Pronunciation Corrector. Describe what you were practising and what happened; include the details listed below so your message can be acted on. Messages are kept for the owner, who can reply using the contact details you provide.",
+  "ctas": [
+    {
+      "label": "Read the privacy policy",
+      "href": "/privacy/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "wrong-result",
+      "title": "A result looks wrong",
+      "body": "Write to us when a reported measurement does not match what you hear or see on the waveform. Useful detail lets the owner reproduce the conditions.",
+      "items": [
+        {
+          "title": "Target and take",
+          "body": "Name the word, minimal pair or sentence, whether you used the microphone or an imported file, and whether the issue concerned vowel length, pauses or stress peaks."
+        },
+        {
+          "title": "Expected result",
+          "body": "Say which part of the display looked wrong, what you expected instead, and the browser and device you used. Do not attach anything you want kept private."
+        }
+      ]
+    },
+    {
+      "id": "technical-and-ideas",
+      "title": "Technical problems and ideas",
+      "body": "Report microphone refusals, rejected WAV or MP3 files, playback trouble, broken controls or export failures. Feature suggestions are welcome when they explain a real practice need.",
+      "items": [
+        {
+          "title": "What to include",
+          "body": "Give your browser version, device type, file format, the exact error message shown, and the steps that led to the problem. For export trouble, mention whether you were saving practice notes."
+        },
+        {
+          "title": "When to expect an answer",
+          "body": "The owner reads form messages and replies when a response is needed. No fixed reply time is promised; clear reproduction steps usually make a useful answer easier."
+        }
+      ]
+    },
+    {
+      "id": "privacy-and-access",
+      "title": "Privacy and accessibility messages",
+      "body": "Use the form for deletion or privacy questions, or to report a keyboard, focus, label or contrast barrier. For a privacy request, identify the message or information concerned.",
+      "items": [
+        {
+          "title": "Helpful context",
+          "body": "For accessibility, name the assistive technology and keyboard-only steps affected. For personal data, provide enough detail to identify your earlier correspondence without sending extra sensitive information."
+        },
+        {
+          "title": "Related pages",
+          "body": "Read how recordings and form messages are handled in the [privacy policy](/privacy/), and review local measurement details on the [pronunciation checker](/pronunciation-checker/)."
+        }
+      ]
+    },
+    {
+      "id": "cannot-help",
+      "title": "What this site cannot help with",
+      "body": "Pronunciation Corrector is an independent practice tool, not a school, clinic or certification body. It cannot provide live tutoring, formal language certificates, medical or hearing advice, or recovery of audio you deleted from your browser.",
+      "items": [
+        {
+          "title": "Scope questions",
+          "body": "For how the eight-item exercise works, use the [pronunciation test](/pronunciation-test/) page rather than requesting a graded exam through this form."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ContactPage"
+  }
+}

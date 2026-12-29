@@ -1,0 +1,16 @@
+{
+  "name": "Pronunciation Corrector",
+  "short_name": "Pronunciation Corrector",
+  "description": "Free pronunciation corrector in your browser. Listen to a model, record locally and compare waveforms, vowel length, pauses and stress. No sign-up, no uploads.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f5f3ec",
+  "theme_color": "#f5f3ec",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

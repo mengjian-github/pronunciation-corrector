@@ -1,0 +1,507 @@
+{
+  "title": "Pronunciation Checker — Check Any Sentence Free, No Upload",
+  "description": "A free pronunciation checker that runs in your browser. Type any sentence, read it aloud or import a file, and see waveforms, pauses, stress peaks and vowel length side by side.",
+  "h1": "Pronunciation Checker",
+  "heroText": "Check how you actually say a sentence: type any English text, read it aloud, and the pronunciation checker returns your waveform beside the reference, with vowel length, pause placement and stress peaks in milliseconds. It runs entirely in your browser, so nothing you say or import is uploaded. Use this pronunciation checker free, with no sign-up.",
+  "ctas": [
+    {
+      "label": "Check my sentence now",
+      "href": "/pronunciation-checker/",
+      "primary": true
+    },
+    {
+      "label": "Try the 8-item test",
+      "href": "/pronunciation-test/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How the pronunciation checker works",
+      "body": "Three steps, and every calculation happens on your own device. Here is the whole method, including the cases where the checker refuses a clip and tells you why.",
+      "items": [
+        {
+          "title": "Clips the checker rejects",
+          "body": "A recording under 0.45 seconds is refused as too short. A silent clip, a noisy clip where speech cannot be separated from background, and a corrupt or unreadable file all come back with a clear reason instead of a made-up result."
+        },
+        {
+          "title": "Discarding stale results",
+          "body": "When you enter new text or a new file, the previous comparison is discarded so you never read an old waveform against a new sentence."
+        }
+      ],
+      "steps": [
+        {
+          "title": "1. Type or paste your sentence",
+          "body": "Any English sentence works: a line from an email you must say in a meeting, a work phrase, a tongue-twister. The checker treats the text as the target and aligns your recording against it word by word."
+        },
+        {
+          "title": "2. Record or import a take",
+          "body": "Press record, read the sentence at a normal pace, and press stop. Or import a WAV or MP3 file you already recorded. Both paths give the same report."
+        },
+        {
+          "title": "3. Read the comparison",
+          "body": "You get your waveform beside the reference waveform, the length of each stressed vowel in milliseconds, where you paused, and the pitch peaks that mark stressed syllables. Numbers you can check yourself, not a score. This is what makes the pronunciation checker different from a grading app."
+        },
+        {
+          "title": "4. Retry one sound",
+          "body": "If one word is off, record just that word again and compare it alone against the reference clip, instead of repeating the whole sentence."
+        }
+      ]
+    },
+    {
+      "id": "custom-sentences-and-import",
+      "title": "Your own sentences and imported files",
+      "body": "This pronunciation checker is not a fixed exercise list. It is built for the sentences you actually have to say, and for takes you recorded somewhere else.",
+      "items": [
+        {
+          "title": "Your microphone is released",
+          "body": "When you press stop, the microphone track is released immediately, so no other tab or app shows the mic as busy."
+        },
+        {
+          "title": "Files stay on your device",
+          "body": "Recordings are held in temporary browser memory and revoked when discarded; nothing is saved or uploaded, and the delete control clears the current take visibly."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Paste the text you must say",
+          "body": "A presentation opener, a phone script, a sentence a colleague always mishears. Paste it exactly as you will say it, because pause placement is judged against the words you give, not a model sentence."
+        },
+        {
+          "title": "Import WAV or MP3",
+          "body": "Already recorded yourself in a voice memo app or a meeting tool? Import the file and get the same report as a live take. Import accepts WAV and MP3."
+        },
+        {
+          "title": "Record a second take",
+          "body": "After reading the report, record again and compare take two beside take one. Watching the pause gaps shrink between takes is often more convincing than any score."
+        }
+      ]
+    },
+    {
+      "id": "reading-your-result",
+      "title": "Reading your result",
+      "body": "Each number answers one question about how your take differs from the reference. This table is the legend for the report.",
+      "table": {
+        "caption": "What each measurement in the report means",
+        "columns": [
+          "Measurement",
+          "What it tells you"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Vowel-window difference (ms)",
+              "How much longer or shorter your stressed vowel is than the reference. A 60 ms difference on a pair like ship or sheep is the difference between the two words."
+            ],
+            "status": "working",
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://pronunciationcorrector.com/"
+          },
+          {
+            "cells": [
+              "Pause positions (ms)",
+              "Where you stopped between words, so you can see whether you pause where a listener expects a break."
+            ],
+            "status": "working",
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://pronunciationcorrector.com/"
+          },
+          {
+            "cells": [
+              "Stress peaks",
+              "Pitch peaks marking which syllables you made prominent, checked against the word's stress pattern."
+            ],
+            "status": "working",
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://pronunciationcorrector.com/"
+          },
+          {
+            "cells": [
+              "Segment durations",
+              "How long each spoken chunk lasted, useful for spotting rushed word groups."
+            ],
+            "status": "working",
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://pronunciationcorrector.com/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-29"
+      }
+    },
+    {
+      "id": "vowel-pairs-worked-example",
+      "title": "Worked example: ship or sheep",
+      "body": "Controlled vowel pairs are where millisecond numbers earn their keep, because the two words differ mainly in vowel length.",
+      "items": [
+        {
+          "title": "ship /ʃɪp/ vs sheep /ʃiːp/",
+          "body": "In IPA, ship has the short vowel /ɪ/ and sheep the long vowel /iː/. Say sheep with a ship-length vowel and a listener hears ship. The vowel-window figure shows the gap in ms, so you can see whether your long vowel is actually long."
+        },
+        {
+          "title": "bit /bɪt/ vs beat /biːt/",
+          "body": "Same contrast with a final t. Aim for a vowel at least half again as long in beat, and hold it before the t instead of clipping it. Watch the vowel-window number fall across takes as you fix it."
+        },
+        {
+          "title": "Mouth position",
+          "body": "For /iː/ the tongue is higher and further forward, and the lips spread slightly more than for /ɪ/. The vowel length number tells you if the timing is right; the mouth position notes tell you what to change physically."
+        }
+      ]
+    },
+    {
+      "id": "ipa-and-stress-marks",
+      "title": "IPA and stress marks on every item",
+      "body": "Every word in your sentence carries its IPA transcription and stress marks, so the report is readable even when you cannot name the sound. A stressed syllable is marked, and the pitch peaks in the report line up with those marks. If you have never used IPA, you only need the symbols for the vowels you are working on, not the whole chart."
+    },
+    {
+      "id": "self-check-and-second-take",
+      "title": "Self-check and the second take",
+      "body": "Numbers are only half the drill. Every report ends with self-check prompts: did you hear the vowel hold, did you pause where the marks say, did the stressed syllable feel prominent? Record a second take, compare it with the first, and keep the take that answers the prompts better. The home page's [listen, repeat, compare drill](/) walks this loop for single words and minimal pairs."
+    },
+    {
+      "id": "troubleshooting",
+      "title": "When a check fails",
+      "body": "Every refusal names its reason, so you can fix the recording rather than guess.",
+      "items": [
+        {
+          "title": "\"Recording too short\"",
+          "body": "The clip was under 0.45 seconds. Read the whole sentence, or import a longer file."
+        },
+        {
+          "title": "\"Mostly silence\"",
+          "body": "The mic captured almost no speech. Check that the correct input is selected and speak closer to the microphone."
+        },
+        {
+          "title": "\"Too much background noise\"",
+          "body": "Speech could not be separated from fan, traffic or keyboard noise. Move to a quieter spot; the checker will not grade a take it cannot hear cleanly."
+        },
+        {
+          "title": "\"File could not be read\"",
+          "body": "The imported file was corrupt or not a real WAV or MP3. Re-export the file from the original app."
+        }
+      ]
+    },
+    {
+      "id": "limitations",
+      "title": "What this checker does not do",
+      "body": "Honest limits, because a tool that overstates its measurement is worse than none. These are the pronunciation checker's boundaries as shipped.",
+      "items": [
+        {
+          "title": "",
+          "body": "The checker reports timing, pauses and stress peaks measured in your recording. It does not grade individual phonemes, and it never treats generic rhythm or loudness as evidence of correct sounds."
+        },
+        {
+          "title": "",
+          "body": "All analysis is local. That keeps your voice private, but it means the measurement depth depends on your device and browser rather than a data centre."
+        },
+        {
+          "title": "",
+          "body": "Reference clips are bundled human recordings or your device's built-in English voice. A device voice is a clear, neutral reference, not a native-speaker model of your accent target."
+        },
+        {
+          "title": "",
+          "body": "Because every calculation stays on your device, a long sentence on an older phone can take a few seconds to analyse. Desktop browsers handle the same take faster, and imported files bypass the microphone entirely, which helps on machines where mic permission is locked down."
+        }
+      ]
+    },
+    {
+      "id": "who-this-is-for",
+      "title": "Who this page is for",
+      "body": "Learners who already know which sentence trips them up and want measurements instead of a score. Popular checkers grade word by word against a cloud service and hand you a percentage; pronunciationchecker.com.br, for example, shows a score and \"the words to fix\" ([as stated on its site, 29 Dec 2026](https://pronunciationchecker.com.br/)). This checker takes the opposite trade: you see the actual milliseconds and judge yourself, and your voice never leaves the device. If you would rather be graded, that is a real preference, and the tools above serve it."
+    },
+    {
+      "id": "start",
+      "title": "Check your sentence",
+      "body": "One line. One take. Real numbers.",
+      "items": [
+        {
+          "title": "Check it now",
+          "body": "Scroll up, paste your sentence, and press record. When you want a structured routine instead, the free [8-item speaking test](/pronunciation-test/) exports a per-item report you can save. A wrong result or a missing feature? Write to us on the [contact page](/contact/)."
+        }
+      ]
+    },
+    {
+      "id": "word-stress",
+      "title": "Word stress you can verify",
+      "body": "Most misheard words are stress mistakes, not sound mistakes. The pronunciation checker shows which syllable you actually made prominent in the take, so the fix is visible rather than guessed.",
+      "items": [
+        {
+          "title": "Stress inside a sentence",
+          "body": "A word said alone carries full stress; in a sentence it may be compressed. Check a word both alone and inside your target sentence, because the second context is the one listeners actually hear."
+        },
+        {
+          "title": "When the peaks disagree with the marks",
+          "body": "If your pitch peak sits on an unstressed syllable, slow down rather than shouting. Stress is a timing and pitch change, and the report's peaks separate the two."
+        }
+      ],
+      "table": {
+        "caption": "Common stress traps and what the report shows",
+        "columns": [
+          "Word",
+          "Stress pattern",
+          "What to look for in your report"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "record (noun / verb)",
+              "RE-cord vs re-CORD",
+              "Your pitch peak lands on the first syllable for the noun, the second for the verb; a misplaced peak is the whole error."
+            ],
+            "status": "working",
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://pronunciationcorrector.com/"
+          },
+          {
+            "cells": [
+              "photography",
+              "pho-TO-gra-phy",
+              "Three peaks are wrong; only the second syllable should carry the pitch rise."
+            ],
+            "status": "working",
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://pronunciationcorrector.com/"
+          },
+          {
+            "cells": [
+              "develop",
+              "de-VEL-op",
+              "Learners often flatten the stress and make every syllable equal; the peaks should be clearly uneven."
+            ],
+            "status": "working",
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://pronunciationcorrector.com/"
+          },
+          {
+            "cells": [
+              "comfortable",
+              "COM-fort-a-ble",
+              "Four written syllables, three spoken; pause positions reveal whether you are saying all four."
+            ],
+            "status": "working",
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://pronunciationcorrector.com/"
+          },
+          {
+            "cells": [
+              "marketing",
+              "MAR-ke-ting",
+              "Check the peak stays on MAR even when the word is fast and buried in a sentence."
+            ],
+            "status": "working",
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://pronunciationcorrector.com/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-29"
+      }
+    },
+    {
+      "id": "pause-placement",
+      "title": "Pause placement in real sentences",
+      "body": "Where you stop matters as much as how you sound. The pronunciation checker maps every silence, in milliseconds. A pause in the wrong place can change the meaning of a sentence entirely.",
+      "steps": [
+        {
+          "title": "Pick a sentence with a natural break",
+          "body": "Take a line with a comma or clause boundary: \"Before we start, let me share the numbers.\" The expected pause sits after \"start\"."
+        },
+        {
+          "title": "Record and read the pause map",
+          "body": "The report marks each silence in milliseconds. Your break after \"start\" should be clearly longer than the small gaps between words inside each clause."
+        },
+        {
+          "title": "Compare against the reference",
+          "body": "The reference clip's pause map shows the same sentence with the break in place. If your longest pause falls somewhere else, listeners hear hesitation even when every sound is fine."
+        },
+        {
+          "title": "Fix by reading to the break",
+          "body": "Read the first clause, breathe at the comma, then the second. A re-record usually moves the pause within two takes, and the ms figure confirms it."
+        }
+      ]
+    },
+    {
+      "id": "work-phrases",
+      "title": "Common work phrases worth checking",
+      "body": "Most learners do not fail on vocabulary; they fail on the ten sentences they say every day. Any sentence below can be pasted straight into the pronunciation checker above. Each of these checks well on this page because it has one vowel pair, one stress trap or one fixed pause.",
+      "items": [
+        {
+          "title": "\"Could you say that again, please?\"",
+          "body": "The trap is \"again\": the vowel varies by region, so check vowel length rather than hunting one correct form. Watch that \"please\" does not swallow into \"that\"."
+        },
+        {
+          "title": "\"I'll follow up by Friday.\"",
+          "body": "Three reduced words in a row: I'll, up, by. The pause map shows whether you rush them into one blur or keep the small gaps that keep them countable."
+        },
+        {
+          "title": "\"Let me share my screen.\"",
+          "body": "A vowel pair hides here: the /iː/ in \"me\" and the short /ɪ/ in \"give\" if you say \"give me a second\" next. Same drill as ship or sheep, in the sentence you actually say in meetings."
+        },
+        {
+          "title": "\"Sorry, the line is breaking up.\"",
+          "body": "Stress on LINE and BREAK. Say it flat and it sounds bored; the pitch peaks show whether your two peaks survive at conversational speed."
+        },
+        {
+          "title": "\"Does ten thirty work for you?\"",
+          "body": "Numbers are where listeners give up. Check that \"thirty\" keeps its stress and that you pause slightly before \"work for you\", the question's real payload."
+        }
+      ]
+    },
+    {
+      "id": "practice-notes",
+      "title": "Keeping practice notes",
+      "body": "A check you cannot save is a check you repeat next week. The pronunciation checker lets you export each report, so progress is written down, not remembered. Each report can be turned into short notes you keep yourself.",
+      "steps": [
+        {
+          "title": "Tick the self-check boxes",
+          "body": "Before exporting, answer the prompts: did the long vowel hold, did the pause land at the break, did the stress peak sit on the marked syllable."
+        },
+        {
+          "title": "Export and file the report",
+          "body": "Export the report as Markdown with your inputs and the numbers, and paste it into whatever notes app you already use. The [practice library and note export](/) on the home page shows how notes fit the wider drill routine."
+        }
+      ]
+    },
+    {
+      "id": "vowel-pairs-more",
+      "title": "More vowel pairs worth ten minutes each",
+      "body": "The same length drill fixes a whole family of confusions. Check each pair in the pronunciation checker as two single words first, then inside a sentence you really say.",
+      "items": [
+        {
+          "title": "live /lɪv/ vs leave /liːv/",
+          "body": "Say \"I live here\" with a leave-length vowel and it turns into a different sentence. The vowel-window figure on each word makes the hold visible; aim for roughly 100 ms or more on leave."
+        },
+        {
+          "title": "full /fʊl/ vs fool /fuːl/",
+          "body": "Both back vowels, but fool is longer and tenser. If the report shows only a 20 ms gap, your two words still sound alike to a listener; work the length until the gap widens."
+        },
+        {
+          "title": "bad /bæd/ vs bed /bed/",
+          "body": "These differ in vowel quality more than length, so watch the waveform shape rather than the ms figure. The mouth position note is the useful part here: jaw lower for bad."
+        },
+        {
+          "title": "when a pair will not separate",
+          "body": "If two takes still look identical, record each word alone and compare the vowel-window numbers directly. A gap under 40 ms on a controlled pair is the usual sign the length is not yet in the muscle."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is this pronunciation checker free?",
+      "answer": "Yes. Every check on this page is free and anonymous: no account, no quota and no payment step anywhere on the site. The tool runs in your browser, so a check costs you nothing and your recordings stay on your device."
+    },
+    {
+      "question": "Is my recording uploaded anywhere?",
+      "answer": "No. Recording, file import and all analysis happen locally in your browser. Nothing is sent to a server, nothing is saved after you close or clear the take, and the delete control removes the current recording immediately."
+    },
+    {
+      "question": "Why do I see an error instead of a result?",
+      "answer": "The checker refuses clips it cannot analyse honestly: under 0.45 seconds, mostly silence, drowned in background noise, or a corrupt file. Each error names its reason so you can re-record or re-import. It will not guess a result from unusable audio."
+    },
+    {
+      "question": "Does it give me a score out of 100?",
+      "answer": "No. You get waveforms, vowel-window differences in milliseconds, pause positions and stress peaks. There is no overall score because a single number cannot tell you which sound to change; the measurements and self-check prompts can."
+    },
+    {
+      "question": "Which browsers and devices work?",
+      "answer": "Any current desktop or mobile browser with microphone access works for live recording, and file import works even where the mic does not. Analysis is local, so very old devices may take longer on long sentences."
+    },
+    {
+      "question": "How is this different from the 8-item test?",
+      "answer": "This page checks any sentence you bring, one at a time. The test page is a fixed set of eight minimal pairs and work sentences with a per-item report and Markdown export. Use the checker for your own material and the test to find what to work on."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Pronunciation Checker",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Any (browser-based)",
+        "url": "https://pronunciationcorrector.com/pronunciation-checker/",
+        "description": "Free browser-based pronunciation checker: type a sentence, record or import a take, and see waveforms, vowel-window differences, pauses and stress peaks without any upload.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Pronunciation Corrector",
+          "url": "https://pronunciationcorrector.com/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Pronunciation Corrector",
+            "item": "https://pronunciationcorrector.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Pronunciation Checker",
+            "item": "https://pronunciationcorrector.com/pronunciation-checker/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is this pronunciation checker free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Every check on this page is free and anonymous: no account, no quota and no payment step anywhere on the site. The tool runs in your browser, so a check costs you nothing and your recordings stay on your device."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my recording uploaded anywhere?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Recording, file import and all analysis happen locally in your browser. Nothing is sent to a server, nothing is saved after you close or clear the take, and the delete control removes the current recording immediately."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why do I see an error instead of a result?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The checker refuses clips it cannot analyse honestly: under 0.45 seconds, mostly silence, drowned in background noise, or a corrupt file. Each error names its reason so you can re-record or re-import. It will not guess a result from unusable audio."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it give me a score out of 100?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. You get waveforms, vowel-window differences in milliseconds, pause positions and stress peaks. There is no overall score because a single number cannot tell you which sound to change; the measurements and self-check prompts can."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which browsers and devices work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Any current desktop or mobile browser with microphone access works for live recording, and file import works even where the mic does not. Analysis is local, so very old devices may take longer on long sentences."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is this different from the 8-item test?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This page checks any sentence you bring, one at a time. The test page is a fixed set of eight minimal pairs and work sentences with a per-item report and Markdown export. Use the checker for your own material and the test to find what to work on."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

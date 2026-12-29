@@ -1,0 +1,79 @@
+{
+  "title": "Pronunciation Corrector Cookie Policy",
+  "description": "Which cookies Pronunciation Corrector uses, why delivery security cookies may appear, and how browser settings control cookies without blocking local audio practice.",
+  "h1": "Cookie policy",
+  "heroText": "Pronunciation Corrector does not set advertising cookies, cross-site tracking cookies or analytics cookies. A strictly necessary cookie may be used by the site's hosting or security layer to deliver pages reliably and protect them from abuse.",
+  "ctas": [
+    {
+      "label": "Read about privacy",
+      "href": "/privacy/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-cookies-are",
+      "title": "What cookies do",
+      "body": "Cookies are small text files a website asks a browser to store. They can remember state between requests, keep a service secure or measure how people use a site.",
+      "items": [
+        {
+          "title": "Session and persistent types",
+          "body": "Session cookies normally disappear when you close the browser. Persistent cookies remain until their expiry date or until you remove them, depending on how they are configured."
+        },
+        {
+          "title": "First- and third-party",
+          "body": "First-party cookies belong to the domain you are visiting. Third-party cookies come from another domain; this site does not rely on third-party advertising cookies to provide its exercises."
+        }
+      ]
+    },
+    {
+      "id": "cookies-we-use",
+      "title": "Cookies on this site",
+      "body": "Core pronunciation practice is designed to work without personalisation or tracking cookies. If a security or load-balancing cookie appears, its job is technical delivery rather than building a profile of your speech.",
+      "items": [
+        {
+          "title": "No behaviour profiling",
+          "body": "Your microphone takes, imported files, comparison results and self-check choices are not placed into tracking cookies for advertising or audience measurement."
+        },
+        {
+          "title": "Browser voice and clips",
+          "body": "Model playback does not require a cookie to identify you. Choosing a reference or local voice is part of using the page, not an advertising selection."
+        }
+      ]
+    },
+    {
+      "id": "local-not-cookies",
+      "title": "Local data is not a cookie",
+      "body": "Temporary browser-held audio and a downloaded notes file are different from cookies. Clearing your cookies is not a substitute for deleting a take or removing a downloaded file.",
+      "items": [
+        {
+          "title": "Temporary recordings",
+          "body": "Unsaved takes stay in the page's working memory and are cleared through the tool's delete control or when the page session ends. Use the visible delete action when you finish practising."
+        },
+        {
+          "title": "Downloaded files",
+          "body": "An exported Markdown note is an ordinary file on your device. Remove it from your downloads folder and recycle bin if you no longer want it."
+        }
+      ]
+    },
+    {
+      "id": "managing-cookies",
+      "title": "Managing browser settings",
+      "body": "Most browsers let you view, block and delete cookies in privacy or site-data settings. You can also use a private browsing window to limit storage left after the session.",
+      "items": [
+        {
+          "title": "Blocking strictly necessary cookies",
+          "body": "Blocking non-essential cookies does not affect the local analysis method. If a strictly necessary security cookie is blocked, a page request or hosting protection check may fail to complete."
+        },
+        {
+          "title": "More information",
+          "body": "Read how recordings and messages are treated in the [privacy policy](/privacy/), or send a question through the [contact page](/contact/). If you are ready to practise, open the [free pronunciation tool](/)."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}
