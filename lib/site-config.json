@@ -47,8 +47,8 @@
     {
       "path": "/pronunciation-checker/",
       "contentKey": "pronunciation_checker",
-      "title": "Pronunciation Checker — Check Any Sentence Free, No Upload",
-      "description": "A free pronunciation checker that runs in your browser. Type any sentence, read it aloud or import a file, and see waveforms, pauses, stress peaks and vowel length side by side.",
+      "title": "Pronunciation Checker & Practice — Check Any Sentence Free",
+      "description": "Free pronunciation practice and pronunciation checker in your browser. Read any sentence aloud, compare vowel length, pauses and stress, and repeat until it sounds right.",
       "index": true,
       "canonical": "/pronunciation-checker/",
       "navLabel": "Checker",

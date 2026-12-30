@@ -1,8 +1,8 @@
 {
-  "title": "Pronunciation Checker — Check Any Sentence Free, No Upload",
-  "description": "A free pronunciation checker that runs in your browser. Type any sentence, read it aloud or import a file, and see waveforms, pauses, stress peaks and vowel length side by side.",
-  "h1": "Pronunciation Checker",
-  "heroText": "Check how you actually say a sentence: type any English text, read it aloud, and the pronunciation checker returns your waveform beside the reference, with vowel length, pause placement and stress peaks in milliseconds. It runs entirely in your browser, so nothing you say or import is uploaded. Use this pronunciation checker free, with no sign-up.",
+  "title": "Pronunciation Checker & Practice — Check Any Sentence Free",
+  "description": "Free pronunciation practice and pronunciation checker in your browser. Read any sentence aloud, compare vowel length, pauses and stress, and repeat until it sounds right.",
+  "h1": "Pronunciation Checker for Daily Pronunciation Practice",
+  "heroText": "Turn pronunciation practice into measurable repetitions: type any English sentence, read it aloud, and this pronunciation checker places your waveform beside the reference, with vowel length, pause placement and stress peaks in milliseconds. It runs entirely in your browser, so nothing you say or import is uploaded. Use this pronunciation practice tool free, with no sign-up.",
   "ctas": [
     {
       "label": "Check my sentence now",
@@ -414,6 +414,10 @@
     {
       "question": "How is this different from the 8-item test?",
       "answer": "This page checks any sentence you bring, one at a time. The test page is a fixed set of eight minimal pairs and work sentences with a per-item report and Markdown export. Use the checker for your own material and the test to find what to work on."
+    },
+    {
+      "question": "How do I structure a 10-minute pronunciation practice session with this checker?",
+      "answer": "Pick one sentence you actually have to say this week and give it the whole ten minutes: paste it in, hear the model, record a first take, then use the vowel-length, pause and stress numbers to fix one thing and record a second take. Export the report as notes so your next session starts where this one ended, and only switch sentences once the numbers have moved."
     }
   ],
   "schema": {
@@ -503,6 +507,14 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "This page checks any sentence you bring, one at a time. The test page is a fixed set of eight minimal pairs and work sentences with a per-item report and Markdown export. Use the checker for your own material and the test to find what to work on."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I structure a 10-minute pronunciation practice session with this checker?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pick one sentence you actually have to say this week and give it the whole ten minutes: paste it in, hear the model, record a first take, then use the vowel-length, pause and stress numbers to fix one thing and record a second take. Export the report as notes so your next session starts where this one ended, and only switch sentences once the numbers have moved."
             }
           }
         ]
