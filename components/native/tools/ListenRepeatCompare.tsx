@@ -15,6 +15,7 @@ import {
 import { buildTargetPlan } from "@/lib/practice-items";
 import { formatMessage, type UiStrings } from "@/lib/ui-strings";
 import { BandSpectrumStrip, WaveformCompare } from "./shared";
+import { track } from "@/lib/shipsite-events";
 
 const MAX_BYTES = 25 * 1024 * 1024;
 const MIN_BYTES = 25 * 1024;
@@ -182,6 +183,7 @@ export default function ListenRepeatCompare({ strings: t }: { strings: UiStrings
       try {
         const result = analyseClip(source, plan.text);
         setOutcome(result);
+        if (result.ok) track("used_tool", { tool: "listen-repeat-compare" });
         setStatusLine(result.ok ? formatMessage(t.fileLoadedAutoCheck, {}) : result.message);
       } catch {
         setOutcome({ ok: false, reason: "corrupt", message: CORRUPT_AUDIO_MESSAGE });
@@ -603,6 +605,11 @@ export default function ListenRepeatCompare({ strings: t }: { strings: UiStrings
                 </button>
               </div>
               <p className="pc-key">{t.noOverallScore}</p>
+              {outcome.ok ? (
+                <p className="pc-hint pc-hint-quiet pc-feedback-invite">
+                  {t.feedbackInviteLead} <a href="/contact/">{t.feedbackInviteLink}</a>
+                </p>
+              ) : null}
             </div>
           ) : (
             <div className="pc-result pc-result-error">

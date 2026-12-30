@@ -202,6 +202,8 @@ const primary: Record<string, string> = {
   showSampleAgainLabel: "Show sample again",
   micStepsText: "Allow microphone access in your browser address bar, then press Record again. You can also choose an audio file.",
   errorRecordShort: "That recording was too short or silent to measure. Record at least 1 second at a normal volume.",
+  feedbackInviteLead: "This result came from a real run of the tool on this page. Did it help you?",
+  feedbackInviteLink: "Leave feedback",
 };
 
 export type UiStringKey = keyof typeof primary;

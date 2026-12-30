@@ -16,6 +16,7 @@ import {
   useVoiceRecorder,
   ProgressBar,
 } from "@/components/native/tools/shared";
+import { track } from "@/lib/shipsite-events";
 
 // The custom-take-checker engine, mounted on /pronunciation-checker/.
 // Contract hooks: #sentence, #audioFile, [data-tool-output] with data-state,
@@ -57,6 +58,8 @@ export type CheckerStrings = {
   selfCheckLabel: string;
   exportNotesButton: string;
   exportNotesHint: string;
+  feedbackInviteLead: string;
+  feedbackInviteLink: string;
   exportNotesFilename: string;
   perWordNotesLabel: string;
   stressedSentenceLabel: string;
@@ -140,7 +143,6 @@ function reasonMessage(outcome: { ok: false; reason: string; message: string }, 
       return outcome.message;
   }
 }
-
 export default function PronunciationChecker({ t }: { t: CheckerStrings }) {
   const [text, setText] = useState("");
   const [fileName, setFileName] = useState<string | null>(null);
@@ -218,6 +220,7 @@ export default function PronunciationChecker({ t }: { t: CheckerStrings }) {
       } else {
         setOutcome({ ...result, words: analyseWordNotes(text.trim()) });
         setSelfCheck(false);
+        track("used_tool", { tool: "pronunciation-checker" });
       }
       setStage(null);
       requestAnimationFrame(() => outputRef.current?.scrollIntoView({ block: "nearest" }));
@@ -418,6 +421,9 @@ export default function PronunciationChecker({ t }: { t: CheckerStrings }) {
               </label>
             </div>
             <p className="pc-hint pc-hint-quiet">{t.exportNotesHint}</p>
+            <p className="pc-hint pc-hint-quiet pc-feedback-invite">
+              {t.feedbackInviteLead} <a href="/contact/">{t.feedbackInviteLink}</a>
+            </p>
           </div>
         ) : null}
       </div>
