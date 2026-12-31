@@ -101,6 +101,28 @@
       "lastModified": "2026-12-31"
     },
     {
+      "path": "/methodology/",
+      "contentKey": "methodology",
+      "title": "Pronunciation Measurement Methodology — Local Acoustics",
+      "description": "How the browser estimates vowel length in milliseconds and pitch in hertz from your recording, how far those numbers can be trusted, and how to re-check one result yourself.",
+      "index": true,
+      "canonical": "/methodology/",
+      "navLabel": "Methodology",
+      "role": "guide",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": false,
+      "compositionIdOrTemplateFamily": "route:/methodology/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": ["ready"],
+      "requiredActions": ["navigate_context", "follow_contextual_cta"],
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-31"
+    },
+    {
       "path": "/contact/",
       "contentKey": "contact",
       "title": "Pronunciation Corrector Contact — Send a Message",
@@ -1890,7 +1912,11 @@
         {
           "label": "Pronunciation Test",
           "href": "/pronunciation-test/"
-        }
+        },
+      {
+        "label": "Measurement methodology",
+        "href": "/methodology/"
+      }
       ]
     },
     {

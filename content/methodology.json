@@ -1,0 +1,147 @@
+{
+  "title": "Pronunciation Measurement Methodology — Local Acoustics",
+  "description": "How the browser estimates vowel length in milliseconds and pitch in hertz from your recording, how far those numbers can be trusted, and how to re-check one result yourself.",
+  "h1": "Methodology: How Local Measurements Work",
+  "heroText": "Every figure the tool shows is calculated from your own audio inside this browser tab. This guide explains the method in plain words, what it can and cannot tell you about phoneme accuracy, and how to re-check one result yourself.\n\nOpen the free tool on the [home page](/) when you are ready to record, or read the [pronunciation checker](/pronunciation-checker/) and [pronunciation test](/pronunciation-test/) guides for practice sequences.",
+  "ctas": [
+    {
+      "label": "Open the free tool",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Read the checker guide",
+      "href": "/pronunciation-checker/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-we-measure",
+      "title": "What the tool measures, and how",
+      "body": "When you select a recording, the browser decodes it locally and slices the sound into 25 ms frames that advance every 12.5 ms. This pronunciation measurement methodology is deliberately simple enough to describe on one page. A frame counts as voiced only when the waveform repeats clearly under autocorrelation, above a 0.55 threshold at a lag that corresponds to 70 Hz to 400 Hz, and the pitch reported is the average of those voiced frames in hertz. Quiet frames below the energy gate are skipped, so a pause does not drag the average down.\n\nVowel length comes from the loudness envelope rather than from a dictionary target. The tool counts syllable peaks in 20 ms windows, measures the speech time in the active frames, divides it across the peaks with a 0.52 vowel factor, and clamps the result between 70 ms and 420 ms. That gives an estimated vowel duration in milliseconds for your take: a figure you can compare with a second recording of the same words, not a phonetic transcription.",
+      "table": {
+        "columns": [
+          "Reported figure",
+          "How it is derived",
+          "How to read it"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Mean pitch (Hz)",
+              "Average of autocorrelated voiced frames, searching 70–400 Hz",
+              "A 0 Hz reading means no voiced frames were found; record closer to the microphone"
+            ]
+          },
+          {
+            "cells": [
+              "Estimated vowel duration (ms)",
+              "Speech time divided across syllable peaks with a 0.52 vowel factor, clamped to 70–420 ms",
+              "Compare two takes of ship/sheep or bit/beat; the longer bar is the longer vowel"
+            ]
+          },
+          {
+            "cells": [
+              "Syllable peaks",
+              "Loudness peaks above 32% of the loudest 20 ms window",
+              "A rough count of prominent units in the recording"
+            ]
+          },
+          {
+            "cells": [
+              "Voiced and noise ratios",
+              "Share of frames that passed the pitch test or read as noise",
+              "A high noise share points to the room, not to a pronunciation problem"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "what-we-do-not-measure",
+      "title": "What the numbers cannot tell you",
+      "body": "There is no cloud recognition behind this page. No phoneme recogniser listens to your file, so the tool cannot say whether you produced the vowel of ship or the vowel of sheep; it can only show that one vowel is longer than the other. That is why the pronunciation measurement methodology here reports duration and pitch instead of an accuracy percentage. It does not grade intonation, linking or consonant voicing, and it does not know which accent you are aiming at.",
+      "items": [
+        {
+          "title": "No phoneme accuracy claim",
+          "body": "Duration and pitch describe sound, not whether one specific IPA symbol was pronounced. Two speakers can match on both figures and still differ in consonants."
+        },
+        {
+          "title": "No cloud recognition",
+          "body": "Your audio is decoded and analysed in the browser tab. Nothing is uploaded to a speech service."
+        },
+        {
+          "title": "No saved recordings",
+          "body": "A take lives in memory while the tab stays open and is released when you load a new file or close the page."
+        },
+        {
+          "title": "No arbitrary scores",
+          "body": "The tool shows the measurements above and never invents a 0–100 grade or a band label."
+        }
+      ]
+    },
+    {
+      "id": "recheck-walkthrough",
+      "title": "Re-check one result yourself",
+      "steps": [
+        {
+          "title": "Record one minimal pair",
+          "body": "Open the [home tool](/) and choose a pair such as ship/sheep or bit/beat. Record the pair once in a quiet room, save the audio as a file and select it with Choose file. Keep the words and your distance from the microphone the same as the take you will compare against."
+        },
+        {
+          "title": "Read the reported numbers",
+          "body": "Note the mean pitch in hertz, the estimated vowel duration in milliseconds and the syllable peaks in the result. Write all three down before you change anything."
+        },
+        {
+          "title": "Compare with a second take",
+          "body": "Record the same pair again, lengthening the vowel that should be longer (sheep, beat). Load the second file and compare the two vowel duration bars and the pitch figures side by side. For a work phrase such as “Could you send me the report”, compare total duration and voiced ratio to see where a pause moved."
+        },
+        {
+          "title": "Export your practice notes",
+          "body": "Use Export practice notes to save a table of both measurements as a text file for your lesson notes, so a teacher can check the pronunciation measurement methodology against their own ear."
+        }
+      ]
+    },
+    {
+      "id": "recording-checks",
+      "title": "Checks before you trust a number",
+      "body": "The analysis accepts files between 25 KiB and 25 MiB that run for less than 60 seconds. A clip under about 0.45 s is refused as too short, and recordings that are almost silent or mostly noise are refused rather than scored. Supported formats follow your browser: WAV, MP3, M4A, WebM and other audio it can decode. Each of these checks protects the figures below it.",
+      "items": [
+        {
+          "title": "Length",
+          "body": "Keep one take under 60 seconds; a single phrase or short sentence is easier to compare."
+        },
+        {
+          "title": "Quiet room",
+          "body": "Background noise raises the noise ratio and hides voiced frames, which shows up as 0 Hz."
+        },
+        {
+          "title": "Same setup twice",
+          "body": "Same file type, same microphone distance and the same paired words make a second take comparable."
+        },
+        {
+          "title": "Read the refusal reason",
+          "body": "When a file is rejected, the message names the reason: too short, too long, silence, noise or corrupt audio."
+        }
+      ]
+    },
+    {
+      "id": "sources-and-licences",
+      "title": "Where the method comes from",
+      "body": "Everything described here is the site's own open browser code: a frame-by-frame autocorrelation pitch estimate and a loudness-envelope duration estimate, both computed from your file with the Web Audio API. No third-party speech model, no uploaded file and no external pronunciation service is involved, which is a core part of this pronunciation measurement methodology. The reference clips bundled with the tool are human recordings chosen for clarity. You can see the same method at work in the [pronunciation checker](/pronunciation-checker/) guide and with the eight prompts of the [pronunciation test](/pronunciation-test/)."
+    },
+    {
+      "id": "put-it-to-work",
+      "title": "Put the method to work",
+      "body": "Open the [free tool on the home page](/) to record your own minimal pair and read the figures for both takes. When a number looks wrong, follow the checks above before changing how you speak."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Methodology: How Local Measurements Work",
+    "about": "pronunciation measurement methodology",
+    "description": "How the browser estimates vowel length in milliseconds and pitch in hertz from your recording, how far those numbers can be trusted, and how to re-check one result yourself."
+  }
+}
