@@ -1,16 +1,16 @@
 {
-  "title": "Pronunciation Corrector — Free Listen, Repeat, Compare Drill",
-  "description": "A free pronunciation corrector that runs in your browser: play a reference clip, record yourself, and compare waveforms, vowel length, pauses and stress. Nothing is uploaded.",
+  "title": "Pronunciation Corrector for Recorded English Speech",
+  "description": "Use a free pronunciation corrector with your audio file. Compare a word pair or sentence with a model, review clip measurements and download practice notes.",
   "h1": "Pronunciation Corrector",
-  "heroText": "Pick a word, a minimal pair or a work sentence. Pronunciation Corrector plays a reference clip, records your attempt on your own device, and shows both side by side with real readings: vowel length in milliseconds, pause placement and stressed-syllable peaks. It is free, there is no sign-up, and your audio never leaves your browser. Prefer to check a single word or an imported file instead? The [pronunciation checker](/pronunciation-checker/) takes those.",
+  "heroText": "Choose a target and import one recording from your device. Listen to the model, compare the readings and save a text note. Make recordings in your own recorder app.",
   "ctas": [
     {
-      "label": "Start with ship vs sheep",
+      "label": "Read the single-sentence guide",
       "href": "/pronunciation-checker/",
       "primary": true
     },
     {
-      "label": "Take the 8-item test",
+      "label": "See eight practice prompts",
       "href": "/pronunciation-test/",
       "primary": false
     }
@@ -18,127 +18,65 @@
   "sections": [
     {
       "id": "how-it-works",
-      "title": "How the drill works",
-      "body": "One practice round in the pronunciation corrector has five steps. The whole round runs in your browser, so you can repeat it as many times as you want and stop whenever the pair sounds right.",
-      "steps": [
-        {
-          "title": "Pick what to practice",
-          "body": "Choose a single word, a minimal pair such as ship and sheep, or a work sentence. Each item ships with its IPA transcription and stress marks, so you know the target before you speak."
-        },
-        {
-          "title": "Listen to the reference",
-          "body": "Play the reference clip as many times as you need. Every bundled item has a licensed human recording; where none is bundled, the drill falls back to your device's built-in browser voice. Both are clearly labelled so you always know which one you heard."
-        },
-        {
-          "title": "Record your attempt",
-          "body": "Press record, say the word or sentence, and press stop. The drill listens only while you hold it: the recording stays on your device and nothing is uploaded anywhere."
-        },
-        {
-          "title": "Compare side by side",
-          "body": "Your attempt and the reference appear as two waveforms one above the other, with the stressed syllable marked on each and the measured vowel window shown in milliseconds. You can replay either one, or both in turn."
-        },
-        {
-          "title": "Retry the one sound that was off",
-          "body": "If one vowel or one pause was off, you do not have to redo the whole item. Retry just that sound, then record a second take and compare it against your first to hear the change."
-        }
-      ]
+      "title": "Start with a recording you can recognise",
+      "body": "Choose the words you want to practise in the pronunciation corrector. If you are trying it for the first time, leave the target on ship / sheep and use the sample to see how a result looks. For your own voice, make a short recording in the recorder app on your phone or computer. Keep that file somewhere you can find it again. The file chooser here takes an existing recording.\n\nSay both words once, with a little space between them. Use Choose file to open your recording. Wait for the result, then check the target line and file name. Use Hear model for a synthetic example and play your original file in your recorder. Listen first for the sound in the middle of each word.\n\nSave your practice notes before changing the target. If you are working on a request for a meeting, the pronunciation checker guide walks you through a sentence in detail."
     },
     {
       "id": "what-we-measure",
-      "title": "What the readings mean",
-      "body": "Every number on the pronunciation corrector's result screen comes from measuring your actual audio against the reference clip, in your browser. Here is exactly what each reading is and how to use it.",
-      "items": [
-        {
-          "title": "Vowel length in milliseconds",
-          "body": "For controlled pairs the difference between ship and sheep is mostly how long the vowel is held. The drill measures your vowel window and the reference's, and shows both in ms. If your ship vowel runs as long as your sheep vowel, that number is the first thing to close."
-        },
-        {
-          "title": "Pause placement",
-          "body": "For sentences, the drill marks where you stopped speaking: between phrases, inside a phrase, or not at all. Placing pauses where the reference places them is often what makes a sentence sound fluent rather than rushed."
-        },
-        {
-          "title": "Stressed syllable peaks",
-          "body": "The stressed syllable of each word is marked on both waveforms. Compare where your peak lands against the reference: stress on the wrong syllable, more than a muddled vowel, is what makes a familiar word hard to recognise."
-        },
-        {
-          "title": "The waveform itself",
-          "body": "You see your own live waveform while recording and both finished waveforms afterwards. Two shapes that look alike, played side by side, usually sound alike: your ear is part of the measurement, and the reading only backs it up."
-        },
-        {
-          "title": "No invented score",
-          "body": "There is no percentage and no star rating. A score would have to guess what you meant to say; a millisecond reading does not guess. You judge whether the difference is close enough, and the readings tell you which lever to move next."
-        }
-      ]
+      "title": "What the readings can tell you",
+      "body": "The pronunciation corrector gives you one estimated vowel duration for the clip. Look at the time range shown beside the sound display and replay that part of the original recording. Which sound do you hear there? With several words in the file you may have been thinking of a different vowel entirely.\n\nThe peak count gives you a rough idea of the pulses in the recording. Tap along as you listen and compare the rhythm of two attempts at the same phrase. A peak alone cannot tell you which syllable should carry the stress. Mean pitch summarises part of the sound in hertz. A question can rise at the end and still have much the same average pitch as a flat reading.\n\nCheck signal level if the voice sounds unusually quiet. An input label such as steady describes the signal. A clear recording can still contain a word your listener misunderstands."
     },
     {
       "id": "worked-example",
-      "title": "A worked example: ship vs sheep",
-      "body": "Here is what a round on this minimal pair looks like when you run it in the pronunciation corrector, with sample numbers, so you know what to expect before your first attempt.",
-      "steps": [
-        {
-          "title": "Read the target",
-          "body": "ship /ʃɪp/, sheep /ʃiːp/. The spelling rhyme is misleading: the only reliable difference is the vowel, held roughly twice as long in sheep. The IPA and stress marks on each item are there so you check the target, not the spelling."
-        },
-        {
-          "title": "Record take one",
-          "body": "Say ship, then sheep, and stop. In the sample round below, the reference holds sheep's vowel for 210 ms and the attempt holds it for 150 ms: the pair came out sounding nearly identical, which is exactly the complaint most learners arrive with."
-        },
-        {
-          "title": "Retry the vowel only",
-          "body": "The retry keeps everything else and re-records just the vowel. Hold it noticeably longer than feels natural; the number updates as soon as the new take lands."
-        },
-        {
-          "title": "Confirm with a second take",
-          "body": "Record the whole pair again. When the vowel window reads within roughly 30–40 ms of the reference and the two waveforms differ in length, play the first take and the second back to back. That before-and-after is the habit the whole site is built around. When you want the same comparison on any word outside the library, take it to the [pronunciation checker](/pronunciation-checker/)."
-        }
-      ]
+      "title": "What changes between the sample and your file",
+      "body": "In the pronunciation corrector we chose ship / sheep and ran the built-in sample. Its downloaded note identified a synthesised example and showed an estimate of 127 ms, two peaks and 280 Hz. We then opened a fresh page and chose a separate WAV of a computer voice saying “Ship. Sheep.” That note showed 192 ms, two peaks and 159 Hz.\n\nThe two voices, pacing and recording methods all differed. Those figures tell us that the tool responded to the new sound. They cannot tell us which voice made the better contrast. The note calls any file you supply your own recording, even when it contains a computer voice. Add a line about where it came from if you plan to share the results.\n\nFor your turn, ask someone to read one of the two words without showing you which. Write down the one you heard. Then swap roles and see whether you can make the distinction clear in both directions."
     },
     {
       "id": "practice-library",
-      "title": "What you can practice today",
-      "body": "The pronunciation corrector opens with a short library chosen for the pairs adult learners most often mix up, plus the work sentences where they matter most. Each item is a listening target and a speaking target in one: you hear the reference clip, say it, and read the difference. The library grows with the site rather than padding itself out.",
+      "title": "Which target to choose",
+      "body": "The pronunciation corrector has four ready-made word pairs. Ship / sheep and bit / beat let you practise a similar contrast with different consonants. Live / leave puts the vowel before a voiced ending. Full / fool shifts attention to a different pair of vowels. Read each pair in the order shown so your notes will make sense when you return to them.\n\nThere are also two complete requests. Choose “Could you confirm the schedule?” to rehearse checking a plan or “Could you send me the agenda?” to ask someone for a document. To use another line, pick Custom take and enter the words before selecting the file. Keep the line short enough to remember after one listen.\n\nIf you would like to work through the menu in order, open the eight-prompt guide. Its final two exercises show how to add your own sentences to a practice round.",
       "table": {
-        "caption": "Starter items with IPA and stress",
+        "caption": "Four preset contrasts",
         "columns": [
-          "Item",
-          "Type",
-          "IPA",
-          "What the drill watches"
+          "Pair",
+          "First word",
+          "Second word",
+          "Listening question"
         ],
         "rows": [
           {
             "cells": [
               "ship / sheep",
-              "Minimal pair",
-              "/ʃɪp/ · /ʃiːp/",
-              "Vowel length in ms"
+              "ship",
+              "sheep",
+              "Can I hear both endings?"
             ],
             "status": "working"
           },
           {
             "cells": [
               "bit / beat",
-              "Minimal pair",
-              "/bɪt/ · /biːt/",
-              "Vowel length in ms"
+              "bit",
+              "beat",
+              "Does the vowel change at normal speed?"
             ],
             "status": "working"
           },
           {
             "cells": [
-              "colleague",
-              "Work word",
-              "/ˈkɒliːɡ/",
-              "Stressed-syllable peak"
+              "live / leave",
+              "live",
+              "leave",
+              "Do both words end in a clear v?"
             ],
             "status": "working"
           },
           {
             "cells": [
-              "\"Could you confirm the schedule?\"",
-              "Work sentence",
-              "—",
-              "Pause placement"
+              "full / fool",
+              "full",
+              "fool",
+              "Can my listener identify the first word?"
             ],
             "status": "working"
           }
@@ -147,138 +85,131 @@
     },
     {
       "id": "second-take",
-      "title": "Compare a second take",
-      "body": "The point of a pronunciation corrector round is change you can hear, so every item keeps your previous attempt until you start a new item. Record a second take and the screen holds both: play take one, play take two, and decide whether the vowel got longer, the pause landed in the right place, the stress moved to the right syllable. If it did not, the readings say which lever to move next, and the retry records only the sound that was off. Working this way turns a vague 'that still sounds wrong' into one concrete question with a number beside it, which is the whole trick a pronunciation corrector has to offer.",
+      "title": "Compare two versions of one request",
+      "body": "Record the schedule question at a natural pace. Run it through the pronunciation corrector and download the note. For a second version, imagine a colleague missed the word confirm. Give that word a little more room and keep the rest of the question as close as you can to the original. Use a fresh file name.\n\nWe tried changing the pace of a synthetic reading of this question. The estimated duration moved from 163 ms to 178 ms. The peak count rose from four to five, while the signal level held at -21.4 dB RMS. The script was identical. If you notice a similar change, listen for where you gave the phrase more time.\n\nYou might prefer your first version. Keep both until you have heard them in the setting that matters to you, such as through the small speaker you use for calls.",
       "table": {
-        "columns": ["What you compare", "The number to read", "If it moved the wrong way"],
+        "columns": [
+          "Focus",
+          "Keep constant",
+          "Listen for"
+        ],
         "rows": [
-          { "cells": ["Vowel length", "The vowel-window gap in ms", "Slow the vowel and hold it before release"] },
-          { "cells": ["Pause placement", "The pause positions in ms", "Breathe where the reference pauses"] },
-          { "cells": ["Stress", "The stressed-syllable peak", "Re-record aiming at the marked syllable"] }
-        ]
+          {
+            "cells": [
+              "Emphasis",
+              "Words and recording distance",
+              "Which word stands out?"
+            ]
+          },
+          {
+            "cells": [
+              "Pace",
+              "Question and speaker",
+              "Is the request still connected?"
+            ]
+          },
+          {
+            "cells": [
+              "Ending",
+              "Device and target",
+              "Is the last word complete?"
+            ]
+          }
+        ],
+        "caption": "A comparison to do by ear"
       }
     },
     {
       "id": "self-check",
-      "title": "Self-check prompts, not verdicts",
-      "body": "After each attempt the pronunciation corrector asks short questions you answer yourself: did the pair sound different this time, did the sentence pause where the reference paused, did you hold the long vowel. Ticking them is part of the record, because training your ear is half the job — most learners who cannot say a pair correctly also cannot yet hear the difference. The export carries your answers next to the readings, so a note from last week shows what you actually heard then, not what you remember hearing — which is what makes practice notes worth keeping from any pronunciation corrector. Nothing is auto-graded; the prompts exist to make you listen, and only you can close that loop — a pronunciation corrector cannot listen for you.",
-      "items": [
-        { "title": "Did the pair sound different this time?", "body": "The first question after any retry. If the two takes still sound identical, the change you aimed at has not landed yet." },
-        { "title": "Did the sentence pause where the reference paused?", "body": "Compare the pause marks on both waveforms before you read anything else." },
-        { "title": "Did you hold the long vowel?", "body": "Read the vowel-window gap in ms — the number, not the impression." },
-        { "title": "The export carries your answers", "body": "A note from last week shows what you actually heard then, not what you remember hearing — which is what makes practice notes worth keeping." }
-      ]
+      "title": "Give yourself a question to answer",
+      "body": "Before marking the self-check in the pronunciation corrector, decide what you want to hear. For ship and sheep, can you hear a change in the vowel if you ignore the space between the words? For full and fool, does the final l come through in both? For a question, can you repeat the last word after a single play?\n\nMake a note of the answer even if it is uncertain. “I heard the two words clearly together but guessed when I heard one alone” gives you an exercise for tomorrow. You could ask a friend to play the words in a different order or put one of them into a short sentence.\n\nThe self-check button marks that you listened and compared. You can inspect that line in the download. It does not add points or change the measurements."
     },
     {
       "id": "export-notes",
-      "title": "Export your practice notes",
-      "body": "Any round can be exported as a Markdown practice note: the item, its IPA, the measured vowel windows and pause positions from each take, your self-check ticks and the date. Save the file wherever you keep notes, paste it into a class forum, or bring it to a tutor so the lesson starts from measurements instead of from memory. The export is a plain text file the pronunciation corrector generates in your browser from data that was never uploaded, so there is no account to sign into to get it, and no history on our side to export from. If you do not export a round, it is gone when you close the page."
+      "title": "Keep the right note with each file",
+      "body": "Use Download practice notes in the pronunciation corrector while the matching result is on screen. Open the Markdown file in a text editor. Near the top you will find the target, the suggested sounds and the file name. Below those lines are the measurements and practice suggestions. The download contains text. Keep the original sound file separately for replay.\n\nGive each note the same base name as the audio. For instance, keep agenda-morning.md beside agenda-morning.wav. The site suggests the same download name again next time. Renaming each file as soon as you save it keeps the next result from becoming a mystery.\n\nAdd a brief observation in your own words. If the suggestion mentions holding a vowel longer, try the change once and judge it by ear. The suggested exercise cannot know which word your partner found difficult."
     },
     {
       "id": "ear-training",
-      "title": "Train the ear before the mouth",
-      "body": "If you cannot hear the difference between the two words of a pair yet, start with the pronunciation corrector's listening half. Play the reference clip for ship, then for sheep, three times each, and pay attention to length rather than to the consonants around the vowel. Then play one of them with your eyes on the waveforms and guess which one it was before the label appears. Learners who do five minutes of this before recording consistently produce better first takes, because the target is no longer an abstract description but a sound they recognise. The same trick works for stress: listen to a work sentence once for the words and once only for which syllable peaks, and the peak marks on your own waveform will start to make sense immediately.",
-      "steps": [
-        { "title": "Play the reference for ship, then sheep", "body": "Three times each, listening for length rather than the consonants around the vowel." },
-        { "title": "Play one clip blind", "body": "Eyes on the waveforms, guess which word it is before the label appears." },
-        { "title": "Repeat for a work sentence", "body": "Listen once for the words, once only for which syllable peaks, then read the peak marks on your own waveform." }
-      ]
+      "title": "Make a listening game out of one pair",
+      "body": "Start away from the screen. Write bit and beat on two cards. Ask a friend to draw one, read it and set it back without showing you. Point to the word you heard. Let them put the card back between turns so the next answer could be the same. Swap places after a few rounds.\n\nNow use the pronunciation corrector with a recording of yourself saying the pair in the menu order. Compare the recording with the distinguishing sound you heard from your friend. If you always needed a second listen to bit, try it in “a bit of help” and then on its own. A familiar phrase can make the movement easier to remember.\n\nFor solo practice, record the words separately and shuffle the files in a player. Hide the titles. Write down what you hear before revealing the file names."
     },
     {
       "id": "routine",
-      "title": "A ten-minute daily round",
-      "body": "Short and regular beats long and rare, especially for pronunciation. A workable ten minutes with the pronunciation corrector is tabled below. Keep the same pair for a whole week before moving on; the reading you want to beat is your own from Monday, not the reference's. A pronunciation corrector shows you today's number; the streak is yours to keep. Once a pair has held its gap for a week, run it through the 8-item [pronunciation test](/pronunciation-test/) alongside fresh material, so the report tells you whether the fix survived contact with other words.",
+      "title": "A ten-minute plan for a busy morning",
+      "body": "Pick a word you will actually use today. If you often say “I live near the station,” spend the first part of your session on live / leave. Use the pronunciation corrector to keep a record of one careful reading. Then move into the sentence and speak at the pace you use with other people.\n\nSet a timer outside the page. Spend more of the session listening than reading numbers. If you have time for only one repetition, change something you can describe in a few words. “Finish the v” is easier to remember on the way to work than a set of figures copied from a screen.\n\nWhen you finish, say the sentence once without looking at your notes. Keep a reminder of the one adjustment that made it easier to say.",
       "table": {
-        "columns": ["Minute", "What you do", "What you keep"],
+        "columns": [
+          "Minute",
+          "Activity",
+          "Keep"
+        ],
         "rows": [
-          { "cells": ["0–2", "Play reference and your take for one pair", "The vowel-window gap, take vs reference"] },
-          { "cells": ["2–5", "Record two retries, self-check each", "Ticks plus the pause and stress readings"] },
-          { "cells": ["5–7", "Two minutes of blind listening", "Which pairs you can now tell apart"] },
-          { "cells": ["7–10", "Export the round, repeat the strongest pair once more", "A Markdown practice note dated today"] }
-        ]
+          {
+            "cells": [
+              "0 to 2",
+              "Hear the model and read the pair",
+              "A target to practise"
+            ]
+          },
+          {
+            "cells": [
+              "2 to 5",
+              "Record and import one pair",
+              "One note and its audio"
+            ]
+          },
+          {
+            "cells": [
+              "5 to 7",
+              "Try the word in a sentence",
+              "A natural reading"
+            ]
+          },
+          {
+            "cells": [
+              "7 to 10",
+              "Listen and repeat without the script",
+              "One reminder for next time"
+            ]
+          }
+        ],
+        "caption": "A suggested morning schedule"
       }
     },
     {
       "id": "troubleshooting",
-      "title": "Troubleshooting a round",
-      "body": "Most problems a pronunciation corrector round can hit have one of these causes, and each one is reported on screen in plain words rather than silently producing a bad reading.",
-      "items": [
-        {
-          "title": "Clip rejected: too short",
-          "body": "The drill needs at least 0.45 seconds of speech. One word is enough, but press record, pause a beat, say the word, pause again, then stop."
-        },
-        {
-          "title": "Clip rejected: silent or too noisy",
-          "body": "Nothing above the noise floor was detected, or the background swamped the speech. Move closer to the microphone, turn off fans or music, and check that the correct input device is selected in your browser's site settings."
-        },
-        {
-          "title": "No microphone permission",
-          "body": "The browser asks for microphone access the first time you record. If you declined, open the padlock icon in the address bar, allow the microphone, and reload the page. Nothing is recorded before you allow it."
-        },
-        {
-          "title": "File import fails",
-          "body": "Only intact WAV and MP3 files import; a corrupt or zero-byte file is refused with the reason. Export the file again from its original app if the import keeps failing."
-        },
-        {
-          "title": "Readings look implausible",
-          "body": "A vowel window far outside any normal range usually means the clip caught the wrong part of the audio, for example the pause before the word. Re-record cleanly and compare; if a reading still looks wrong, report it through the [contact page](/contact/) with the item and what you expected."
-        }
-      ]
+      "title": "What to do when an import fails",
+      "body": "The pronunciation corrector accepts files between 25 KiB and 25 MiB by size. The chooser lists WAV, MP3, M4A and WebM. Your browser also needs to decode the recording. If a short compressed clip is too small, try an ordinary WAV recording of the full pair. If the recording is too large, save a copy containing only the line you need.\n\nAfter a file is rejected, the previous note is unavailable for download. Choose the correct target and import a valid file to get a fresh result. Discard any result you cannot match to the sound you intended to check. If you tried the sample while working on your own clip, select Undo sample result. Check the Take line in the restored note against your original filename.\n\nIf a file opens but you hear nothing in your recorder, check the input device and make a new recording before changing your speech."
     },
     {
       "id": "who-it-is-for",
-      "title": "Who this is for",
-      "body": "The pronunciation corrector is built for adults improving their English on their own: before a meeting where one word keeps tripping you, before an interview, or between conversations when there is nobody nearby to ask 'was that right?'. You do not need to know IPA to start, because every item explains its own target in one line, and you do not need to install anything. Use of the site itself is governed by the plain-language [terms](/terms/), and everything about your audio is covered in one place on the [privacy](/privacy/) page."
+      "title": "Rehearse with someone who knows the situation",
+      "body": "Bring the pronunciation corrector notes to a conversation lesson along with one recording. Ask your teacher to listen before looking at the target. Have them write down the phrase they heard and put a mark where they needed a second listen. Compare that mark with the part you found difficult to say.\n\nFor work practice, ask a colleague to reply to your recorded request. If you asked for the agenda and they told you when the meeting starts, try again with a clearer ending. Sometimes changing the wording helps more than extending a vowel. Keep the version that gets the response you need."
     },
     {
       "id": "limitations",
-      "title": "What this tool cannot tell you",
-      "body": "Honest limits, stated plainly, because you will make better practice decisions knowing them. A pronunciation corrector that hides its limits would waste your practice time.",
-      "items": [
-        {
-          "title": "It does not judge phonemes",
-          "body": "The drill measures length, pauses and stress peaks. It cannot tell you that your /θ/ was truly a /θ/: judging a consonant's identity needs speech recognition, and this pronunciation corrector deliberately sends nothing anywhere. Generic rhythm or volume is never reported as phoneme accuracy."
-        },
-        {
-          "title": "Short or noisy clips are rejected",
-          "body": "A recording under 0.45 seconds, silence, background noise, or a corrupt or unreadable file is refused with a plain reason, and no reading is invented to fill the gap. A pronunciation corrector that invented one would be worse than no reading at all. The troubleshooting section above covers each case."
-        },
-        {
-          "title": "The browser voice is a fallback",
-          "body": "Where no human reference clip is bundled, the reference is your device's built-in speech voice. It is natural enough to imitate for length and stress, but it is a machine voice, and it is labelled as such wherever it is used."
-        },
-        {
-          "title": "Accents and one measurement",
-          "body": "Readings are against the bundled reference for each item, which is one accent. A different but fully understood accent can produce different ms values without being wrong; use the numbers to close a gap you can hear, not to chase an exact figure."
-        }
-      ]
+      "title": "Know the limits of a comparison",
+      "body": "The pronunciation corrector uses the words you select as a target. You can import the same recording under different targets and see the same measurements. A sentence printed above the result cannot confirm that you said those exact words. Listen to your recording for extra words, missed endings or an accidental substitution.\n\nThe model voice and suggested sound symbols are aids for practice. With a new name or a word that changes meaning, ask a speaker familiar with the context to say it for you. Different speakers can produce a clear message with quite different rhythms and pitches.\n\nUse the figures to describe what happened in one recording. They provide no overall fluency grade, accent ranking or prediction of how a particular listener will respond."
     },
     {
       "id": "start",
-      "title": "Start with one pair",
-      "body": "The fastest way to see whether this pronunciation corrector works for you is one round on the pair you most often mix up. The tool is on this page, it is free, and no account is involved. If you would rather check a specific word first, open the [pronunciation checker](/pronunciation-checker/), or run the [pronunciation test](/pronunciation-test/) when you want a report across eight items. If a reading looks wrong or a feature you need is missing, the [contact page](/contact/) takes a short message and every report is read."
+      "title": "Choose your next exercise",
+      "body": "If you have a recording ready, return to the pronunciation corrector at the top of this page and select its target. If you are still choosing a phrase, start with the request for an agenda. Record it as if you were leaving a short voice message. Play it once with the screen turned away. What would you send in reply?\n\nSave the file and the matching note together. Tomorrow, try the same line with a real listener. Ask them which word made the request clear, then carry that observation into your next conversation."
     }
   ],
   "faq": [
     {
-      "question": "Is Pronunciation Corrector really free?",
-      "answer": "Yes. Every drill, check and test on the site runs free in your browser with no sign-up, no trial period and no payment step. There is no paid tier and nothing is metered, so a practice round costs the same as the one before it: nothing."
+      "question": "Can I record on this page?",
+      "answer": "Use your own recorder app, then select the file here. Keep the original audio so you can listen again after closing the tab."
     },
     {
-      "question": "What happens to my recordings?",
-      "answer": "They stay on your device. The drill records through your browser, measures locally, and uploads nothing, so there is no server copy to delete. Closing the page discards the round unless you exported a practice note first. File imports work the same way: your WAV or MP3 is read locally."
+      "question": "What should I bring to a lesson?",
+      "answer": "Bring a short recording, the matching text note and one question for your teacher about a sound you found hard to hear."
     },
     {
-      "question": "Can it tell me if I pronounced a word correctly?",
-      "answer": "It will not hand you a correct/incorrect verdict, because that requires cloud speech recognition and this site does none. Instead it gives you measurable facts — vowel length in milliseconds, pause placement, stressed-syllable peaks — against a reference clip, so you can hear and see the gap and decide when it is closed."
-    },
-    {
-      "question": "Which accent does the reference use?",
-      "answer": "Each bundled item has one licensed human reference clip, and its accent is what the measurements are taken against. Where no human clip exists, the fallback is your device's browser voice, labelled as such. Values are for closing a gap you can hear, not for matching an exact millisecond figure across accents."
-    },
-    {
-      "question": "Do I need to install anything?",
-      "answer": "No. The drill, the checker and the test are web pages: open one, allow the microphone when you press record, and practice. Nothing is installed, no account is created, and the microphone is released the moment you press stop. Keyboard controls cover every action if you prefer not to use the mouse."
+      "question": "Do I need to match the model pitch?",
+      "answer": "No. Choose a comfortable speaking voice. Ask someone to tell you which word they heard before you show them the answer."
     }
   ],
   "schema": {

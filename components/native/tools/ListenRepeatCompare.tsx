@@ -1,5 +1,7 @@
 "use client";
 
+import styles from "./ListenRepeatCompare.module.css";
+
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   analyseClip,
@@ -70,7 +72,7 @@ function msBar(value: number, max: number): { width: string } {
   return { width: `${pct}%` };
 }
 
-function notesMarkdown(target: string, ipa: string, outcome: CheckOutcome, fileName: string, selfCheck: boolean, isSample: boolean): string {
+function notesMarkdown(target: string, ipa: string, outcome: CheckOutcome, fileName: string, selfCheck: boolean, isSample: boolean, trimNote: string): string {
   const lines: string[] = [
     "# Pronunciation practice notes",
     "",
@@ -78,6 +80,7 @@ function notesMarkdown(target: string, ipa: string, outcome: CheckOutcome, fileN
     `- Target sounds (IPA): ${ipa}`,
     `- Take: ${fileName || "sample take"}`,
     isSample ? "- Source: bundled sample take (synthesised on this page)" : "- Source: your own recording",
+    ...(trimNote ? [`- Analysis window: ${trimNote}`] : []),
     "",
   ];
   if (outcome.ok) {
@@ -124,7 +127,8 @@ export default function ListenRepeatCompare({ strings: t }: { strings: UiStrings
   const [modelPlaying, setModelPlaying] = useState(false);
   const [chipPlaying, setChipPlaying] = useState<number | null>(null);
   const [dragOver, setDragOver] = useState(false);
-  const fileInputRef = useRef<HTMLInputElement>(null);
+  const inputRevision = useRef(0);
+  const restoreBeforeSample = useRef<(() => void) | null>(null);
   const modelAudioRef = useRef<HTMLAudioElement | null>(null);
   const chipAudioRef = useRef<HTMLAudioElement | null>(null);
   const outputRef = useRef<HTMLDivElement>(null);
@@ -198,6 +202,15 @@ export default function ListenRepeatCompare({ strings: t }: { strings: UiStrings
 
   const loadFile = useCallback(
     async (file: File) => {
+      const revision = ++inputRevision.current;
+      restoreBeforeSample.current = null;
+      // Invalidate the previous take before either size check can return.
+      setClip(null);
+      setTakeBlob(null);
+      setFileName("");
+      setTrimNote("");
+      setStatusLine("");
+      setWorking(false);
       setErrorLine("");
       setOutcome(null);
       setSelfCheck(false);
@@ -207,7 +220,7 @@ export default function ListenRepeatCompare({ strings: t }: { strings: UiStrings
         return;
       }
       if (file.size < MIN_BYTES) {
-        setOutcome({ ok: false, reason: "corrupt", message: CORRUPT_AUDIO_MESSAGE });
+        setErrorLine(t.errorFileTooSmall);
         setStatusLine("");
         return;
       }
@@ -216,6 +229,8 @@ export default function ListenRepeatCompare({ strings: t }: { strings: UiStrings
       setWorking(true);
       try {
         const full = await decodeAudioFile(file);
+        if (revision !== inputRevision.current) return;
+        if (full.headerOnly || full.samples.length === 0) throw new Error("No recorded samples");
         // A take longer than 60 s is still usable: analyse its first 60 s and
         // say so, instead of refusing the file (timing notes stay accurate).
         let decoded = full;
@@ -239,6 +254,7 @@ export default function ListenRepeatCompare({ strings: t }: { strings: UiStrings
         setWorking(false);
         await runCheck(decoded, file, file.name);
       } catch {
+        if (revision !== inputRevision.current) return;
         setWorking(false);
         setClip(null);
         setTakeBlob(null);
@@ -249,34 +265,45 @@ export default function ListenRepeatCompare({ strings: t }: { strings: UiStrings
     [runCheck, t],
   );
 
-  const trySample = useCallback(() => {
-    // A synthesised sample take, produced on this page, so a visitor can see a
-    // real result before recording. Undo clears it without touching their work.
+  const trySample = () => {
+    if (working) return;
+    if (!isSample) {
+      restoreBeforeSample.current = () => {
+        setMode(mode);
+        setTarget(target);
+        setCustomText(customText);
+        setClip(clip);
+        setTakeBlob(takeBlob);
+        setFileName(fileName);
+        setTrimNote(trimNote);
+        setOutcome(outcome);
+        setErrorLine(errorLine);
+        setStatusLine(statusLine);
+        setSelfCheck(selfCheck);
+        setIsSample(false);
+      };
+    }
+    setTrimNote("");
     const take = synthesiseSpeechPcm(plan.text, { speed: 1.14, pitchHz: 148 });
     const blob = encodeWav(take);
     setTakeBlob(blob);
     setClip(take);
-    setFileName(t.sampleShipLabel.replace("Sample: ", "sample-") + ".wav");
+    setFileName(mode === "preset" && target === "ship/sheep"
+      ? t.sampleShipLabel.replace("Sample: ", "sample-") + ".wav"
+      : "sample.wav");
     setIsSample(true);
     setSelfCheck(false);
     setErrorLine("");
     void runCheck(take, blob, "sample.wav");
-  }, [plan.text, runCheck, t]);
+  };
 
-  const undoSample = useCallback(() => {
-    setClip(null);
-    setTakeBlob(null);
-    setFileName("");
-    setOutcome(null);
-    setIsSample(false);
-    setSelfCheck(false);
-    setStatusLine("");
-    setErrorLine("");
-    if (fileInputRef.current) fileInputRef.current.value = "";
-  }, []);
+  const undoSample = () => {
+    restoreBeforeSample.current?.();
+    restoreBeforeSample.current = null;
+  };
 
   const downloadNotes = useCallback(() => {
-    const md = notesMarkdown(plan.text, plan.ipa, outcome ?? { ok: false, reason: "corrupt", message: t.errorNoAudio }, fileName, selfCheck, isSample);
+    const md = notesMarkdown(plan.text, plan.ipa, outcome ?? { ok: false, reason: "corrupt", message: t.errorNoAudio }, fileName, selfCheck, isSample, trimNote);
     const blob = new Blob([md], { type: "text/markdown" });
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
@@ -285,7 +312,7 @@ export default function ListenRepeatCompare({ strings: t }: { strings: UiStrings
     a.click();
     a.remove();
     setTimeout(() => URL.revokeObjectURL(a.href), 4000);
-  }, [fileName, isSample, outcome, plan.ipa, plan.text, selfCheck, t]);
+  }, [fileName, isSample, outcome, plan.ipa, plan.text, selfCheck, t, trimNote]);
 
   useEffect(() => () => {
     stopModel();
@@ -327,7 +354,7 @@ export default function ListenRepeatCompare({ strings: t }: { strings: UiStrings
 
   return (
     <section
-      className="pc-bench"
+      className={`pc-bench ${styles.bench}`}
       data-capability="listen-repeat-compare"
       data-operation="compare"
       data-state={state}
@@ -337,7 +364,7 @@ export default function ListenRepeatCompare({ strings: t }: { strings: UiStrings
         <div className="pc-field">
           <label htmlFor="practicemode">{t.practiceModeLabel}</label>
           <select
-            id="practicemode"
+            id="practicemode" disabled={working}
             name="practicemode"
             data-tool-input="practicemode"
             value={mode}
@@ -354,7 +381,7 @@ export default function ListenRepeatCompare({ strings: t }: { strings: UiStrings
         <div className="pc-field">
           <label htmlFor="target">{t.targetSelectLabel}</label>
           <select
-            id="target"
+            id="target" disabled={working}
             name="target"
             data-tool-input="target"
             value={target}
@@ -376,7 +403,7 @@ export default function ListenRepeatCompare({ strings: t }: { strings: UiStrings
         <div className="pc-field pc-field-grow">
           <label htmlFor="customtext">{t.customTextLabel}</label>
           <input
-            id="customtext"
+            id="customtext" disabled={working}
             name="customtext"
             type="text"
             data-tool-input="customtext"
@@ -407,7 +434,6 @@ export default function ListenRepeatCompare({ strings: t }: { strings: UiStrings
         data-primary-upload="true"
       >
         <input
-          ref={fileInputRef}
           type="file"
           id="audioFile"
           name="audioFile"
@@ -415,7 +441,10 @@ export default function ListenRepeatCompare({ strings: t }: { strings: UiStrings
           data-tool-input="audiofile"
           onChange={(event) => {
             const file = event.target.files?.[0];
-            if (file) void loadFile(file);
+            if (file) {
+              event.currentTarget.value = "";
+              void loadFile(file);
+            }
           }}
         />
         <div className="pc-drop-inner">
@@ -424,9 +453,9 @@ export default function ListenRepeatCompare({ strings: t }: { strings: UiStrings
             <path d="M4 15v3a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3v-3" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
           </svg>
           <p className="pc-drop-hint">{t.dropOrBrowse}</p>
-          <button type="button" className="pc-secondary" onClick={() => fileInputRef.current?.click()}>
+          <label htmlFor="audioFile" className="pc-secondary">
             {t.chooseFileButton}
-          </button>
+          </label>
           {fileName ? (
             <p className="pc-file-name">
               {t.selectedFilePrefix} {fileName}
@@ -437,8 +466,8 @@ export default function ListenRepeatCompare({ strings: t }: { strings: UiStrings
           )}
         </div>
         <div className="pc-drop-actions">
-          <button type="button" className="pc-quiet" onClick={trySample}>
-            {t.trySampleShip}
+          <button type="button" className="pc-quiet" onClick={trySample} disabled={working}>
+            {mode === "preset" && target === "ship/sheep" ? t.trySampleShip : t.trySample}
           </button>
           {isSample ? (
             <button type="button" className="pc-quiet" onClick={undoSample}>
