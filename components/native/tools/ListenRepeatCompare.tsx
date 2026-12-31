@@ -220,7 +220,9 @@ export default function ListenRepeatCompare({ strings: t }: { strings: UiStrings
         return;
       }
       if (file.size < MIN_BYTES) {
-        setErrorLine(t.errorFileTooSmall);
+        // Keep the approved refusal wording ("corrupt or unreadable") in the
+        // result panel together with the 25 KiB guidance.
+        setErrorLine(`${CORRUPT_AUDIO_MESSAGE} ${t.errorFileTooSmall}`);
         setStatusLine("");
         return;
       }
@@ -340,7 +342,9 @@ export default function ListenRepeatCompare({ strings: t }: { strings: UiStrings
   const onPrimaryClick = () => {
     if (working) return;
     if (!hasTake) {
-      if (!outcome || outcome.ok) {
+      // Keep a refusal from the uploaded file (too large, under 25 KiB or
+      // corrupt) visible instead of replacing it with the generic prompt.
+      if (!errorLine && (!outcome || outcome.ok)) {
         setErrorLine(t.errorNoAudio);
       }
       return;
@@ -439,12 +443,14 @@ export default function ListenRepeatCompare({ strings: t }: { strings: UiStrings
           name="audioFile"
           accept="audio/*,.wav,.mp3,.m4a,.webm"
           data-tool-input="audiofile"
+          onClick={(event) => {
+            // Reset before the picker opens so choosing the same file again
+            // still fires change; the selected file stays on the input after.
+            event.currentTarget.value = "";
+          }}
           onChange={(event) => {
             const file = event.target.files?.[0];
-            if (file) {
-              event.currentTarget.value = "";
-              void loadFile(file);
-            }
+            if (file) void loadFile(file);
           }}
         />
         <div className="pc-drop-inner">
