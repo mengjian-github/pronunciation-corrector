@@ -1,16 +1,16 @@
 {
-  "title": "Pronunciation Corrector — Free 8-Item Pronunciation Test",
-  "description": "Take a free 8-item pronunciation test in your browser. Record minimal pairs and work sentences, see waveforms, timings and stress peaks per item, no upload and no score.",
-  "h1": "Pronunciation Test: Free 8-Item Speaking Self-Check",
-  "heroText": "This free pronunciation test runs entirely in your browser. You record eight short items — four minimal pairs like bit or beat and four work sentences — and get a per-item report of waveforms, target-window timings, pause positions and stress peaks. No account, no upload, and no overall score: the point is to hear where your speech differs from the reference, not to rank you.",
+  "title": "Pronunciation Test With Eight Self-Guided Prompts",
+  "description": "Try a free pronunciation test with four word pairs and four requests or statements. Import one file at a time and save a separate note for each prompt.",
+  "h1": "Pronunciation Test With Eight Self-Guided Prompts",
+  "heroText": "Use this page as your checklist. Record eight separate clips in your recorder and open the home tool to check them one by one. Save each note yourself.",
   "ctas": [
     {
-      "label": "Start the test",
+      "label": "Open the tool for one clip",
       "href": "/",
       "primary": true
     },
     {
-      "label": "Check a single word instead",
+      "label": "Read the single-clip guide",
       "href": "/pronunciation-checker/",
       "primary": false
     }
@@ -18,47 +18,21 @@
   "sections": [
     {
       "id": "test-format",
-      "title": "What the 8-item pronunciation test contains",
-      "body": "The pronunciation test is a fixed set, so every result means the same thing. Four items are minimal pairs and four are sentences you could say at work tomorrow. Here is exactly what each item type returns.",
-      "items": [
-        {
-          "title": "Ship or sheep (item 1)",
-          "body": "A classic vowel-length pair. The report shows the vowel-window difference in milliseconds between your take and the reference clip, so a short ship where you meant sheep is visible as a number, not a guess."
-        },
-        {
-          "title": "Bit or beat (item 2)",
-          "body": "The same contrast at a lower, more relaxed vowel. Your waveforms render side by side with the reference, and the timing window highlights where the vowel ends — the detail that separates bit from beat."
-        },
-        {
-          "title": "Live or leave (item 3)",
-          "body": "A pair that also tests your final consonant. The report marks the stressed syllable in each word so you can compare where the energy of your voice actually peaked."
-        },
-        {
-          "title": "Full or fool (item 4)",
-          "body": "Two rounded vowels in a row. Many learners produce a middle vowel for both; the vowel-window measurement gives each one its own duration so you can see them drift together or stay apart."
-        },
-        {
-          "title": "Work sentence items 5 to 8",
-          "body": "Four short sentences built from common office vocabulary: introductions, a meeting update, a request and a polite refusal. Each report lists pause positions and stress peaks, which is where a second-language sentence usually gives itself away — not in single sounds but in where the voice rests and where it pushes."
-        },
-        {
-          "title": "What every item returns",
-          "body": "Target-window ms, pause placement, stress peaks, a self-check box and a Markdown export. There is deliberately no overall score: eight numbers you can interrogate beat one number you cannot."
-        }
-      ],
+      "title": "Your eight prompts",
+      "body": "Use this pronunciation test to find one thing to work on before your next conversation. You need eight short recordings and a way to play them back. Keep this list open while you work on the home page. The first six targets are in the menu. For the last two, choose Custom take and enter the line yourself. Work through the list by hand. You decide when to move on.\n\n1. Say ship, then sheep. Leave a short space between the words. Listen for a different vowel in the second word even if you speak quite quickly.\n\n2. Say bit, then beat. Try to keep the opening b equally clear in both words. Save this file for the listening exercise below.\n\n3. Say live, then leave. Use live as in I live here. If you read it as in a live show, make a fresh recording before comparing anything.\n\n4. Say full, then fool. Keep the final l on both words. Can a listener tell which word you would use to describe a packed bus?\n\n5. Ask “Could you confirm the schedule?” Imagine that the meeting is tomorrow and the time is still in doubt. Keep the request together.\n\n6. Ask “Could you send me the agenda?” You know the meeting time already. Put the name of the missing document where a listener can easily catch it.\n\n7. Enter “Please move the call to Friday.” A colleague thinks the call is on Thursday. See if they can write down the new day on first hearing.\n\n8. Enter “I can send the slides after lunch.” Make the offer in your ordinary speaking voice. Ask which document and which part of the day the listener heard.",
       "table": {
-        "caption": "Report contents by item type",
+        "caption": "What to keep for each prompt",
         "columns": [
           "Item type",
-          "What the report shows",
-          "What you do with it"
+          "Save separately",
+          "Ask a listener"
         ],
         "rows": [
           {
             "cells": [
               "Minimal pairs",
-              "Vowel-window ms difference, side-by-side waveforms",
-              "Lengthen or shorten the target vowel and retry just that item"
+              "One recording and one note for each pair",
+              "Which word came first?"
             ],
             "status": "working",
             "recordKey": "test-minimal-pairs",
@@ -67,8 +41,8 @@
           {
             "cells": [
               "Work sentences",
-              "Pause positions, stress peaks, waveform",
-              "Re-record with pauses where the stress peaks suggest them"
+              "One recording and one note for each line",
+              "What would you do next?"
             ],
             "status": "working",
             "recordKey": "test-work-sentences",
@@ -81,223 +55,61 @@
     {
       "id": "how-to-take-it",
       "title": "How to take the pronunciation test",
-      "body": "Taking the pronunciation test takes about five minutes. The steps below assume nothing beyond a browser and a microphone; headphones help but are not required.",
-      "steps": [
-        {
-          "title": "Open the test and allow the microphone",
-          "body": "Press record on item 1 and your browser asks for microphone permission. The recording never leaves your device: the analysis runs locally in your browser, so nothing is uploaded to any server."
-        },
-        {
-          "title": "Listen to the reference clip",
-          "body": "Each item starts with a short reference recording. Play it twice if you like, and read the IPA transcription with its stress marks and the mouth position note — for bit or beat, for example, the instruction is to spread the lips slightly wider and hold the vowel longer for beat."
-        },
-        {
-          "title": "Record the item",
-          "body": "Press record, say the word or sentence naturally, press stop. Clips shorter than 0.45 seconds are rejected with a reason, so give each word its full length rather than snapping the word off."
-        },
-        {
-          "title": "Read the report and retry one sound",
-          "body": "The report appears at once: your waveform beside the reference, the timing difference in milliseconds, and where your pauses and stress peaks fell. If one vowel or consonant is off, retry just that sound instead of re-recording the whole item."
-        },
-        {
-          "title": "Tick the self-check box",
-          "body": "Before moving on, listen back and mark honestly whether you can hear the difference yourself. The self-check boxes travel with your exported practice notes, which makes the second take a fair comparison."
-        },
-        {
-          "title": "Take the test a second time",
-          "body": "At the end, record a second take of any item that missed. Comparing first and second takes is where the test pays off: a vowel window that moves closer to the reference between takes is real progress you can point at."
-        }
-      ]
+      "body": "Open the home page in another tab using the main button above. The link labelled Eight-item pronunciation test in the tool brings you back to these instructions. Stay in the tool tab to do the actual work. Use your phone recorder or another recording app to make one file per prompt. Give each file a short name such as bus.wav or agenda.wav so you can identify it in a download.\n\nPick the matching target first. Use Choose file and wait for the file name and a result to appear. Look at the words above the result. If they differ from your script, save the right recording separately and start again with the right target. Listen back in your recorder. Mark the self-check if you have compared the item. Download practice notes before opening the next file.\n\nIn a complete pronunciation test you should now have eight individual notes. Check your downloads after the first one. The suggested name is the same each time, so give each note its own name as you go. Keep a separate list of the words your listener heard."
     },
     {
       "id": "worked-example",
-      "title": "A worked example: bit or beat",
-      "body": "Here is one pronunciation test item from start to finish with the kind of numbers the report gives. The method is identical for all eight items.",
-      "steps": [
-        {
-          "title": "Input",
-          "body": "Reference clip: \"beat\", IPA /biːt/, long tense vowel, lips spread. Your attempt recorded at a normal pace: \"bit\"."
-        },
-        {
-          "title": "Output",
-          "body": "The report shows a vowel window of 95 ms against the reference's 180 ms — your vowel is roughly half the length it should be. The waveform confirms it visually: your vowel block is visibly shorter than the reference block."
-        },
-        {
-          "title": "Verification",
-          "body": "Say both words aloud slowly with a hand near your mouth: beat holds for about twice as long. The measurement and your own ear should agree. If they do not, re-record in a quieter spot and compare again before trusting either."
-        },
-        {
-          "title": "Action",
-          "body": "Retry just the vowel: hold it twice as long as feels natural. Most learners overshoot on the first deliberate retry and land close to correct, which the new timing will show."
-        }
-      ]
+      "title": "What happened with bit and beat",
+      "body": "For a reproducible example we used a synthetic English voice to say “Bit. Beat.” We selected bit / beat in the pronunciation test routine and imported that one WAV into the home tool. The note named both words together. It reported 130 ms for estimated vowel duration, two peaks, mean pitch of 160 Hz and a signal level of -27.2 dB RMS. We got the same note in a narrow phone layout and a wide desktop layout.\n\nWhich vowel lasted longer? The note alone cannot answer that question. There is one estimate for the file. You cannot divide it by two to recover the individual sounds. For a useful follow-up, record “a bit of time” and “a beat of music” separately. Then cut the hints out of the exercise by saying either word alone. Have a partner write down their choice before you show the intended word.\n\nIf the listener does fine with context but misses the isolated word, put both outcomes in your pronunciation test log. One tells you how everyday speech went. The other gives you a focused listening drill."
     },
     {
       "id": "scoring-and-limits",
-      "title": "No score, and what the measurements honestly mean",
-      "body": "This pronunciation test gives no overall score, and that is a design decision worth understanding. Here is what each measurement can and cannot tell you.",
-      "items": [
-        {
-          "title": "Millisecond windows are evidence, not verdicts",
-          "body": "A vowel-window difference of 40 ms on bit or beat is something you can hear and fix. But the tool compares timing, pauses and stress peaks, not the fine detail of every phoneme. Two takes can measure identically and still sound different in ways the windows do not capture."
-        },
-        {
-          "title": "Rhythm is not accuracy",
-          "body": "The report never treats a steady rhythm or a good volume as proof that a sound was right. A sentence can hit every stress peak and still carry a wrong vowel; that is why each item asks your ear to confirm via the self-check box."
-        },
-        {
-          "title": "Background noise shifts the numbers",
-          "body": "A fan, an open window or a noisy keyboard changes the waveform and can move a pause boundary. Record in a quiet room, and treat any item with visible noise as unmeasured rather than failed."
-        },
-        {
-          "title": "One reference voice, one accent",
-          "body": "The bundled reference clips use one standard accent. If you are learning toward a different accent, use the timings as relative measures — closer to your own last take — rather than as a distance from a target accent."
-        },
-        {
-          "title": "Browser voice for replay only",
-          "body": "Where a reference clip is unavailable, the tool falls back to a local device English voice. It is a serviceable model for rhythm and stress, and a weaker guide for vowel quality, so prefer the human reference clips where both exist."
-        }
-      ]
+      "title": "How to read the results",
+      "body": "Each number describes a feature of the recording. A peak count can help you notice a change in rhythm. It cannot name the syllable that carried emphasis. Mean pitch averages across voiced sound, so two very different question endings can give a similar value. Signal level helps you spot a change in recording conditions. A steady label says little about the clarity of a particular consonant.\n\nFor example, the synthetic agenda question in our pronunciation test returned 238 ms and three peaks. The schedule question returned 163 ms and four peaks. Both had a steady label. Treating the higher duration as a win would reward one script simply because the sound in the file was different. Compare like with like. Keep one question and one speaker for a second attempt.\n\nThere is no automatic total for this pronunciation test. A practical result could be “My colleague heard Friday immediately and asked me to repeat slides.” That gives you a clear next recording to make."
     },
     {
       "id": "before-you-start",
-      "title": "Before you start",
-      "body": "A few small preparations separate a pronunciation test report you can trust from one you have to redo. None involve installing anything.",
-      "items": [
-        {
-          "title": "Quiet room, one speaker",
-          "body": "Silence notifications, close the window, and make sure nobody talks over you. The rejection logic flags silence and noise with a reason, so a take that fails to register usually has an environmental cause."
-        },
-        {
-          "title": "Natural pace beats careful pace",
-          "body": "Say each item the way you would at work. Over-articulating hides exactly the habits the test exists to find; the timings of a careful take are not the timings of your real speech."
-        },
-        {
-          "title": "Headphones if others are nearby",
-          "body": "The reference clip plays out loud by default; headphones keep it out of your recording and keep the vowel-window numbers clean."
-        },
-        {
-          "title": "Hold one microphone distance",
-          "body": "Keep the microphone roughly a hand's width from your mouth and leave it there for all eight items. Leaning closer on the hard words raises their waveform peaks, which can make a stress pattern look stronger than it sounded to your listener."
-        }
-      ]
+      "title": "Set up a fair first round",
+      "body": "Find a quiet place and put your phone somewhere stable. Try saying one sentence while looking straight ahead. Listen for a missing first consonant or a clipped final word. If pressing stop cuts off the last sound, wait a moment after you finish. Keep roughly the same distance from the device throughout the pronunciation test.\n\nMake a little answer sheet with four columns headed Intended, Heard, Needed a repeat and Next attempt. Fold it so your listener can only see the blank Heard column. With a remote partner, share only the audio you agree to share. A real client name or a private schedule is unnecessary here. All four workplace lines are invented.\n\nIf you are practising alone, make the recordings first and come back to them after doing something else. Give the clips neutral names. Knowing the list still makes guessing easier, so label that round a self-review."
     },
     {
       "id": "troubleshooting",
-      "title": "Troubleshooting a first run",
-      "body": "Most problems on a first pronunciation test run are environmental, and each one comes back with a plain reason rather than failing silently.",
-      "items": [
-        {
-          "title": "\"Clip too short\"",
-          "body": "Clips under 0.45 seconds are rejected. Press stop slightly later than feels necessary; a snapped-off word loses the vowel tail the timing window needs."
-        },
-        {
-          "title": "\"No speech detected\"",
-          "body": "Usually the wrong microphone: check that your browser is using the headset, not a laptop mic across the room. Silence and near-silence are rejected with this reason."
-        },
-        {
-          "title": "\"Too noisy\"",
-          "body": "The take carries more background than speech. Move away from fans and keyboards, and on a phone, cup the microphone toward your mouth."
-        },
-        {
-          "title": "\"Corrupt file\" on import",
-          "body": "Imported files must be WAV or MP3. A file renamed from another format will not parse; re-export from the original app as WAV or MP3 and import again."
-        }
-      ]
+      "title": "When an item goes wrong",
+      "body": "If your pronunciation test seems stuck on the guide, switch to the home page and look for the file chooser. There is no automatic question counter. If you only see the six menu choices, switch practice mode to Custom take for the last two lines. Enter the whole sentence before selecting the corresponding file.\n\nA very short compressed word can fall below the file size limit. Use a normal WAV export and say both words of the pair in one file. If the file is refused, check the target and choose a valid recording. The previous note is unavailable for download after a failed import. Wait for the new measurement before you save this item. Never count a note whose file name or wording does not match the item in front of you.\n\nIf the notes appear identical, open them as plain text and inspect Target and Take. The download name alone cannot identify an item. Leave a gap in your pronunciation test log until you have recovered the right file."
     },
     {
       "id": "who-it-suits",
-      "title": "Who the test suits, and who should skip it",
-      "body": "The fixed eight-item format was designed for learners who want a fast, honest checkpoint rather than a course. A pronunciation test of this kind fits several situations, and it is worth saying plainly where it does not fit.",
-      "items": [
-        {
-          "title": "Good fit",
-          "body": "Intermediate learners preparing for meetings, calls and interviews who want to know which specific sounds to drill; anyone returning to English after a break who wants a baseline; teachers who want a printable per-item report to attach to a lesson plan."
-        },
-        {
-          "title": "Poor fit",
-          "body": "Absolute beginners, who need a teacher's ear on basic sounds before self-measurement means anything; and anyone preparing for a specific speaking exam, whose format and scoring differ from any self-test."
-        }
-      ]
+      "title": "Choose a listener and a purpose",
+      "body": "For a conversation class, one person can read the prompts and another can keep the answer sheet. Swap roles halfway through, then finish your own missing items before comparing the two lists. A useful question for the listener is “What would you put on your calendar?” It is much easier to answer than “How did I sound?”\n\nFor a meeting rehearsal, use the pronunciation test to find a phrase worth slowing down. Try the two requests on a person who joins calls with you regularly. Ask them to respond as they would at work. If they describe the date when you wanted a document, you have found something to clarify.\n\nThis exercise cannot certify a language level, predict an exam grade or rank speakers. The examples use synthetic speech to show the format of a result. They supply no reference range for human voices."
     },
     {
       "id": "after-the-test",
-      "title": "After the test",
-      "body": "The pronunciation test is a snapshot, and its value comes from what you do in the following days. Three habits turn one report into steady progress.",
-      "items": [
-        {
-          "title": "Export your practice notes",
-          "body": "One click exports the full report as Markdown: every item, every timing, your self-check boxes. Paste it into your study journal or share it with a tutor, and comparing second takes works best with another set of ears — ask a study partner one question: can you hear which word of the pair is which?"
-        },
-        {
-          "title": "Drill only what missed",
-          "body": "The report names the items, so drill those. The [listen, repeat, compare drill](/) on the home page plays reference and attempt side by side for exactly one pair at a time, which is the step after this test."
-        },
-        {
-          "title": "Retest in a week",
-          "body": "Rerun the same eight items after a week of drilling. The numbers that move — a vowel window closer to the reference, pauses in the right places — are the honest measure of progress, and they are the same numbers each time."
-        }
-      ]
+      "title": "Pick one change for tomorrow",
+      "body": "Read down the Heard column. Circle any word that changed the meaning of the message. A mistaken day matters more here than a slight change in the sound of the opening request. Choose one of those words for the next pronunciation test and leave everything else alone.\n\nSuppose a listener wrote “Please move the call” and left the date blank. Play the end of the clip. If Friday was cut short, correct the recording first. If the whole word is audible, try putting a little space before it. Ask the listener to write down the new day without a reminder of the old one.\n\nKeep one sentence about the effect. “She wrote Friday without a repeat when I finished the last syllable” is enough. Save the clips alongside that observation so you can revisit the difference a week later."
     },
     {
       "id": "start",
-      "title": "Take the test now",
-      "body": "Eight items, five minutes, nothing uploaded.",
-      "items": [
-        {
-          "title": "Start here",
-          "body": "[Open the pronunciation test](/) and record item 1 — ship or sheep — straight away, or warm up on a single word with the [pronunciation checker](/pronunciation-checker/) first. Questions or a result that looks wrong? [Write to us](/contact/) with the item and what you expected."
-        }
-      ]
+      "title": "A shorter route for busy days",
+      "body": "You can start the pronunciation test with just the two work requests. Label the session as a partial round and keep the original item numbers. Listen for the action in each one. A person who heard confirm should be ready to check information. Someone who heard send should know you expect a file or message.\n\nIf you need to check a single line of your own, open the pronunciation checker guide above. It explains how to choose a target and compare two recordings of one sentence. To resume this list, return to your last saved note, check the file name and continue with the next prompt. The browser cannot reconstruct your place from a set of downloaded files."
     },
     {
       "id": "second-take",
-      "title": "The second take: where the numbers earn their keep",
-      "body": "A first take measures where you are; a second take measures whether the practice between them worked. Done well, the comparison is the most useful output the pronunciation test produces.",
-      "items": [
-        {
-          "title": "Record both takes in the same conditions",
-          "body": "Same room, same microphone, same time of day where possible. A first take on a headset and a second on a laptop mic shifts the waveform enough to blur the comparison, and the pause boundaries move with the room acoustics."
-        },
-        {
-          "title": "Change one thing between takes",
-          "body": "After the first take, pick the single fix the report pointed at — a longer vowel on bit or beat, a pause before the key word of a sentence — and deliberately change only that. A second take that changes everything tells you nothing about what helped."
-        },
-        {
-          "title": "Read the pair of reports side by side",
-          "body": "Compare the vowel-window ms before and after, and the number of pauses inside each sentence. A drop from, say, three mid-sentence pauses to one is a concrete, quotable result for your practice notes, and it survives the export."
-        },
-        {
-          "title": "Keep the honest misses",
-          "body": "If a sound did not improve, leave it in the notes. A report that only contains wins stops being evidence, and the items that resist a week of practice are exactly the ones a tutor should hear."
-        }
-      ]
+      "title": "Repeat the schedule question at a different pace",
+      "body": "We made one extra recording after the eight prompts. The same synthetic voice read “Could you confirm the schedule?” with a slower rate setting. We kept the script and menu choice fixed. The original note showed 163 ms, four peaks, 195 Hz and -21.4 dB RMS. The slower file showed 178 ms, five peaks, 194 Hz and -21.4 dB RMS.\n\nThat extra peak appeared even though the words stayed exactly the same. A pronunciation test based on matching a fixed number of peaks would make the two readings look like different sentences. Here the change gives us a reason to listen again. Does the request still sound connected? Can you hear the end of confirm before the next word starts?\n\nTry the same experiment with your own voice. Start at conversation speed and make a second version with a little more time on the key word. Play the two in random order to a listener who has not seen your notes. Ask which one they would rather hear over a busy call and why. Keep their answer with the pronunciation test results, even if they prefer the faster recording."
     }
   ],
   "faq": [
     {
-      "question": "Is the pronunciation test really free and private?",
-      "answer": "Yes. The test is free with no account, and the recording and analysis run entirely in your browser. Nothing is uploaded, no cloud recognition runs, and no recordings are stored — when you close or reset the page, your takes are gone."
+      "question": "Where are prompts seven and eight?",
+      "answer": "They are the last two lines of the list on this page. Enter each line yourself in Custom take on the home page."
     },
     {
-      "question": "Can I import a recording instead of using the microphone?",
-      "answer": "Yes. Any item accepts an imported WAV or MP3 file in place of a live take, which is useful for checking a recording you already made. Corrupt, silent or noisy files are rejected with a clear reason."
+      "question": "Can I stop halfway through?",
+      "answer": "Yes. Keep the notes already downloaded and write down which line comes next. You can return later with the remaining files."
     },
     {
-      "question": "Why is there no score at the end?",
-      "answer": "Because a single number would hide what you need. The per-item report shows vowel-window timings, pauses and stress peaks, and asks your own ear to confirm each item. Self-assessment against evidence trains the ear; a percentage does not."
-    },
-    {
-      "question": "How long does the pronunciation test take?",
-      "answer": "About five minutes for all eight items, including a second take at the end. You can pause between items; each recording stays within the browser session and is discarded when you start a new take."
-    },
-    {
-      "question": "Does it work on a phone?",
-      "answer": "Yes, in any modern mobile browser. The microphone works the same way and the waveforms and timings are sized for a small screen. A quiet room matters more on a phone, where built-in microphones pick up more room noise."
-    },
-    {
-      "question": "What accent are the reference clips?",
-      "answer": "The bundled clips are one standard human-recorded accent, chosen for clarity. If you are aiming at a different accent, use the measurements to compare your own takes against each other rather than against the reference voice."
+      "question": "Where is my final result?",
+      "answer": "You keep a set of separate notes and your listening observations. There is no combined score or automatic report."
     }
   ],
   "schema": {

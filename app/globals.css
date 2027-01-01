@@ -386,3 +386,24 @@
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+.pc-drop > #audioFile:has(+ .pc-drop-inner > label.pc-secondary[for="audioFile"]) {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  clip-path: inset(50%);
+}
+.pc-drop > #audioFile:focus-visible + .pc-drop-inner > label.pc-secondary[for="audioFile"] {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+.pc-drop-inner > label.pc-secondary[for="audioFile"] {
+  box-sizing: border-box;
+  padding: 8px 14px;
+  min-height: 44px;
+  border: 1px solid currentColor;
+  border-radius: 6px;
+}

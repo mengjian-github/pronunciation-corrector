@@ -9,8 +9,8 @@
     {
       "path": "/",
       "contentKey": "home",
-      "title": "Pronunciation Corrector — Free Listen, Repeat, Compare Drill",
-      "description": "A free pronunciation corrector that runs in your browser: play a reference clip, record yourself, and compare waveforms, vowel length, pauses and stress. Nothing is uploaded.",
+      "title": "Pronunciation Corrector for Recorded English Speech",
+      "description": "Use a free pronunciation corrector with your audio file. Compare a word pair or sentence with a model, review clip measurements and download practice notes.",
       "index": true,
       "canonical": "/",
       "navLabel": "Home",
@@ -42,13 +42,13 @@
       ],
       "copyContractRef": "copy:9d5734001d2ac07b8c874b5a5297f5b935c484d714b8820e17a22b74c880311e",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-29"
+      "lastModified": "2026-12-31"
     },
     {
       "path": "/pronunciation-checker/",
       "contentKey": "pronunciation_checker",
-      "title": "Pronunciation Checker & Practice — Check Any Sentence Free",
-      "description": "Free pronunciation practice and pronunciation checker in your browser. Read any sentence aloud, compare vowel length, pauses and stress, and repeat until it sounds right.",
+      "title": "Pronunciation Checker for Words and Sentences",
+      "description": "Learn to use the pronunciation checker with a recorded sentence. Follow a real file comparison and see how to read duration, pitch and peak counts.",
       "index": true,
       "canonical": "/pronunciation-checker/",
       "navLabel": "Checker",
@@ -70,13 +70,13 @@
       ],
       "copyContractRef": "copy:aa74e0df9100052907c423513a9cbfe5bf8d32678b2608f899cdc395081702d7",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-29"
+      "lastModified": "2026-12-31"
     },
     {
       "path": "/pronunciation-test/",
       "contentKey": "pronunciation_test",
-      "title": "Pronunciation Corrector — Free 8-Item Pronunciation Test",
-      "description": "Take a free 8-item pronunciation test in your browser. Record minimal pairs and work sentences, see waveforms, timings and stress peaks per item, no upload and no score.",
+      "title": "Pronunciation Test With Eight Self-Guided Prompts",
+      "description": "Try a free pronunciation test with four word pairs and four requests or statements. Import one file at a time and save a separate note for each prompt.",
       "index": true,
       "canonical": "/pronunciation-test/",
       "navLabel": "Test",
@@ -98,7 +98,29 @@
       ],
       "copyContractRef": "copy:5501e2dc46b9caf5bc6e4e213141b22991c55b2b0c27eaceac520dce05589841",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-29"
+      "lastModified": "2026-12-31"
+    },
+    {
+      "path": "/methodology/",
+      "contentKey": "methodology",
+      "title": "Pronunciation Measurement Methodology — Local Acoustics",
+      "description": "How the browser estimates vowel length in milliseconds and pitch in hertz from your recording, how far those numbers can be trusted, and how to re-check one result yourself.",
+      "index": true,
+      "canonical": "/methodology/",
+      "navLabel": "Methodology",
+      "role": "guide",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": false,
+      "compositionIdOrTemplateFamily": "route:/methodology/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": ["ready"],
+      "requiredActions": ["navigate_context", "follow_contextual_cta"],
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-31"
     },
     {
       "path": "/contact/",
@@ -1890,7 +1912,11 @@
         {
           "label": "Pronunciation Test",
           "href": "/pronunciation-test/"
-        }
+        },
+      {
+        "label": "Measurement methodology",
+        "href": "/methodology/"
+      }
       ]
     },
     {
@@ -1925,6 +1951,8 @@
   "attribution": false,
   "analyticsTags": {
     "ga4": "G-Q5VT9SJ76V",
+    "clarity": "100wulfa73l",
+    "gtm": "GTM-N8CTNMW9",
     "plausible": {
       "src": "https://plausible.shipsolo.io/js/script.js",
       "domain": "pronunciationcorrector.com"

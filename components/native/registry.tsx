@@ -11,6 +11,7 @@ import PrivacyPage from "./PrivacyPage";
 import PronunciationCheckerPage from "./PronunciationCheckerPage";
 import PronunciationTestPage from "./PronunciationTestPage";
 import TermsPage from "./TermsPage";
+import MethodologyPage from "./MethodologyPage";
 
 // AUTO-COMPOSED by the per-route native authoring pass — entries are
 // merged per route from each accepted patch; hand edits are overwritten.
@@ -28,6 +29,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/cookies/": CookiesPage,
   "/privacy/": PrivacyPage,
   "/pronunciation-checker/": PronunciationCheckerPage,
+  "/methodology/": MethodologyPage,
   "/pronunciation-test/": PronunciationTestPage,
   "/terms/": TermsPage,
 };

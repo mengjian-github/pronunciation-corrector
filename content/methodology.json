@@ -1,0 +1,147 @@
+{
+  "title": "Pronunciation Measurement Methodology — Local Acoustics",
+  "description": "How the browser estimates vowel length in milliseconds and pitch in hertz from your recording, how far those numbers can be trusted, and how to re-check one result yourself.",
+  "h1": "Methodology: How Local Measurements Work",
+  "heroText": "Every figure the tool shows is calculated from your own audio inside this browser tab. This guide explains the method in plain words, what it can and cannot tell you about phoneme accuracy, and how to re-check one result yourself.\n\nOpen the free tool on the [home page](/) to choose a recording you made with your own recorder, or read the [pronunciation checker](/pronunciation-checker/) and [pronunciation test](/pronunciation-test/) guides for practice sequences.",
+  "ctas": [
+    {
+      "label": "Open the free tool",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Read the checker guide",
+      "href": "/pronunciation-checker/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-we-measure",
+      "title": "How the home tool measures one recording",
+      "body": "When you select a recording, the browser decodes it locally and slices the sound into 25 ms frames that advance every 12.5 ms. This pronunciation measurement methodology is deliberately simple enough to describe on one page. A frame counts as voiced only when the waveform repeats clearly under autocorrelation, above a 0.55 threshold at a lag that corresponds to 70 Hz to 400 Hz, and the pitch reported is the average of those voiced frames in hertz. Quiet frames below the energy gate are skipped, so a pause does not drag the average down.\n\nThe tool estimates an average vowel length for the whole take from its loudness envelope. The tool counts syllable peaks in 20 ms windows, measures the speech time in the active frames, divides it across the peaks with a 0.52 vowel factor, and clamps the result between 70 ms and 420 ms. That gives an estimated vowel duration in milliseconds for the take as a whole. You can compare that estimate across recordings of the same word.",
+      "table": {
+        "columns": [
+          "Measurement or check",
+          "How it is derived",
+          "How to read it"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Mean pitch (Hz)",
+              "Average of autocorrelated voiced frames, searching 70–400 Hz",
+              "If the display reads 0 Hz, the tool found no clear repeating signal. Make a fresh recording in a quieter spot."
+            ]
+          },
+          {
+            "cells": [
+              "Estimated vowel duration (ms)",
+              "Speech time divided across syllable peaks with a 0.52 vowel factor, clamped to 70–420 ms",
+              "The bars show the model value and your current take. Save the first estimate before loading another file."
+            ]
+          },
+          {
+            "cells": [
+              "Syllable peaks",
+              "The tool counts loudness peaks in 20 ms windows. The threshold is the higher of 0.025 and 32% of the largest window average.",
+              "A rough count of prominent units in the recording"
+            ]
+          },
+          {
+            "cells": [
+              "Voice and noise checks",
+              "The analyser counts active frames with and without a clear pitch pattern.",
+              "These internal checks can flag a noisy take. The result shows signal level in dB RMS."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "what-we-do-not-measure",
+      "title": "What the numbers cannot tell you",
+      "body": "There is no cloud recognition behind this page. The tool cannot tell whether you said ship or sheep. If you say both in one file, the estimate covers the whole recording. To check a timing change, record one word per file. That is why the pronunciation measurement methodology here reports duration and pitch instead of an accuracy percentage. It does not grade intonation, linking or consonant voicing, and it does not know which accent you are aiming at.",
+      "items": [
+        {
+          "title": "No phoneme accuracy claim",
+          "body": "Speakers can match on duration and pitch and still produce different vowels or consonants. Listen to each word when you compare it with the model."
+        },
+        {
+          "title": "No cloud recognition",
+          "body": "Your audio is decoded and analysed in the browser tab. Nothing is uploaded to a speech service."
+        },
+        {
+          "title": "No saved recordings",
+          "body": "Save any practice notes you need before you load another file or close the page."
+        },
+        {
+          "title": "No arbitrary scores",
+          "body": "The tool shows the measurements above and never invents a 0–100 grade or a band label."
+        }
+      ]
+    },
+    {
+      "id": "recheck-walkthrough",
+      "title": "Re-check one result yourself",
+      "steps": [
+        {
+          "title": "Record one word",
+          "body": "Use the recorder on your phone or computer to say “sheep” once in a quiet room. Save the file. Open the [home tool](/), choose the matching target or enter your own text, then use Choose file to select the recording."
+        },
+        {
+          "title": "Save a baseline",
+          "body": "Check the take. Read the estimated vowel duration, syllable peaks and mean pitch. Use Export practice notes to download pronunciation-practice-notes.md. Rename the file “sheep-first.md” so you can find it later."
+        },
+        {
+          "title": "Change one thing",
+          "body": "Use your recorder again. Say the same word and hold the vowel a little longer. Keep the microphone at the same distance. Select the second file, check it and save its notes as “sheep-second.md”. The new result replaces the first on screen."
+        },
+        {
+          "title": "Compare the two notes",
+          "body": "Open the two Markdown files side by side. Subtract the first vowel estimate from the second. For example, a change from 140 ms to 175 ms is a 35 ms increase. Listen back to both recordings. The pronunciation measurement methodology here describes timing, so your ear still matters when you judge how the word sounds."
+        }
+      ]
+    },
+    {
+      "id": "recording-checks",
+      "title": "Checks before you trust a number",
+      "body": "Choose an audio file from 25 KiB to 25 MiB that your browser can decode. A WAV file is a useful starting point. The home tool analyses the first 60 seconds of a longer recording and marks that window in the notes. It rejects takes shorter than 0.45 seconds and can flag silence or heavy background noise.",
+      "items": [
+        {
+          "title": "Length",
+          "body": "Keep each take short and put the word near the beginning. Anything after the first minute falls outside the measurement."
+        },
+        {
+          "title": "Quiet room",
+          "body": "In a noisy room, move closer to your microphone and try the same word again. Noise can make the pitch estimate less reliable."
+        },
+        {
+          "title": "Same setup twice",
+          "body": "Same file type, same microphone distance and the same paired words make a second take comparable."
+        },
+        {
+          "title": "Read the refusal reason",
+          "body": "Follow the message on screen. Check the file size and format first, then listen for silence, clipping or background noise."
+        }
+      ]
+    },
+    {
+      "id": "sources-and-licences",
+      "title": "Where the method comes from",
+      "body": "The browser decodes your recording locally. The tool estimates pitch from repeating waveform patterns and vowel duration from the loudness envelope. Hear model plays a synthetic example generated on the page. The built-in sample take is synthetic too. Use your own file to measure your voice.\n\nYou can use this pronunciation measurement methodology with the [pronunciation checker](/pronunciation-checker/) guide and the prompts in the [pronunciation test](/pronunciation-test/)."
+    },
+    {
+      "id": "put-it-to-work",
+      "title": "Put the method to work",
+      "body": "Record a word with your own recorder, then select the file in the [free tool on the home page](/). Save the notes for that take before choosing another file. If the numbers look surprising, check the recording conditions and listen again."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Methodology: How Local Measurements Work",
+    "about": "pronunciation measurement methodology",
+    "description": "How the browser estimates vowel length in milliseconds and pitch in hertz from your recording, how far those numbers can be trusted, and how to re-check one result yourself."
+  }
+}

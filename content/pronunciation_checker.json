@@ -1,16 +1,16 @@
 {
-  "title": "Pronunciation Checker & Practice — Check Any Sentence Free",
-  "description": "Free pronunciation practice and pronunciation checker in your browser. Read any sentence aloud, compare vowel length, pauses and stress, and repeat until it sounds right.",
-  "h1": "Pronunciation Checker for Daily Pronunciation Practice",
-  "heroText": "Turn pronunciation practice into measurable repetitions: type any English sentence, read it aloud, and this pronunciation checker places your waveform beside the reference, with vowel length, pause placement and stress peaks in milliseconds. It runs entirely in your browser, so nothing you say or import is uploaded. Use this pronunciation practice tool free, with no sign-up.",
+  "title": "Pronunciation Checker for Words and Sentences",
+  "description": "Learn to use the pronunciation checker with a recorded sentence. Follow a real file comparison and see how to read duration, pitch and peak counts.",
+  "h1": "Pronunciation Checker for Words and Sentences",
+  "heroText": "Open the home tool to check a recording. This guide shows what the figures mean and how to compare two versions of a sentence with a listener.",
   "ctas": [
     {
-      "label": "Check my sentence now",
-      "href": "/pronunciation-checker/",
+      "label": "Open the audio tool",
+      "href": "/",
       "primary": true
     },
     {
-      "label": "Try the 8-item test",
+      "label": "Try the eight prompts",
       "href": "/pronunciation-test/",
       "primary": false
     }
@@ -18,81 +18,29 @@
   "sections": [
     {
       "id": "how-it-works",
-      "title": "How the pronunciation checker works",
-      "body": "Three steps, and every calculation happens on your own device. Here is the whole method, including the cases where the checker refuses a clip and tells you why.",
-      "items": [
-        {
-          "title": "Clips the checker rejects",
-          "body": "A recording under 0.45 seconds is refused as too short. A silent clip, a noisy clip where speech cannot be separated from background, and a corrupt or unreadable file all come back with a clear reason instead of a made-up result."
-        },
-        {
-          "title": "Discarding stale results",
-          "body": "When you enter new text or a new file, the previous comparison is discarded so you never read an old waveform against a new sentence."
-        }
-      ],
-      "steps": [
-        {
-          "title": "1. Type or paste your sentence",
-          "body": "Any English sentence works: a line from an email you must say in a meeting, a work phrase, a tongue-twister. The checker treats the text as the target and aligns your recording against it word by word."
-        },
-        {
-          "title": "2. Record or import a take",
-          "body": "Press record, read the sentence at a normal pace, and press stop. Or import a WAV or MP3 file you already recorded. Both paths give the same report."
-        },
-        {
-          "title": "3. Read the comparison",
-          "body": "You get your waveform beside the reference waveform, the length of each stressed vowel in milliseconds, where you paused, and the pitch peaks that mark stressed syllables. Numbers you can check yourself, not a score. This is what makes the pronunciation checker different from a grading app."
-        },
-        {
-          "title": "4. Retry one sound",
-          "body": "If one word is off, record just that word again and compare it alone against the reference clip, instead of repeating the whole sentence."
-        }
-      ]
+      "title": "Check a sentence you actually need to say",
+      "body": "The pronunciation checker works best when you know what a listener needs to understand. Take the question “Could you confirm the schedule?” You might care about the action, confirm, or about the document you are asking about. Pick one of those before you record. You will have a concrete reason to keep or change the way you say it.\n\nUse the main button above to open the home tool. Choose the matching sentence from the target menu. Record the question in a separate app, save the audio and select it with Choose file. Wait for your file name to appear alongside the result. Keep the recording open in your player so you can listen to it again.\n\nStart with one clear rendition. If you already have a recording of a presentation, make a copy of the line you want to practise. A reading for a full talk gives you very little help with one difficult request."
     },
     {
       "id": "custom-sentences-and-import",
-      "title": "Your own sentences and imported files",
-      "body": "This pronunciation checker is not a fixed exercise list. It is built for the sentences you actually have to say, and for takes you recorded somewhere else.",
-      "items": [
-        {
-          "title": "Your microphone is released",
-          "body": "When you press stop, the microphone track is released immediately, so no other tab or app shows the mic as busy."
-        },
-        {
-          "title": "Files stay on your device",
-          "body": "Recordings are held in temporary browser memory and revoked when discarded; nothing is saved or uploaded, and the delete control clears the current take visibly."
-        }
-      ],
-      "steps": [
-        {
-          "title": "Paste the text you must say",
-          "body": "A presentation opener, a phone script, a sentence a colleague always mishears. Paste it exactly as you will say it, because pause placement is judged against the words you give, not a model sentence."
-        },
-        {
-          "title": "Import WAV or MP3",
-          "body": "Already recorded yourself in a voice memo app or a meeting tool? Import the file and get the same report as a live take. Import accepts WAV and MP3."
-        },
-        {
-          "title": "Record a second take",
-          "body": "After reading the report, record again and compare take two beside take one. Watching the pause gaps shrink between takes is often more convincing than any score."
-        }
-      ]
+      "title": "Bring your own sentence",
+      "body": "In the pronunciation checker, pick Custom take to practise something outside the menu. Type “Please move the call to Friday.” Record those exact words and choose the matching audio file. Read the Target and Take lines in the downloaded note. One should identify your sentence and the other should identify your file.\n\nIn our example a synthetic reading of that request produced an estimate of 140 ms, five peaks and a mean pitch of 196 Hz. We could see Friday in the text because we supplied it. The note could not tell us whether the voice had said Thursday by mistake. For that check, play the recording to someone who has not seen the text and ask them to write the day.\n\nIf your own line contains a private name, substitute an invented one of similar length before recording. You can keep the same pattern of emphasis without bringing customer details into the exercise."
     },
     {
       "id": "reading-your-result",
-      "title": "Reading your result",
-      "body": "Each number answers one question about how your take differs from the reference. This table is the legend for the report.",
+      "title": "What to read first",
+      "body": "Look at the signal level before comparing two versions in the pronunciation checker. If one recording sounds far away, put the device back where it was and record again. A louder file can seem easier to understand even when you have made no useful change to the words.\n\nNext, read the estimated duration and the peak count. Write them next to the recording name. These are observations about the clip as a whole. You get one duration estimate even for a pair of words. The count cannot identify the word that took the most effort. Use the display to choose something to replay, then make your judgement by ear.",
       "table": {
-        "caption": "What each measurement in the report means",
+        "caption": "What one imported clip returns",
         "columns": [
-          "Measurement",
-          "What it tells you"
+          "Reading",
+          "How to use it"
         ],
         "rows": [
           {
             "cells": [
-              "Vowel-window difference (ms)",
-              "How much longer or shorter your stressed vowel is than the reference. A 60 ms difference on a pair like ship or sheep is the difference between the two words."
+              "Estimated vowel duration",
+              "Look for a sound to replay in the original file."
             ],
             "status": "working",
             "observedAt": "2026-12-29",
@@ -100,8 +48,8 @@
           },
           {
             "cells": [
-              "Pause positions (ms)",
-              "Where you stopped between words, so you can see whether you pause where a listener expects a break."
+              "Signal level",
+              "Check whether a change in volume could affect your comparison."
             ],
             "status": "working",
             "observedAt": "2026-12-29",
@@ -109,8 +57,8 @@
           },
           {
             "cells": [
-              "Stress peaks",
-              "Pitch peaks marking which syllables you made prominent, checked against the word's stress pattern."
+              "Stress and syllable peaks",
+              "Listen for changes in rhythm when the count changes."
             ],
             "status": "working",
             "observedAt": "2026-12-29",
@@ -118,8 +66,8 @@
           },
           {
             "cells": [
-              "Segment durations",
-              "How long each spoken chunk lasted, useful for spotting rushed word groups."
+              "Mean pitch",
+              "Compare the same speaker saying the same words."
             ],
             "status": "working",
             "observedAt": "2026-12-29",
@@ -131,127 +79,56 @@
     },
     {
       "id": "vowel-pairs-worked-example",
-      "title": "Worked example: ship or sheep",
-      "body": "Controlled vowel pairs are where millisecond numbers earn their keep, because the two words differ mainly in vowel length.",
-      "image": {
-        "src": "/images/vowel-window-study.png",
-        "alt": "Waveform comparison of ship and sheep showing the vowel window: ship's vowel lasts about 80 ms while sheep's lasts about 160 ms",
-        "caption": "The vowel window: the same word shape, but sheep holds its vowel twice as long."
-      },
-      "items": [
-        {
-          "title": "ship /ʃɪp/ vs sheep /ʃiːp/",
-          "body": "In [IPA](https://en.wikipedia.org/wiki/IPA_vowel_chart_with_audio), ship has the short vowel /ɪ/ and sheep the long vowel /iː/ — the vowel chart places them at opposite ends of the tense–lax scale. Say sheep with a ship-length vowel and a listener hears ship. The vowel-window figure below shows the gap in ms, so you can see whether your long vowel is actually long."
-        },
-        {
-          "title": "bit /bɪt/ vs beat /biːt/",
-          "body": "Same contrast with a final t. Aim for a vowel at least half again as long in beat, and hold it before the t instead of clipping it. Watch the vowel-window number fall across takes as you fix it."
-        },
-        {
-          "title": "Mouth position",
-          "body": "For /iː/ the tongue is higher and further forward, and the lips spread slightly more than for /ɪ/. The vowel length number tells you if the timing is right; the mouth position notes tell you what to change physically."
-        }
-      ]
+      "title": "One file and three different targets",
+      "body": "We made a WAV with a synthetic English voice saying “Ship. Sheep.” The pronunciation checker gave us 192 ms, two peaks, 159 Hz and -25.8 dB RMS. We then used the same file with a sentence target and again with custom text. All four readings stayed the same. The target line in the note changed.\n\nThat makes a useful control when learning to read the display. A plausible number can sit beside the wrong sentence. If you discover a mismatch, discard that comparison and import the correct recording. A good way to avoid it is to say the file name to yourself as you choose it and check the printed name before downloading.\n\nOpen the downloaded note and look for the line labelled Estimated vowel duration. Even with two words in the file, you will find just one value there. There is no way to read a ratio between your two vowels from that one value."
     },
     {
       "id": "ipa-and-stress-marks",
-      "title": "IPA and stress marks on every item",
-      "body": "Every word in your sentence carries its IPA transcription and stress marks, so the report is readable even when you cannot name the sound. A stressed syllable is marked, and the pitch peaks in the report line up with those marks. If you have never used IPA, you only need the symbols for the vowels you are working on, not the whole chart."
+      "title": "Use the sound symbols as a prompt",
+      "body": "Select live / leave in the pronunciation checker and look at the two forms /lɪv/ and /liːv/. Starting and ending sounds match. Focus on what changes in the middle. Try “I live here” and “I leave here at six” so the meaning stays clear. Then drop the extra words and see if a listener still hears the difference.\n\nThe little mark before a stressed syllable in a pronunciation guide shows which part to bring forward. You can tap once on that syllable as you speak. For custom text the generated symbols can be approximate, especially with names or unfamiliar spellings. Confirm the sound of a name with its owner before you rehearse it."
     },
     {
       "id": "self-check-and-second-take",
-      "title": "Self-check and the second take",
-      "body": "Numbers are only half the drill. Every report ends with self-check prompts: did you hear the vowel hold, did you pause where the marks say, did the stressed syllable feel prominent? Record a second take, compare it with the first, and keep the take that answers the prompts better. The home page's [listen, repeat, compare drill](/) walks this loop for single words and minimal pairs."
+      "title": "Compare a deliberate change",
+      "body": "Use the pronunciation checker twice on the same request. First, ask for the schedule as you normally would. Save the note. Next, slow down just enough to complete the last sound in confirm. Use another file name and export again. Put the two files in a playlist and hide the names while you listen.\n\nCan you hear a clear end to confirm without losing the start of the next word? Write down the exact place where you heard a change. The self-check control records that you listened and compared. You can mark it even when you decide the original was easier to follow. Keep that decision in your own words beside the exported figures.\n\nThe full account of how each figure is calculated, and how far it can be trusted, is in the [pronunciation measurement methodology](/methodology/)."
     },
     {
       "id": "troubleshooting",
-      "title": "When a check fails",
-      "body": "Every refusal names its reason, so you can fix the recording rather than guess.",
-      "items": [
-        {
-          "title": "\"Recording too short\"",
-          "body": "The clip was under 0.45 seconds. Read the whole sentence, or import a longer file."
-        },
-        {
-          "title": "\"Mostly silence\"",
-          "body": "The mic captured almost no speech. Check that the correct input is selected and speak closer to the microphone."
-        },
-        {
-          "title": "\"Too much background noise\"",
-          "body": "Speech could not be separated from fan, traffic or keyboard noise. Move to a quieter spot; the checker will not grade a take it cannot hear cleanly."
-        },
-        {
-          "title": "\"File could not be read\"",
-          "body": "The imported file was corrupt or not a real WAV or MP3. Re-export the file from the original app."
-        }
-      ]
+      "title": "When a file or result looks wrong",
+      "body": "If the pronunciation checker refuses a file, check its size before you record again. A very short compressed word can fall below 25 KiB. A long recording can exceed 25 MiB. Try saving the intended phrase as a WAV and play it locally to make sure speech is audible all the way through.\n\nWhen an import fails, the previous note is no longer available for download. Choose a valid recording and wait for the new result. Compare the file name with your recorder and discard the note if you are unsure. If you used the sample, finish that demonstration before choosing your own file. Keep the original recording outside the page so you can select it again."
     },
     {
       "id": "limitations",
-      "title": "What this checker does not do",
-      "body": "Honest limits, because a tool that overstates its measurement is worse than none. These are the pronunciation checker's boundaries as shipped.",
-      "items": [
-        {
-          "title": "",
-          "body": "The checker reports timing, pauses and stress peaks measured in your recording. It does not grade individual phonemes, and it never treats generic rhythm or loudness as evidence of correct sounds."
-        },
-        {
-          "title": "",
-          "body": "All analysis is local. That keeps your voice private, but it means the measurement depth depends on your device and browser rather than a data centre."
-        },
-        {
-          "title": "",
-          "body": "Reference clips are bundled human recordings or your device's built-in English voice. A device voice is a clear, neutral reference, not a native-speaker model of your accent target."
-        },
-        {
-          "title": "",
-          "body": "Because every calculation stays on your device, a long sentence on an older phone can take a few seconds to analyse. Desktop browsers handle the same take faster, and imported files bypass the microphone entirely, which helps on machines where mic permission is locked down."
-        }
-      ]
+      "title": "Where a human listener helps",
+      "body": "The pronunciation checker cannot tell whether your colleague heard send or sent. Those words can change who needs to act after a meeting. Give a listener the recording alone and ask what they think has already happened. If the answer is unclear, repeat the line in a full sentence with the time word included.\n\nTry “I sent the slides yesterday” beside “I can send the slides tomorrow.” If both messages land easily, shorten them and see how much context your listener needs. A missing consonant might matter in a short reply and pass unnoticed in a longer conversation. Keep both observations when deciding what to practise next."
     },
     {
       "id": "who-this-is-for",
-      "title": "Who this page is for",
-      "body": "Learners who already know which sentence trips them up and want measurements instead of a score. Popular checkers grade word by word against a cloud service and hand you a percentage; pronunciationchecker.com.br, for example, shows a score and \"the words to fix\" ([as stated on its site, 29 Dec 2026](https://pronunciationchecker.com.br/)). This checker takes the opposite trade: you see the actual milliseconds and judge yourself, and your voice never leaves the device. If you would rather be graded, that is a real preference, and the tools above serve it."
+      "title": "Work with a partner",
+      "body": "In a class, let one person prepare two requests and another write a one-line response to each. The speaker can review the pronunciation checker notes afterwards. Ask the partner where they needed to listen a second time. A timestamp from their audio player is more useful here than a guess based on the number of peaks.\n\nFor solo practice, leave the recordings overnight and write down what you hear before opening the script. Flag any words you supplied from memory. You can bring just those few seconds to a teacher and ask for help with the precise sound or rhythm that caused trouble."
     },
     {
       "id": "start",
-      "title": "Check your sentence",
-      "body": "One line. One take. Real numbers.",
-      "items": [
-        {
-          "title": "Check it now",
-          "body": "Scroll up, paste your sentence, and press record. When you want a structured routine instead, the free [8-item speaking test](/pronunciation-test/) exports a per-item report you can save. A wrong result or a missing feature? Write to us on the [contact page](/contact/)."
-        }
-      ]
+      "title": "Choose a starting point",
+      "body": "Open the pronunciation checker on the home page for a single line. If you are unsure where to begin, pick bit / beat and make a recording of both words in that order. Download the note and check that you can find it before moving on.\n\nFor a broader practice session, follow the link to the eight prompts above. That guide includes four word pairs, two questions and two lines you enter yourself. Keep this page handy if you want to return to the meaning of a particular field."
     },
     {
       "id": "word-stress",
-      "title": "Word stress you can verify",
-      "body": "Most misheard words are stress mistakes, not sound mistakes. The pronunciation checker shows which syllable you actually made prominent in the take, so the fix is visible rather than guessed.",
-      "items": [
-        {
-          "title": "Stress inside a sentence",
-          "body": "A word said alone carries full stress; in a sentence it may be compressed. Check a word both alone and inside your target sentence, because the second context is the one listeners actually hear."
-        },
-        {
-          "title": "When the peaks disagree with the marks",
-          "body": "If your pitch peak sits on an unstressed syllable, slow down rather than shouting. Stress is a timing and pitch change, and the report's peaks separate the two."
-        }
-      ],
+      "title": "Word stress in everyday speech",
+      "body": "Read “I keep a record” and “I record the calls.” Say the two sentences to a partner who can tap along on the part of record that stands out. In this exercise the first use is a noun and the second a verb. Notice how the rhythm changes as the word changes jobs.\n\nThe pronunciation checker shows peaks across your recording. Several sounds in the surrounding words can contribute. To practise stress, say the word alone, then in its phrase, then in a whole sentence. Ask the listener if the same part still stands out each time. Use the following examples as listening cues and allow for different accents.",
       "table": {
-        "caption": "Common stress traps and what the report shows",
+        "caption": "Word stress exercises to try aloud",
         "columns": [
           "Word",
-          "Stress pattern",
-          "What to look for in your report"
+          "A possible emphasis",
+          "Phrase for a listener"
         ],
         "rows": [
           {
             "cells": [
-              "record (noun / verb)",
-              "RE-cord vs re-CORD",
-              "Your pitch peak lands on the first syllable for the noun, the second for the verb; a misplaced peak is the whole error."
+              "record",
+              "RE-cord or re-CORD",
+              "Keep a record or record the call."
             ],
             "status": "working",
             "observedAt": "2026-12-29",
@@ -260,8 +137,8 @@
           {
             "cells": [
               "photography",
-              "pho-TO-gra-phy",
-              "Three peaks are wrong; only the second syllable should carry the pitch rise."
+              "TOG",
+              "I study photography."
             ],
             "status": "working",
             "observedAt": "2026-12-29",
@@ -270,8 +147,8 @@
           {
             "cells": [
               "develop",
-              "de-VEL-op",
-              "Learners often flatten the stress and make every syllable equal; the peaks should be clearly uneven."
+              "VEL",
+              "We develop software."
             ],
             "status": "working",
             "observedAt": "2026-12-29",
@@ -280,8 +157,8 @@
           {
             "cells": [
               "comfortable",
-              "COM-fort-a-ble",
-              "Four written syllables, three spoken; pause positions reveal whether you are saying all four."
+              "COM",
+              "Is this chair comfortable?"
             ],
             "status": "working",
             "observedAt": "2026-12-29",
@@ -290,8 +167,8 @@
           {
             "cells": [
               "marketing",
-              "MAR-ke-ting",
-              "Check the peak stays on MAR even when the word is fast and buried in a sentence."
+              "MAR",
+              "Ask the marketing team."
             ],
             "status": "working",
             "observedAt": "2026-12-29",
@@ -303,121 +180,42 @@
     },
     {
       "id": "pause-placement",
-      "title": "Pause placement in real sentences",
-      "body": "Where you stop matters as much as how you sound. The pronunciation checker maps every silence, in milliseconds. A pause in the wrong place can change the meaning of a sentence entirely.",
-      "steps": [
-        {
-          "title": "Pick a sentence with a natural break",
-          "body": "Take a line with a comma or clause boundary: \"Before we start, let me share the numbers.\" The expected pause sits after \"start\"."
-        },
-        {
-          "title": "Record and read the pause map",
-          "body": "The report marks each silence in milliseconds. Your break after \"start\" should be clearly longer than the small gaps between words inside each clause."
-        },
-        {
-          "title": "Compare against the reference",
-          "body": "The reference clip's pause map shows the same sentence with the break in place. If your longest pause falls somewhere else, listeners hear hesitation even when every sound is fine."
-        },
-        {
-          "title": "Fix by reading to the break",
-          "body": "Read the first clause, breathe at the comma, then the second. A re-record usually moves the pause within two takes, and the ms figure confirms it."
-        }
-      ]
+      "title": "Where to pause in a long request",
+      "body": "Take “After the call, please send the revised agenda to Sam.” Draw a slash after call on a paper copy. Read to the slash, leave a small gap and say the rest as one instruction. Record another version with the gap just before revised. Bring both versions into the pronunciation checker one at a time.\n\nWhich version helps the listener hear that the agenda must be the revised one? Ask what they would send. You can locate the break by replaying the original audio in your player. The exported note gives you no list of pause times. Keep the slash on your paper copy if it helps on the next call."
     },
     {
       "id": "work-phrases",
-      "title": "Common work phrases worth checking",
-      "body": "Most learners do not fail on vocabulary; they fail on the ten sentences they say every day. Any sentence below can be pasted straight into the pronunciation checker above. Each of these checks well on this page because it has one vowel pair, one stress trap or one fixed pause.",
-      "items": [
-        {
-          "title": "\"Could you say that again, please?\"",
-          "body": "The trap is \"again\": the vowel varies by region, so check vowel length rather than hunting one correct form. Watch that \"please\" does not swallow into \"that\"."
-        },
-        {
-          "title": "\"I'll follow up by Friday.\"",
-          "body": "Three reduced words in a row: I'll, up, by. The pause map shows whether you rush them into one blur or keep the small gaps that keep them countable."
-        },
-        {
-          "title": "\"Let me share my screen.\"",
-          "body": "A vowel pair hides here: the /iː/ in \"me\" and the short /ɪ/ in \"give\" if you say \"give me a second\" next. Same drill as ship or sheep, in the sentence you actually say in meetings."
-        },
-        {
-          "title": "\"Sorry, the line is breaking up.\"",
-          "body": "Stress on LINE and BREAK. Say it flat and it sounds bored; the pitch peaks show whether your two peaks survive at conversational speed."
-        },
-        {
-          "title": "\"Does ten thirty work for you?\"",
-          "body": "Numbers are where listeners give up. Check that \"thirty\" keeps its stress and that you pause slightly before \"work for you\", the question's real payload."
-        }
-      ]
+      "title": "Practise an offer without losing the time",
+      "body": "Type “I can send the slides after lunch.” Our synthetic recording in the pronunciation checker produced 147 ms, six peaks, 181 Hz and -21.8 dB RMS. There are more words than peaks in that short sentence. Trying to count off one word per peak would leave you guessing where lunch went.\n\nUse two different situations. In the first, a teammate has offered to send the notes. Clarify that you can send the slides. In the second, everyone knows you have the slides and needs to know when to expect them. Give after lunch a little more space. Ask your listener what information seemed new in each version."
     },
     {
       "id": "practice-notes",
-      "title": "Keeping practice notes",
-      "body": "A check you cannot save is a check you repeat next week. The pronunciation checker lets you export each report, so progress is written down, not remembered. Each report can be turned into short notes you keep yourself.",
-      "steps": [
-        {
-          "title": "Tick the self-check boxes",
-          "body": "Before exporting, answer the prompts: did the long vowel hold, did the pause land at the break, did the stress peak sit on the marked syllable."
-        },
-        {
-          "title": "Export and file the report",
-          "body": "Export the report as Markdown with your inputs and the numbers, and paste it into whatever notes app you already use. The [practice library and note export](/) on the home page shows how notes fit the wider drill routine."
-        }
-      ]
+      "title": "Build a record you can use next week",
+      "body": "Download the Markdown note for each file before selecting the next one. The pronunciation checker suggests the same download name on each occasion. Rename the first pair schedule-normal and schedule-slower and keep the respective audio files beside them. A plain text editor can open the notes.\n\nAdd a sentence describing the difference you tried to make and another recording the response you got. An example might read “Finished the last sound in confirm. Kim repeated the request correctly on the first play.” That small addition tells you what to repeat next week even if the figures have slipped your mind."
     },
     {
       "id": "vowel-pairs-more",
-      "title": "More vowel pairs worth ten minutes each",
-      "body": "The same length drill fixes a whole family of confusions. Check each pair in the pronunciation checker as two single words first, then inside a sentence you really say.",
-      "items": [
-        {
-          "title": "live /lɪv/ vs leave /liːv/",
-          "body": "Say \"I live here\" with a leave-length vowel and it turns into a different sentence. The vowel-window figure on each word makes the hold visible; aim for roughly 100 ms or more on leave."
-        },
-        {
-          "title": "full /fʊl/ vs fool /fuːl/",
-          "body": "Both back vowels, but fool is longer and tenser. If the report shows only a 20 ms gap, your two words still sound alike to a listener; work the length until the gap widens."
-        },
-        {
-          "title": "bad /bæd/ vs bed /bed/",
-          "body": "These differ in vowel quality more than length, so watch the waveform shape rather than the ms figure. The mouth position note is the useful part here: jaw lower for bad."
-        },
-        {
-          "title": "when a pair will not separate",
-          "body": "If two takes still look identical, record each word alone and compare the vowel-window numbers directly. A gap under 40 ms on a controlled pair is the usual sign the length is not yet in the muscle."
-        }
-      ]
+      "title": "Two more contrasts to try",
+      "body": "Choose full / fool and pay attention to the sound just before the final l. Say “The bus is full” first, then reduce it to the last word. Ask a friend to choose between the two written words without seeing which one you meant. Alternate the order so they cannot predict the answer.\n\nFor bit / beat, try tapping a rhythm as you say beat. Then set the rhythm aside and speak at a natural pace. If your partner can hear the contrast only when you stretch the vowel, bring the speed up gradually. Check the difference by ear after each change."
+    },
+    {
+      "id": "sample-recheck",
+      "title": "Finish with a clean comparison",
+      "body": "If you explored the built-in sample while learning the controls, save any demonstration note separately. Open a fresh page for your final pronunciation checker comparison. Pick your intended target again, select your own file and verify both names. Listen once before marking the self-check.\n\nEnd the session with a practical decision. Keep a version you would feel comfortable saying on a call and one short reminder of what helped. If neither version works, use a shorter request and ask your listener to try again. A sentence they can act on is a useful place to stop."
     }
   ],
   "faq": [
     {
-      "question": "Is this pronunciation checker free?",
-      "answer": "Yes. Every check on this page is free and anonymous: no account, no quota and no payment step anywhere on the site. The tool runs in your browser, so a check costs you nothing and your recordings stay on your device."
+      "question": "Where can I select my recording?",
+      "answer": "Open the audio tool using the first link on this page. Choose a target on the home page and use Choose file."
     },
     {
-      "question": "Is my recording uploaded anywhere?",
-      "answer": "No. Recording, file import and all analysis happen locally in your browser. Nothing is sent to a server, nothing is saved after you close or clear the take, and the delete control removes the current recording immediately."
+      "question": "Can the checker spot a skipped word?",
+      "answer": "The target comes from your selection or typed text. Listen to the file against your script to check for missing words."
     },
     {
-      "question": "Why do I see an error instead of a result?",
-      "answer": "The checker refuses clips it cannot analyse honestly: under 0.45 seconds, mostly silence, drowned in background noise, or a corrupt file. Each error names its reason so you can re-record or re-import. It will not guess a result from unusable audio."
-    },
-    {
-      "question": "Does it give me a score out of 100?",
-      "answer": "No. You get waveforms, vowel-window differences in milliseconds, pause positions and stress peaks. There is no overall score because a single number cannot tell you which sound to change; the measurements and self-check prompts can."
-    },
-    {
-      "question": "Which browsers and devices work?",
-      "answer": "Any current desktop or mobile browser with microphone access works for live recording, and file import works even where the mic does not. Analysis is local, so very old devices may take longer on long sentences."
-    },
-    {
-      "question": "How is this different from the 8-item test?",
-      "answer": "This page checks any sentence you bring, one at a time. The test page is a fixed set of eight minimal pairs and work sentences with a per-item report and Markdown export. Use the checker for your own material and the test to find what to work on."
-    },
-    {
-      "question": "How do I structure a 10-minute pronunciation practice session with this checker?",
-      "answer": "Pick one sentence you actually have to say this week and give it the whole ten minutes: paste it in, hear the model, record a first take, then use the vowel-length, pause and stress numbers to fix one thing and record a second take. Export the report as notes so your next session starts where this one ended, and only switch sentences once the numbers have moved."
+      "question": "Can I compare two recordings at once?",
+      "answer": "Work on one recording at a time. Save each note, then put the notes beside each other and replay the original audio files."
     }
   ],
   "schema": {
