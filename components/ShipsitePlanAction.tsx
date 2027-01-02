@@ -28,6 +28,29 @@ const hints: Record<string, string> = {
 
 const tag = /^[a-z0-9][a-z0-9_.-]{0,39}$/i;
 
+// A completed purchase returns to the plans page: thank the buyer and invite
+// feedback through the site's own contact page. No promise, no review text.
+const feedback: Record<string, { text: string; link: string }> = {
+  en: { text: "Payment complete — thank you. How is the plan working for you?", link: "Leave feedback" },
+  zh: { text: "付款已完成，谢谢您。这个套餐用起来怎么样？", link: "留下反馈" },
+  ja: { text: "お支払いが完了しました。ありがとうございます。プランの使い心地をお聞かせください。", link: "フィードバックを送る" },
+  ko: { text: "결제가 완료되었습니다. 감사합니다. 플랜은 어떤가요?", link: "피드백 보내기" },
+  es: { text: "Pago completado, gracias. ¿Qué tal funciona el plan?", link: "Dejar comentarios" },
+  pt: { text: "Pagamento concluído, obrigado. Como está o plano?", link: "Deixar feedback" },
+  fr: { text: "Paiement effectué, merci. Que pensez-vous de cette offre ?", link: "Donner votre avis" },
+  de: { text: "Zahlung abgeschlossen, danke. Wie funktioniert der Tarif für dich?", link: "Feedback geben" },
+  it: { text: "Pagamento completato, grazie. Come funziona questo piano?", link: "Lascia un feedback" },
+  nl: { text: "Betaling voltooid, bedankt. Hoe bevalt het abonnement?", link: "Feedback geven" },
+  ru: { text: "Оплата прошла, спасибо. Как вам тариф?", link: "Оставить отзыв" },
+  pl: { text: "Płatność zakończona, dziękujemy. Jak działa ten plan?", link: "Prześlij opinię" },
+  tr: { text: "Ödeme tamamlandı, teşekkürler. Paket nasıl gidiyor?", link: "Geri bildirim gönder" },
+  id: { text: "Pembayaran selesai, terima kasih. Bagaimana paket ini bekerja untuk Anda?", link: "Beri masukan" },
+  vi: { text: "Thanh toán hoàn tất, cảm ơn bạn. Gói này dùng thế nào?", link: "Gửi phản hồi" },
+  th: { text: "ชำระเงินเรียบร้อย ขอบคุณ แพ็กเกจใช้ได้ดีแค่ไหน?", link: "ส่งความคิดเห็น" },
+  ar: { text: "تم الدفع، شكرًا لك. كيف يعمل هذا الباقة لديك؟", link: "أرسل ملاحظاتك" },
+  hi: { text: "भुगतान पूरा हुआ, धन्यवाद। यह प्लान कैसा लग रहा है?", link: "फ़ीडबैक भेजें" },
+};
+
 function matches(link: HTMLAnchorElement, plan: string, offer: string | null): boolean {
   if (link.closest("[hidden],[inert],[aria-hidden=true],[disabled],[aria-disabled=true]")) return false;
   let url: URL;
@@ -44,9 +67,18 @@ function matches(link: HTMLAnchorElement, plan: string, offer: string | null): b
 export function ShipsitePlanAction({ children }: { children: ReactNode }) {
   const action = useRef<HTMLDivElement>(null);
   const [hint, setHint] = useState("");
+  const [thanks, setThanks] = useState<{ text: string; link: string } | null>(null);
   useEffect(() => {
     const q = new URLSearchParams(location.search);
-    if (q.getAll("checkout").length !== 1 || !["canceled", "failed"].includes(q.get("checkout") ?? "")) return;
+    const checkout = q.get("checkout");
+    if (q.getAll("checkout").length !== 1 || checkout === null) return;
+    const lang = document.documentElement.lang.toLowerCase().split("-")[0] ?? "";
+    if (checkout === "success" || checkout === "completed") {
+      // A completed purchase: invite feedback; plan matching stays for retries only.
+      if (Object.hasOwn(feedback, lang)) setThanks(feedback[lang]);
+      return;
+    }
+    if (!["canceled", "failed"].includes(checkout)) return;
     const plan = q.get("plan"), offer = q.get("offer");
     if (!plan || !tag.test(plan) || q.getAll("plan").length !== 1 || q.getAll("offer").length > 1 || (offer !== null && !tag.test(offer))) return;
     const box = action.current;
@@ -65,11 +97,15 @@ export function ShipsitePlanAction({ children }: { children: ReactNode }) {
       if (document.querySelectorAll(".ss-plan-periods").length > 1) return;
       target.checked = true;
     }
-    const lang = document.documentElement.lang.toLowerCase().split("-")[0] ?? "";
     if (Object.hasOwn(hints, lang)) setHint(hints[lang]);
   }, []);
   return <div className="ss-plan-action" ref={action}>
     {hint ? <p data-shipsite-checkout-retry="" role="status" className="ss-plan-terms">{hint}</p> : null}
+    {thanks ? (
+      <p data-shipsite-checkout-feedback="" role="status" className="ss-plan-terms">
+        {thanks.text} <a href="/contact/">{thanks.link}</a>
+      </p>
+    ) : null}
     {children}
   </div>;
 }
